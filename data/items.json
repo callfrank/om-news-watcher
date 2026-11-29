@@ -1,5 +1,28 @@
 [
   {
+    "guid": "4e4f217c029826f773f414d8",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Tacho-Umfrage: Warum Kunden lieber den Zeiger schieben",
+    "link": "https://wortfilter.de/tacho-umfrage/",
+    "pageDate": "28.11.2026",
+    "publishedAt": "2026-11-28T12:00:00.000Z",
+    "detectedAt": "2026-11-29T02:05:43.434Z",
+    "deliveredAt": "2026-11-29T02:05:43.434Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "531775dc2c0d9af252a1130f",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11271,28 +11294,6 @@
     "publishedAt": "2026-11-16T12:00:00.000Z",
     "detectedAt": "2026-11-16T09:42:20.493Z",
     "deliveredAt": "2026-11-16T09:42:20.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c6d8946139f62bc6f953f233",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Energieverbrauch der Industrie 2025 um 2,9 % gesunken",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_400_435.html",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T09:42:20.492Z",
-    "deliveredAt": "2026-11-16T09:42:20.492Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
