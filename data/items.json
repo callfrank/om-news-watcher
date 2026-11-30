@@ -1,5 +1,363 @@
 [
   {
+    "guid": "0bb7c26a63fa0d9d2b24bf44",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+    "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.319Z",
+    "deliveredAt": "2026-11-30T09:18:29.319Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "538c8e7c33e4f537f42fc258",
+    "source": "Mittelstand Digital",
+    "sourceKey": "src-3fbff5b0f3b52fe1",
+    "sourceLabel": "Mittelstand Digital",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Infoblatt: Digitalisierung und mentale Gesundheit",
+    "link": "https://digitalzentrumhandel.de/author/ulrike-witt/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.315Z",
+    "deliveredAt": "2026-11-30T09:18:29.315Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "31860e24009e703f40a9fd7b",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Importpreise im Oktober 2026: +12,2 % gegenüber Oktober 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_414_614.html",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.307Z",
+    "deliveredAt": "2026-11-30T09:18:29.307Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "025093e56b522f98a49fd7f1",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.307Z",
+    "deliveredAt": "2026-11-30T09:18:29.307Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "17ae05a3df90d815cd6f81fd",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Siedlungs- und Verkehrsfläche wächst jeden Tag um 48 Hektar",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_416_41.html",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.306Z",
+    "deliveredAt": "2026-11-30T09:18:29.306Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c0e884da090709aead7cf726",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Euro’s benefits in times of uncertainty",
+    "link": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+    "pageDate": "28.11.2026",
+    "publishedAt": "2026-11-28T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.286Z",
+    "deliveredAt": "2026-11-30T09:18:29.286Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7e37ce6cf6efd1a6021fce36",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Onlinehändler-Horoskop KW 49: Cyber Monday bis Nikolaus",
+    "link": "https://wortfilter.de/onlinehaendler-horoskop-kw-49/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.281Z",
+    "deliveredAt": "2026-11-30T09:18:29.281Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7318660a019beae4c7424807",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "ChatGPT Shopping: 5 Tests, ob die KI deinen Shop sieht",
+    "link": "https://wortfilter.de/chatgpt-shopping-shop-pruefen/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.281Z",
+    "deliveredAt": "2026-11-30T09:18:29.281Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5999e41fe2ea1d98fe5e0188",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Umsatz im Onlinehandel Oktober: real +6,1 %, Einzelhandel -2,1 %",
+    "link": "https://wortfilter.de/umsatz-im-onlinehandel-oktober-2026/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.281Z",
+    "deliveredAt": "2026-11-30T09:18:29.281Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3964ccd285e84f6c7d662c39",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Eigener Onlineshop statt nur Marktplatz: Wie Einsteiger mit einem Baukasten starten",
+    "link": "https://wortfilter.de/onlineshop-baukasten-einsteiger/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.281Z",
+    "deliveredAt": "2026-11-30T09:18:29.281Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b0791c1be9ac028980a8eb4d",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "EU Inc: eco warnt vor Hürden bei der digitalen Gründung",
+    "link": "https://onlinemarktplatz.de/295945/eu-inc-digitale-gruendung/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.280Z",
+    "deliveredAt": "2026-11-30T09:18:29.280Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7e2292e7e668aedd97c91db1",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Shopifys Black Friday: 111,23 Euro je Warenkorb, 23 Prozent grenzüberschreitende Bestellungen",
+    "link": "https://onlinemarktplatz.de/296713/shopifys-black-friday-2026-deutschland/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.280Z",
+    "deliveredAt": "2026-11-30T09:18:29.280Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "932c037580eb87a99718c1a6",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Klaviyos Händlerpanel meldet für Deutschland 20,4 Prozent Umsatzplus",
+    "link": "https://onlinemarktplatz.de/296712/klaviyos-haendlerpanel-november-2026/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.280Z",
+    "deliveredAt": "2026-11-30T09:18:29.280Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a5e87817aada88e6c96c9284",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Cyberangriff auf Bazaarvoice – dm informiert betroffene Kunden",
+    "link": "https://onlinemarktplatz.de/296724/cyberangriff-auf-bazaarvoice-dm/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T09:18:29.280Z",
+    "deliveredAt": "2026-11-30T09:18:29.280Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "777d26e15cab2c87ac977f9a",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom erweitert Kapazitäten an 112 Mobilfunkstandorten",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/telekom-erweitert-kapazitaeten-an-112-mobilfunkstandorten",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-11-30T09:18:29.272Z",
+    "deliveredAt": "2026-11-30T09:18:29.272Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "71654e3f43d2c43e12120519",
+    "source": "Galaxus Medienmitteilungen",
+    "sourceKey": "src-c4694153f4de0aba",
+    "sourceLabel": "Galaxus",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Auch Erwachsene stehen auf Adventskalender",
+    "link": "https://www.galaxus.de/de/page/auch-erwachsene-stehen-auf-adventskalender-44502",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-11-30T09:18:29.255Z",
+    "deliveredAt": "2026-11-30T09:18:29.255Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "8be651364371b8f15c037f02",
     "source": "Baidu QZ",
     "sourceKey": "0b16875f-ed8a-4824-948a-653a40b8121b",
@@ -10945,366 +11303,6 @@
     "publishedAt": null,
     "detectedAt": "2026-11-17T11:51:47.759Z",
     "deliveredAt": "2026-11-17T11:51:47.759Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3fc0ba0c97b6e8dd62165646",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to use Amazon’s price history feature",
-    "link": "https://www.aboutamazon.com/news/retail/how-to-check-amazon-price-history",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-17T02:56:42.037Z",
-    "deliveredAt": "2026-11-17T02:56:42.037Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "adff04645a2dcf530b2f56cf",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Black Friday 2026: HDE erwartet Rekord von 6,2 Mrd. Euro",
-    "link": "https://wortfilter.de/black-friday-2026-hde-umsatz/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-17T02:56:41.996Z",
-    "deliveredAt": "2026-11-17T02:56:41.996Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bc9933423d6711f593508064",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Feedbackgespräch Mitarbeiter: Schweigen im Lager rächt sich",
-    "link": "https://wortfilter.de/feedbackgespraech-mitarbeiter-onlinehaendler/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-17T02:56:41.996Z",
-    "deliveredAt": "2026-11-17T02:56:41.996Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0c48d06e2621ea26cd8afdb4",
-    "source": "Amazon Seller Events",
-    "sourceKey": "src-4a1336d19ad6bee0",
-    "sourceLabel": "Amazon Seller",
-    "groups": [
-      "Events"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "London, United Kingdom Nov 10 - 11, 2027 White & Private Label Expo London 2027",
-    "link": "https://amzsummits.com/events/white-private-label-expo-london-2027/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T02:56:41.937Z",
-    "deliveredAt": "2026-11-17T02:56:41.937Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b4b27173d800e443f63f577b",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Bringing Creators Home: Four Years of Walmart Creator",
-    "link": "https://corporate.walmart.com/news/2026/11/bringing-creators-home",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-16T19:53:35.885Z",
-    "deliveredAt": "2026-11-16T19:53:35.885Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8ba1230d971c66c277531f0e",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "The official ‘James Bond’ films in order: How to watch 007 on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/james-bond-movies-watch-prime-video",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6c0dee2faccf1b1ced70e861",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch Arnold Schwarzenegger in Prime’s new holiday ad",
-    "link": "https://www.aboutamazon.com/news/retail/arnold-schwarzenegger-amazon-holiday-ad-santa",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ab8dda4961f34b266c8a0cba",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Robert Pattinson is the new James Bond",
-    "link": "https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1090504bca8b38969e56592b",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Next 'James Bond' film: Everything you need to know",
-    "link": "https://www.aboutamazon.com/news/entertainment/next-james-bond-movie-latest-updates",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6fb0a785fbbaf856ae71a12b",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "5 ways Amazon is innovating to improve the experience of delivery drivers",
-    "link": "https://www.aboutamazon.com/news/transportation/innovating-the-amazon-driver-experience",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "11918603995988df651fe2c5",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch the teaser trailer for ‘Beast Games’ Season 3, coming to Prime Video December 16",
-    "link": "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.870Z",
-    "deliveredAt": "2026-11-16T19:53:35.870Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "74f341549db4b3ee7a63b872",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Haul Distributed Fulfillment available in Europe",
-    "link": "https://ecommercenews.eu/amazon-haul-distributed-fulfillment-available-in-europe/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.854Z",
-    "deliveredAt": "2026-11-16T19:53:35.854Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "13e1ce7e80f16f3a19a70541",
-    "source": "Wettbewerbszentrale",
-    "sourceKey": "src-24a9968f52923b9b",
-    "sourceLabel": "Wettbewerbszentrale",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Events",
-      "KI",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Rückblick: 16. Gesundheitsrechtstag (GRT)",
-    "link": "https://www.wettbewerbszentrale.de/rueckblick-16-gesundheitsrechtstag-grt/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.850Z",
-    "deliveredAt": "2026-11-16T19:53:35.850Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2aa2776a29fe1c275c52bf9c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgeld zurückfordern: Ohne Klausel kein Cent zurück",
-    "link": "https://wortfilter.de/weihnachtsgeld-zurueckfordern-arbeitgeber/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "66629cbcbde506a642fe8beb",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "BigCommerce Shopping Agent: KI-Assistent für Shops startet",
-    "link": "https://wortfilter.de/bigcommerce-shopping-agent/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2497136f35f61ce44c66ef51",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "BundID Hackerangriff: Konten gesperrt, Login nur mit Code",
-    "link": "https://wortfilter.de/bundid-hackerangriff/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
