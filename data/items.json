@@ -1,5 +1,117 @@
 [
   {
+    "guid": "8be651364371b8f15c037f02",
+    "source": "Baidu QZ",
+    "sourceKey": "0b16875f-ed8a-4824-948a-653a40b8121b",
+    "sourceLabel": "Baidu QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Baidu Announces Date of Board Resolution in Relation to Inaugural Cash Dividend",
+    "link": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-date-board-resolution-relation-inaugural-cash",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-11-30T01:21:49.691Z",
+    "deliveredAt": "2026-11-30T01:21:49.691Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b6600349191a9d1780f9a4e3",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Heizungspreise aktuell: Wie wenig dürft ihr heizen",
+    "link": "https://wortfilter.de/heizungspreise-aktuell-mindesttemperatur/",
+    "pageDate": "29.11.2026",
+    "publishedAt": "2026-11-29T12:00:00.000Z",
+    "detectedAt": "2026-11-30T01:21:49.637Z",
+    "deliveredAt": "2026-11-30T01:21:49.637Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5b717bbd19706c1baa2aab89",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Claude Skills: Top 20 auf GitHub – die besten für Händler",
+    "link": "https://wortfilter.de/claude-skills-top-20/",
+    "pageDate": "29.11.2026",
+    "publishedAt": "2026-11-29T12:00:00.000Z",
+    "detectedAt": "2026-11-30T01:21:49.637Z",
+    "deliveredAt": "2026-11-30T01:21:49.637Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "14517f4bfaf4385cd537d26e",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "MCP-Server für Claude: 5 Top-Listen plus eine für Händler",
+    "link": "https://wortfilter.de/mcp-server-claude-top-listen/",
+    "pageDate": "29.11.2026",
+    "publishedAt": "2026-11-29T12:00:00.000Z",
+    "detectedAt": "2026-11-30T01:21:49.637Z",
+    "deliveredAt": "2026-11-30T01:21:49.637Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b6e106a8ad1b5f7402e073c2",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Sven Asböck ist tot: DTG-Gründer überraschend gestorben",
+    "link": "https://wortfilter.de/sven-asboeck-verstorben/",
+    "pageDate": "29.11.2026",
+    "publishedAt": "2026-11-29T12:00:00.000Z",
+    "detectedAt": "2026-11-30T01:21:49.636Z",
+    "deliveredAt": "2026-11-30T01:21:49.636Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "62fdefe0f1cf59f6fc796908",
     "source": "DM",
     "sourceKey": "src-fd6e846f7c6683bc",
@@ -11193,119 +11305,6 @@
     "publishedAt": "2026-11-16T12:00:00.000Z",
     "detectedAt": "2026-11-16T19:53:35.824Z",
     "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "49b2c68069c266f7c074aeec",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Qoo10 Datenleck: eBay-Tochter meldet Zugriff auf Kundendaten",
-    "link": "https://wortfilter.de/qoo10-datenleck/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "231a74af3fdf30029bada3b7",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Falsche Rolex im Paket: Händler trägt 27.499 € Versandrisiko",
-    "link": "https://wortfilter.de/versandrisiko-rolex-lg-landau/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b1d5a0dcd6435385aea34629",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgeschäft Paketdienste: Prognosen im Faktencheck",
-    "link": "https://wortfilter.de/weihnachtsgeschaeft-paketdienste-prognose-2026/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.824Z",
-    "deliveredAt": "2026-11-16T19:53:35.824Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9c02b13a26d418ce57160e9d",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Baidu Quartalszahlen 2026: KI-Cloud wächst, Werbung schrumpft",
-    "link": "https://onlinemarktplatz.de/295799/baidu-quartalszahlen-2026-q3/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T19:53:35.822Z",
-    "deliveredAt": "2026-11-16T19:53:35.822Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1b45191966bdf016521b6f14",
-    "source": "Handelskraft",
-    "sourceKey": "src-6c1c923af06aedde",
-    "sourceLabel": "Handelskraft",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Decision Model Jev, Kev & Co.: Ein KI-Tool für mehr Einordnung und weniger Text",
-    "link": "https://www.handelskraft.de/decision-model-ki-tool-fuer-mehr-einordnung/",
-    "pageDate": "16.11.2026",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "detectedAt": "2026-11-16T13:39:23.744Z",
-    "deliveredAt": "2026-11-16T13:39:23.744Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
