@@ -1,5 +1,96 @@
 [
   {
+    "guid": "ec545e0e9fd5bee791bdd146",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "eBay Live in Germany: ‘trading volume has septupled’",
+    "link": "https://ecommercenews.eu/ebay-live-in-germany-trading-volume-has-septupled/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T12:02:13.297Z",
+    "deliveredAt": "2026-11-30T12:02:13.297Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "777b142077641a1c5c498d56",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Wie unseriös kann man sein? Idealo: „Ja!“",
+    "link": "https://wortfilter.de/idealo-jackpot-keine-stellungnahme/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T12:02:13.271Z",
+    "deliveredAt": "2026-11-30T12:02:13.271Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "20e7ae0b661f8df823bc6395",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Market Sync für Shopify und WooCommerce – was die Marktplatz-App kann und kostet",
+    "link": "https://onlinemarktplatz.de/296004/market-sync-funktionen-kosten/",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T12:02:13.271Z",
+    "deliveredAt": "2026-11-30T12:02:13.271Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8eb4aece58f20c5f6500e719",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Hülsenfrüchte zu Weihnachten? Mit diesen Tipps und Fakten Hülsenfrüchte richtig zubereiten",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/huelsenfruechte-zu-weihnachten-mit-diesen-tipps-und-fakten-huelsenfruechte-richtig-zubereiten-127655",
+    "pageDate": "30.11.2026",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "detectedAt": "2026-11-30T12:02:13.267Z",
+    "deliveredAt": "2026-11-30T12:02:13.267Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "9d89ad3ac8ea14c31b746d64",
     "source": "Ifhkoeln",
     "sourceKey": "src-ce9e70954500f828",
@@ -11204,98 +11295,6 @@
     "priority": 2,
     "title": "Heimliche KI-Nutzung trotz Verbot: Wann es den Job kostet",
     "link": "https://wortfilter.de/heimliche-ki-nutzung-homeoffice/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.814Z",
-    "deliveredAt": "2026-11-17T11:51:47.814Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6374fa222c3207f7f04a7e2c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "CCD II Rechnungskauf: Ab 20. November wird BNPL zum Kredit",
-    "link": "https://wortfilter.de/ccd-ii-rechnungskauf/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.814Z",
-    "deliveredAt": "2026-11-17T11:51:47.814Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6ac31c7b1c952c9b825719bd",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Werbung mit Selbstverständlichkeiten: OLG kippt „0 % PFOA“",
-    "link": "https://wortfilter.de/werbung-mit-selbstverstaendlichkeiten-pfoa/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.814Z",
-    "deliveredAt": "2026-11-17T11:51:47.814Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a3b32d007a44c42dc78bf250",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Sachgrundlose Befristung: Entwurf erlaubt 4 statt 2 Jahre",
-    "link": "https://wortfilter.de/sachgrundlose-befristung-vier-jahre/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.814Z",
-    "deliveredAt": "2026-11-17T11:51:47.814Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "39ba09d51db066cd351e28ed",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Neues Produkthaftungsgesetz: Wer schweigt, haftet unbegrenzt",
-    "link": "https://wortfilter.de/neues-produkthaftungsgesetz-haendler/",
     "pageDate": "17.11.2026",
     "publishedAt": "2026-11-17T12:00:00.000Z",
     "detectedAt": "2026-11-17T11:51:47.814Z",
