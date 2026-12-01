@@ -1,5 +1,741 @@
 [
   {
+    "guid": "4ef58aea78e102055fe68f5a",
+    "source": "Handelskraft",
+    "sourceKey": "src-6c1c923af06aedde",
+    "sourceLabel": "Handelskraft",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Agentic Commerce: Wie KI-Agenten den Handel verändern",
+    "link": "https://www.handelskraft.de/agentic-commerce-handel-der-zukunft/",
+    "pageDate": "Tue, 01 Dec 2026 09:10:00 +0000",
+    "publishedAt": "2026-12-01T09:10:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.373Z",
+    "deliveredAt": "2026-12-01T12:15:19.373Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c0a17f938cf863373db9d166",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster",
+    "link": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d4df248d50f9070c1f296a61",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+    "link": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c89c36e776a9362b9eb7cf52",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Launch in under a minute, scale to millions with AWS Amplify",
+    "link": "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1086b484edf5f024b7edc1de",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+    "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b2679d9e92f5fc6a0c4b1900",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "2026 Delivered: See your year in music, podcasts, and audiobooks on Amazon Music",
+    "link": "https://www.aboutamazon.com/news/entertainment/amazon-music-delivered-streaming-insights",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a574aebd4d2595a13d436ada",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "The most-streamed artists, songs, and albums of 2026 on Amazon Music",
+    "link": "https://www.aboutamazon.com/news/entertainment/amazon-music-most-streamed-2026",
+    "pageDate": "Nov. 30, 2026",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e8cf55b7675144feff6fe1c3",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "What’s new on Prime Video in December 2026, including the final season of ‘Maxton Hall’ and new holiday movie ‘The Man with the Bag’",
+    "link": "https://www.aboutamazon.com/news/entertainment/prime-video-december-films-shows-sports-2026",
+    "pageDate": "Dec. 1, 2026",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.360Z",
+    "deliveredAt": "2026-12-01T12:15:19.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8687dce0d489dd0bebb0bc3c",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Night time economy shrinks in third quarter as taxes and costs take toll",
+    "link": "https://nielseniq.com/global/en/news-center/2026/night-time-economy-shrinks-in-third-quarter-as-taxes-and-costs-take-toll/",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.357Z",
+    "deliveredAt": "2026-12-01T12:15:19.357Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d1275bb2df4ef0098a1b9b74",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "01.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2371889/G&Uuml;NTHER%20GFRERRER%20LEITET%20STRATEGISCHE%20NETZWERKPLANUNG%20&amp;%20-STEUERUNG%20DER%20POST",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.356Z",
+    "deliveredAt": "2026-12-01T12:15:19.356Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "aae15d5bfd1dcd41dac516a6",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "GÜNTHER GFRERRER LEITET STRATEGISCHE NETZWERKPLANUNG & -STEUERUNG DER POST",
+    "link": "https://news.post.at/presse/de/post/id/2371889/G%26Uuml%3BNTHER%20GFRERRER%20LEITET%20STRATEGISCHE%20NETZWERKPLANUNG%20%26amp%3B%20-STEUERUNG%20DER%20POST",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.356Z",
+    "deliveredAt": "2026-12-01T12:15:19.356Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7faa1d2359d08a221464a848",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Preise zum Nikolaus: Schokoladen im Oktober 2026 um 0,5 % günstiger als ein Jahr zuvor",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_49_p002.html",
+    "pageDate": "Tue, 1 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-01T07:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.349Z",
+    "deliveredAt": "2026-12-01T12:15:19.349Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bb75ed0b8d50f7f10643e465",
+    "source": "Wettbewerbszentrale",
+    "sourceKey": "src-24a9968f52923b9b",
+    "sourceLabel": "Wettbewerbszentrale",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Events",
+      "KI",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "LG Heilbronn: Bezeichnung „NO BUTTER“ für veganes Streichfett unzulässig",
+    "link": "https://www.wettbewerbszentrale.de/lg-heilbronn-bezeichnung-no-butter-fuer-veganes-streichfett-unzulaessig/",
+    "pageDate": "Tue, 01 Dec 2026 06:35:36 +0000",
+    "publishedAt": "2026-12-01T06:35:36.000Z",
+    "detectedAt": "2026-12-01T12:15:19.347Z",
+    "deliveredAt": "2026-12-01T12:15:19.347Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1f70126f876b001936aa1476",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Could the AI boom threaten financial stability?",
+    "link": "https://www.ecb.europa.eu/press/tvservices/podcast/html/index.en.html",
+    "pageDate": "1 December 2026",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.328Z",
+    "deliveredAt": "2026-12-01T12:15:19.328Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "b92aa937808451fbdf60808f",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Itchy feet, tighter budgets? How households adapt their holidays",
+    "link": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+    "pageDate": "1 December 2026",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.328Z",
+    "deliveredAt": "2026-12-01T12:15:19.328Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0a1d172683b4da82b3376cf8",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "The digital euro will complement cash",
+    "link": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+    "pageDate": "1 December 2026",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.328Z",
+    "deliveredAt": "2026-12-01T12:15:19.328Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bf35a8c1c8fa90331431c5a9",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Rentenreform: Gesetzesentwurf bleibt Stückwerk – HDE warnt vor Abschaffung der Minijobs durch die Hintertür",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15455-rentenreform-gesetzesentwurf-bleibt-stueckwerk-hde-warnt-vor-abschaffung-der-minijobs-durch-die-hintertuer",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-01T12:15:19.324Z",
+    "deliveredAt": "2026-12-01T12:15:19.324Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "36e43c68254f7cf2aea92b5f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Shopify Black Friday 2026: Düsseldorf schlägt Berlin",
+    "link": "https://wortfilter.de/shopify-black-friday-2026/",
+    "pageDate": "Tue, 01 Dec 2026 04:20:44 +0000",
+    "publishedAt": "2026-12-01T04:20:44.000Z",
+    "detectedAt": "2026-12-01T12:15:19.323Z",
+    "deliveredAt": "2026-12-01T12:15:19.323Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5d4e287572f6f3dc48289a76",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Farbpsychologie im Onlineshop: 10 Tipps aus 12 Studien",
+    "link": "https://wortfilter.de/farbpsychologie-onlineshop-studien-tipps/",
+    "pageDate": "Tue, 01 Dec 2026 05:19:59 +0000",
+    "publishedAt": "2026-12-01T05:19:59.000Z",
+    "detectedAt": "2026-12-01T12:15:19.323Z",
+    "deliveredAt": "2026-12-01T12:15:19.323Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "29ae40cbc3468dd5510d3bf1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Joybuy Robotik: Rund 70 Prozent der Käufer sind Neukunden",
+    "link": "https://wortfilter.de/joybuy-robotik-neukunden/",
+    "pageDate": "Tue, 01 Dec 2026 06:32:12 +0000",
+    "publishedAt": "2026-12-01T06:32:12.000Z",
+    "detectedAt": "2026-12-01T12:15:19.323Z",
+    "deliveredAt": "2026-12-01T12:15:19.323Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5b74315b214204a99d83395e",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "China-KI für Onlinehändler: Telefon-KI für rund 4 US-Cent/Minute",
+    "link": "https://wortfilter.de/china-ki-onlinehaendler-kosten/",
+    "pageDate": "Tue, 01 Dec 2026 09:19:40 +0000",
+    "publishedAt": "2026-12-01T09:19:40.000Z",
+    "detectedAt": "2026-12-01T12:15:19.323Z",
+    "deliveredAt": "2026-12-01T12:15:19.323Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6678e029d435aa5bdb5d2a74",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Temu Jahresbilanz 2026: 9 Preise, die 200-Mio-Strafe fehlt",
+    "link": "https://wortfilter.de/temu-jahresbilanz-2026/",
+    "pageDate": "Tue, 01 Dec 2026 12:09:31 +0000",
+    "publishedAt": "2026-12-01T12:09:31.000Z",
+    "detectedAt": "2026-12-01T12:15:19.323Z",
+    "deliveredAt": "2026-12-01T12:15:19.323Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4f66925e3419e48e0d0a12a9",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Black Week 2026 sorgt für Spitzenvolumen und Hochbetrieb in DHL-Netzwerken",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/black-week-2026-sorgt-fuer-spitzenvolumen-und-hochbetrieb-in-dhl-netzwerken.html",
+    "pageDate": "01.12.2026, 13:00 MEZ DHL EXPRESSDHL ECOMMERCE",
+    "publishedAt": null,
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8a39d44a08079c377eab2831",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Amazon greift mit drei Office-Apps Microsoft und Google an",
+    "link": "https://onlinemarktplatz.de/296838/aws-quick-office-apps-ki-agenten/",
+    "pageDate": "Tue, 01 Dec 2026 05:34:50 +0000",
+    "publishedAt": "2026-12-01T05:34:50.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "27e7bfe25132211e4c643bb5",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Amazon Connect Customer erweitert KI für Retouren und Erstattungen",
+    "link": "https://onlinemarktplatz.de/296821/amazon-connect-customer-ki/",
+    "pageDate": "Tue, 01 Dec 2026 07:01:28 +0000",
+    "publishedAt": "2026-12-01T07:01:28.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b4256762ad77cb1b57ec4f59",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Shopify Payments parallel nutzen – mit 1,25 Prozent Aufschlag",
+    "link": "https://onlinemarktplatz.de/296889/shopify-payments-parallel/",
+    "pageDate": "Tue, 01 Dec 2026 07:25:26 +0000",
+    "publishedAt": "2026-12-01T07:25:26.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1289a5e25a70c25e1483b63a",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "EU-Digitalsteuer für Marktplätze findet laut von der Leyen breite Unterstützung",
+    "link": "https://onlinemarktplatz.de/296822/eu-digitalsteuer-fuer-marktplaetze/",
+    "pageDate": "Tue, 01 Dec 2026 07:59:41 +0000",
+    "publishedAt": "2026-12-01T07:59:41.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "20c4e83e1d63f57fd596c5b4",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Geplante EU-Abgabe auf Elektroaltgeräte: Handel warnt vor Mehrkosten",
+    "link": "https://onlinemarktplatz.de/296452/eu-abgabe-auf-elektroaltgeraete/",
+    "pageDate": "Tue, 01 Dec 2026 08:28:38 +0000",
+    "publishedAt": "2026-12-01T08:28:38.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "077b68ca3a9e72aafe52fe2f",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "KI beeinflusst Kaufentscheidungen schon vor dem Shopbesuch",
+    "link": "https://onlinemarktplatz.de/296333/ki-beeinflusst-kaufentscheidungen/",
+    "pageDate": "Tue, 01 Dec 2026 11:19:00 +0000",
+    "publishedAt": "2026-12-01T11:19:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.322Z",
+    "deliveredAt": "2026-12-01T12:15:19.322Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8ee162d4a7dc213609f13359",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Fisch zu Weihnachten: Tipps für einen nachhaltigen Einkauf",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/fisch-zu-weihnachten-tipps-fuer-einen-nachhaltigen-einkauf-127684",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.318Z",
+    "deliveredAt": "2026-12-01T12:15:19.318Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "97f89a3b44ffeeeecf296008",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Versicherungsmakler XXV Versicherungen schob Verbraucher:innen Beratungsverzicht unter",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/versicherungsmakler-xxv-versicherungen-schob-verbraucherinnen-beratungsverzicht-unter-127682",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.316Z",
+    "deliveredAt": "2026-12-01T12:15:19.316Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "599e07c7ce5045543832b307",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "01.12.2026Gesundheitsdaten: Falsche Einträge, echte Konsequenzen",
+    "link": "https://www.vzbv.de/pressemitteilungen/gesundheitsdaten-falsche-eintraege-echte-konsequenzen",
+    "pageDate": "01.12.2026",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "detectedAt": "2026-12-01T12:15:19.314Z",
+    "deliveredAt": "2026-12-01T12:15:19.314Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0f85dcfc0319873996fb1528",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Viermal Platz eins: Telekom gewinnt alle großen Mobilfunknetztests in Deutschland",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/viermal-platz-eins-telekom-gewinnt-alle-grossen-mobilfunknetztests-in-deutschland",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-01T12:15:19.311Z",
+    "deliveredAt": "2026-12-01T12:15:19.311Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "8925981273462af64504616c",
     "source": "Kaufland",
     "sourceKey": "src-824d896356b1a926",
@@ -8,8 +744,7 @@
       "Firmen"
     ],
     "tags": [
-      "E-Commerce",
-      "Unternehmensstrategie"
+      "E-Commerce"
     ],
     "priority": 2,
     "title": "Kaufland eröffnet neue Filiale in Berlin und belebt damit das Schloss-Straßen-Center",
@@ -10559,761 +11294,6 @@
     "publishedAt": "2026-11-18T12:00:00.000Z",
     "detectedAt": "2026-11-18T02:55:45.426Z",
     "deliveredAt": "2026-11-18T02:55:45.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0dd339d98730620190d6a351",
-    "source": "Uber",
-    "sourceKey": "src-9ca710b31d1e337a",
-    "sourceLabel": "Uber",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Events",
-      "Quartalszahlen",
-      "Logistik",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Uber Eats and Kohl’s Team Up to Make Holiday Shopping Easier With Nationwide On-Demand Delivery",
-    "link": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Eats-and-Kohls-Team-Up-to-Make-Holiday-Shopping-Easier-With-Nationwide-On-Demand-Delivery/default.aspx",
-    "pageDate": "November 17, 2026",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.892Z",
-    "deliveredAt": "2026-11-17T20:55:15.892Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "56cf3707da405a1e2e54ea2e",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "How to Make Walmart’s Holiday Meal Basket Your Own",
-    "link": "https://corporate.walmart.com/news/2026/11/how-to-make-walmarts-holiday-meal-basket-your-own",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T20:55:15.889Z",
-    "deliveredAt": "2026-11-17T20:55:15.889Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null,
-    "duplicateSources": [
-      "Walmart QZ"
-    ]
-  },
-  {
-    "guid": "2987d85d5488f1f897f5e520",
-    "source": "Ebayinc",
-    "sourceKey": "src-15b135037542f2c3",
-    "sourceLabel": "Ebayinc",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "E-Commerce",
-      "Studien & Marktdaten",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "eBay reveals the collectibles that defined 2026",
-    "link": "https://www.ebayinc.com/stories/news/ebay-reveals-the-collectibles-that-defined-2026/",
-    "pageDate": "Nov 17, 2026 Collectibles",
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T20:55:15.887Z",
-    "deliveredAt": "2026-11-17T20:55:15.887Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "be144277d0c67e173c84ffa6",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "5 ways Amazon is supporting US communities in 2026, from free meals to affordable homes",
-    "link": "https://www.aboutamazon.com/news/community/amazon-community-impact-2026",
-    "pageDate": "Nov. 17, 2026",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.883Z",
-    "deliveredAt": "2026-11-17T20:55:15.883Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e34eb27aa09008f0016f198c",
-    "source": "Target QZ",
-    "sourceKey": "src-ba300714de43cc5d",
-    "sourceLabel": "Target QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Events"
-    ],
-    "priority": 2,
-    "title": "Target Corporation to Webcast 3rd Quarter Earnings Conference Call on Wednesday, November 18, 2026",
-    "link": "https://corporate.target.com/press/release/2026/11/target-corporation-to-webcast-3rd-quarter-earnings-conference-call-on-wednesday,-november-18,-2026",
-    "pageDate": "November 18, 2026",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.852Z",
-    "deliveredAt": "2026-11-17T20:55:15.852Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b4c484a8fbd69714b97f7f00",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Meldung:, 17.11.2026 Energiewende, aber sicher: BSI übergibt Zertifikate an DZG Metering und Kiwigrid Sicherheit ist Voraussetzung für die Digitalisierung der Energiewende. Auf den metering days in Fulda hat das BSI am 17. November 2026 mehrere Zertifikate an zwei Hersteller innovativer digitaler Steuerungen übergeben.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/Zertifikate_DZG-Metering-Kiwigrid_261117.html",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.851Z",
-    "deliveredAt": "2026-11-17T20:55:15.851Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7012d7cfe35ac255995132a6",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "BugMeNot eingestellt: Nach 23 Jahren bleibt nur ein Rätsel",
-    "link": "https://wortfilter.de/bugmenot-eingestellt/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8eab4bdf2945bd21a6413441",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Contabo Sicherheitsvorfall: Alle VNC-Passwörter zurückgesetzt",
-    "link": "https://wortfilter.de/contabo-sicherheitsvorfall/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "93cc55547f0095043baeabcc",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "eBays KI verschiebt Fälle zugunsten der Verkäufer",
-    "link": "https://wortfilter.de/ebays-ki-rueckgabe-assistent/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "92f78bba10e2b57bd20cf18d",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Illegale Produkte: Nicht nur Temu – auch Amazon und eBay",
-    "link": "https://wortfilter.de/illegale-produkte-temu-amazon-ebay/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7d658917b9a218c1a0a64843",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Mehr Chancen durch weniger Bürokratie: Rocco Bräuniger von Amazon und Alexander Giersz von CALCUSO im #UdZ Podcast zum Amazon Marketplace",
-    "link": "https://wortfilter.de/buerokratieabbau-onlinehandel-amazon-calcuso/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "07dcd6ce3952622f94bee797",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "E-Mail-Betrug: 43 % löschen Mails, denen sie nicht trauen",
-    "link": "https://wortfilter.de/e-mail-betrug-digicert-studie/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f3213bfe63272ca283d43442",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Künstliche Verknappung: Das Skript kannte nur die Uhrzeit",
-    "link": "https://wortfilter.de/kuenstliche-verknappung-onlineshop-javascript/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2019770de0cd28a60551b92f",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Mehr Kommentare: 5 Sätze statt „Hinterlasse eine Antwort“",
-    "link": "https://wortfilter.de/mehr-kommentare-bewertungen/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.849Z",
-    "deliveredAt": "2026-11-17T20:55:15.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2e7daa7957eff13bba1984f9",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Haul Distributed Fulfillment: Amazon nimmt FBA-Angebote in Europa auf",
-    "link": "https://onlinemarktplatz.de/295829/haul-distributed-fulfillment-europa/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "59927486eef29a86ca5f990e",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "AWS Emulator: Amazon lässt KI-Agenten Cloud-Testwerkzeug bauen",
-    "link": "https://onlinemarktplatz.de/295562/aws-emulator-ki-agenten-cloud-tests/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5603db7c107e4923a8892170",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Galaxus MCP öffnet 13 Millionen Produkte für KI-Assistenten",
-    "link": "https://onlinemarktplatz.de/295568/galaxus-mcp-produktsuche-ki-assistenten/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6669602bb9dc8a8624fe5f1f",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Ottos KI-Kaufberatung: Was hinter elf Gesprächsrunden und doppelter Conversion steckt",
-    "link": "https://onlinemarktplatz.de/295706/ottos-ki-kaufberatung-conversion-k5/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d589db33a71eb96bb69e4bda",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Podcast: Amazon Hybrid Selling – Rick Heitmann über D2C und Prime Video Ads",
-    "link": "https://onlinemarktplatz.de/295282/amazon-hybrid-selling-podcast/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3dd53d549932a78d65d67bf4",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "JD.com Q3 2026: Mehr Gewinn, hoher Geldabfluss",
-    "link": "https://onlinemarktplatz.de/295849/jd-com-q3-2026-gewinn-cashflow/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.847Z",
-    "deliveredAt": "2026-11-17T20:55:15.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6c808d44258cb1bba5c1cd69",
-    "source": "Qonto Presse",
-    "sourceKey": "src-35d9eee1a02b99dd",
-    "sourceLabel": "Qonto",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Qonto erhält die Banklizenz: ein wichtiger Schritt in der europäischen Entwicklung",
-    "link": "https://qonto-assets.s3.eu-central-1.amazonaws.com/blog/images/cache/20261117_pm_qonto%20erha%CC%88lt%20die%20banklizenz.pdf",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T20:55:15.820Z",
-    "deliveredAt": "2026-11-17T20:55:15.820Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0b83aef50c46f9689ad15800",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Digitalministerkonferenz: eco fordert einfachere und vollständig digitale Unternehmensgründung in Europa",
-    "link": "https://www.eco.de/presse/digitalministerkonferenz-eco-fordert-einfachere-und-vollstaendig-digitale-unternehmensgruendung-in-europa/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T20:55:15.793Z",
-    "deliveredAt": "2026-11-17T20:55:15.793Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e3bbacaab54dafe6f33d78ee",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Strompreis-Entlastung geht an Rechenzentren vorbei – eco Allianz fordert Nachbesserungen",
-    "link": "https://www.eco.de/presse/strompreis-entlastung-geht-an-rechenzentren-vorbei-eco-allianz-fordert-nachbesserungen/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T20:55:15.793Z",
-    "deliveredAt": "2026-11-17T20:55:15.793Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "426265559159de24359340eb",
-    "source": "JD QZ",
-    "sourceKey": "544a57fa-8f6d-4d8f-8205-461caa30a5d1",
-    "sourceLabel": "JD QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "JD.com Announces Third Quarter 2026 Results",
-    "link": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T11:51:47.871Z",
-    "deliveredAt": "2026-11-17T11:51:47.871Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6333ef37708efcf80120d18c",
-    "source": "JD QZ",
-    "sourceKey": "544a57fa-8f6d-4d8f-8205-461caa30a5d1",
-    "sourceLabel": "JD QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "JD.com Inc 3Q2026 Financial and Operational Highlights",
-    "link": "https://ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2026/11/17/17-54-00/JD.com%20Inc%202026Q3%20Financial%20and%20Operational%20Highlights.pdf",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-17T11:51:47.871Z",
-    "deliveredAt": "2026-11-17T11:51:47.871Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8482ac577dbe1c167419b037",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "FRITZ schließt Wero an",
-    "link": "https://demoshops.de/fritzbox-wero-bezahlen/",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.864Z",
-    "deliveredAt": "2026-11-17T11:51:47.864Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "477380c16be6a58f550fbf33",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "‘The Odyssey’ is out now on Prime Video. Here's how to watch.",
-    "link": "https://www.aboutamazon.com/news/entertainment/the-odyssey-christopher-nolan-prime-video",
-    "pageDate": "Nov. 17, 2026",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.849Z",
-    "deliveredAt": "2026-11-17T11:51:47.849Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "da499a48e56617ae767a0c42",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Inside Amazon’s new Tokyo office with views of Japan's iconic Tokyo Tower",
-    "link": "https://www.aboutamazon.com/news/amazon-offices/amazon-tokyo-office-photos",
-    "pageDate": "Nov. 16, 2026",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.849Z",
-    "deliveredAt": "2026-11-17T11:51:47.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cca0df3010db675785cfcb33",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon sets goal to cut electricity carbon intensity 65% by 2030",
-    "link": "https://www.aboutamazon.com/news/sustainability/amazon-carbon-intensity-goal-electricity-emissions",
-    "pageDate": "Nov. 17, 2026",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.849Z",
-    "deliveredAt": "2026-11-17T11:51:47.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d55e4492b4366354d60ecdf1",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon to invest $7 billion in renewable energy in India by 2030",
-    "link": "https://www.aboutamazon.com/news/sustainability/amazon-investment-india-renewable-energy",
-    "pageDate": "Nov. 17, 2026",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.849Z",
-    "deliveredAt": "2026-11-17T11:51:47.849Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9ec32042ef6b3b676ecc1685",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "Bis zu 30 Prozent niedrigeres Elterngeld setzt Anreiz zu einer gleichmäßigeren Aufteilung // ZEW-Analyse zur geplanten Reform des Elterngelds",
-    "link": "https://www.zew.de/presse/pressearchiv/bis-zu-30-prozent-niedrigeres-elterngeld-setzt-anreiz-zu-einer-gleichmaessigeren-aufteilung",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.847Z",
-    "deliveredAt": "2026-11-17T11:51:47.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c9cdddbf50bf4247298d9618",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "Verbesserung der Erwartungen im November // Der ZEW-Indikator liegt bei plus 35,6 Punkten",
-    "link": "https://www.zew.de/presse/pressearchiv/verbesserung-der-erwartungen-im-november",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.847Z",
-    "deliveredAt": "2026-11-17T11:51:47.847Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c832c6d517e53b28d4318409",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "ZEW-Ökonom Friedrich Heinemann zur Diskussion um EZB-Spitze // „Brunnermeiers US-Perspektive ist von Vorteil für den EZB-Rat“",
-    "link": "https://www.zew.de/presse/pressearchiv/zew-oekonom-friedrich-heinemann-zur-diskussion-um-ezb-spitze",
-    "pageDate": "17.11.2026",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "detectedAt": "2026-11-17T11:51:47.847Z",
-    "deliveredAt": "2026-11-17T11:51:47.847Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
