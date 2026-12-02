@@ -1,5 +1,25 @@
 [
   {
+    "guid": "9f76ca712a8454dcaaf8e8c2",
+    "source": "Deloitte",
+    "sourceKey": "src-ee546a6472b48b72",
+    "sourceLabel": "Deloitte",
+    "groups": [
+      "Research"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Produktivität in der deutschen Industrie fällt gegenüber Polen, Tschechien und Schweiz stark zurück",
+    "link": "https://www.deloitte.com/de/de/about/press-room/produktivit-in-der-deutschen-industrie-faellt-gegenueber-polen,-tschechien-und-schweiz-stark-zurueck.html",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-02T10:54:31.727Z",
+    "deliveredAt": "2026-12-02T10:54:31.727Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "2b2be2db277984a1f3dde6b2",
     "source": "PayPal US",
     "sourceKey": "src-036682c8cc9a64e1",
@@ -424,26 +444,6 @@
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "detectedAt": "2026-12-02T10:14:12.310Z",
     "deliveredAt": "2026-12-02T10:14:12.310Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8bffa02617f9e081e5d51212",
-    "source": "Wero",
-    "sourceKey": "src-b3076904e4e4545a",
-    "sourceLabel": "Wero",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Media & insights",
-    "link": "https://epicompany.eu/media-insights/media-insights/wero-and-bnpparibas-join-forces-for-telethon",
-    "pageDate": "December 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.957Z",
-    "deliveredAt": "2026-12-02T04:02:07.957Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
