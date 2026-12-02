@@ -1,5 +1,434 @@
 [
   {
+    "guid": "2b2be2db277984a1f3dde6b2",
+    "source": "PayPal US",
+    "sourceKey": "src-036682c8cc9a64e1",
+    "sourceLabel": "PayPal US",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [
+      "Unternehmensnews",
+      "Payment"
+    ],
+    "priority": 2,
+    "title": "PayPal and Venmo Commit More Than $3.5 Million in Giving Tuesday Donation Matches",
+    "link": "https://newsroom.paypal-corp.com/2026-12-01-PayPal-and-Venmo-Commit-More-Than-3-5-Million-in-Giving-Tuesday-Donation-Matches",
+    "pageDate": "Tue, 01 Dec 2026 18:12:00 -0500",
+    "publishedAt": "2026-12-01T23:12:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.404Z",
+    "deliveredAt": "2026-12-02T10:14:12.404Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6094110a6cd6cf0b3a7f8707",
+    "source": "Wero",
+    "sourceKey": "src-b3076904e4e4545a",
+    "sourceLabel": "Wero",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Media & insights",
+    "link": "https://epicompany.eu/media-insights/wero-and-bnpparibas-join-forces-for-telethon",
+    "pageDate": "December 2, 2026",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.403Z",
+    "deliveredAt": "2026-12-02T10:14:12.403Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "aa103422df2464085b929dae",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to watch 'The Man with the Bag' on Prime Video, the holiday heist movie starring Arnold Schwarzenegger as Santa",
+    "link": "https://www.aboutamazon.com/news/entertainment/the-man-with-the-bag-arnold-schwarzenegger-christmas-movie-prime-video",
+    "pageDate": "Dec. 2, 2026",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.386Z",
+    "deliveredAt": "2026-12-02T10:14:12.386Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "163ff468e89b901728f3c9c0",
+    "source": "Mittelstand Digital",
+    "sourceKey": "src-3fbff5b0f3b52fe1",
+    "sourceLabel": "Mittelstand Digital",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Comic zur Händlerlösung Elly Tille",
+    "link": "https://digitalzentrumhandel.de/author/josephine-seiffert/",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.380Z",
+    "deliveredAt": "2026-12-02T10:14:12.380Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "ab32f9ded52de6805b906426",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "42 % der 16- bis 74-Jährigen in Deutschland nutzen 2026 generative KI-Tools",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
+    "pageDate": "Wed, 2 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-02T07:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.371Z",
+    "deliveredAt": "2026-12-02T10:14:12.371Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bc1687c01ae5ab21deceeb16",
+    "source": "Wettbewerbszentrale",
+    "sourceKey": "src-24a9968f52923b9b",
+    "sourceLabel": "Wettbewerbszentrale",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Events",
+      "KI",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "BGH verhandelt über Pauschalpreise und freie Apothekenwahl in der Telemedizin",
+    "link": "https://www.wettbewerbszentrale.de/bgh-verhandelt-ueber-pauschalpreise-und-freie-apothekenwahl-in-der-telemedizin-2/",
+    "pageDate": "Wed, 02 Dec 2026 07:37:28 +0000",
+    "publishedAt": "2026-12-02T07:37:28.000Z",
+    "detectedAt": "2026-12-02T10:14:12.368Z",
+    "deliveredAt": "2026-12-02T10:14:12.368Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bb93f1b0445a0e38d297ba0f",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Progress on the digital euro project",
+    "link": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html",
+    "pageDate": "2 December 2026",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.346Z",
+    "deliveredAt": "2026-12-02T10:14:12.346Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "369124ec6dba0f84827c0243",
+    "source": "BSI",
+    "sourceKey": "src-64a086442adaeeab",
+    "sourceLabel": "BSI",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": ", Bonn, 02.12.2026 Bescherung für Cyberkriminelle? BSI warnt vor Online-Betrug in der Vorweihnachtszeit Cyberkriminelle nutzen die erhöhte Kaufbereitschaft und den vorweihnachtlichen Trubel jedoch gezielt aus: Das Bundesamt für Sicherheit in der Informationstechnik (BSI) ruft daher zu besonderer Vorsicht auf.",
+    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261202_Online-Betrug-Weihnachtsgeschaeft.html",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.342Z",
+    "deliveredAt": "2026-12-02T10:14:12.342Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b5d3dd2dbb26ad76d36981bc",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Warren Buffett ist tot: Start als Händler mit knapp 17 % Marge",
+    "link": "https://wortfilter.de/warren-buffett-tot/",
+    "pageDate": "Wed, 02 Dec 2026 05:51:46 +0000",
+    "publishedAt": "2026-12-02T05:51:46.000Z",
+    "detectedAt": "2026-12-02T10:14:12.341Z",
+    "deliveredAt": "2026-12-02T10:14:12.341Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bbb43c814c3f4bebf7d53d99",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon-Lager Zweibrücken live: Roboter, Tempo, kein Stau",
+    "link": "https://wortfilter.de/amazon-zweibruecken-scn04/",
+    "pageDate": "Wed, 02 Dec 2026 09:00:53 +0000",
+    "publishedAt": "2026-12-02T09:00:53.000Z",
+    "detectedAt": "2026-12-02T10:14:12.341Z",
+    "deliveredAt": "2026-12-02T10:14:12.341Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9a585c214b9d99988800d0c6",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Googles Werbemessung bekommt ab Februar ein zusätzliches Signal",
+    "link": "https://onlinemarktplatz.de/297031/googles-werbemessung/",
+    "pageDate": "Wed, 02 Dec 2026 06:30:35 +0000",
+    "publishedAt": "2026-12-02T06:30:35.000Z",
+    "detectedAt": "2026-12-02T10:14:12.339Z",
+    "deliveredAt": "2026-12-02T10:14:12.339Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6abeff02d4c517c858db7160",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "B2B-Shop planen – Checkliste vom Firmenkonto bis zur Wiederbestellung",
+    "link": "https://onlinemarktplatz.de/296618/b2b-shop-planen-checkliste/",
+    "pageDate": "Wed, 02 Dec 2026 07:01:33 +0000",
+    "publishedAt": "2026-12-02T07:01:33.000Z",
+    "detectedAt": "2026-12-02T10:14:12.339Z",
+    "deliveredAt": "2026-12-02T10:14:12.339Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "638cae4b749be7f6b9cd2fbf",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Amazon erweitert Autohandel nach Großbritannien",
+    "link": "https://onlinemarktplatz.de/296447/amazon-autos-uk-start-2027/",
+    "pageDate": "Wed, 02 Dec 2026 07:31:03 +0000",
+    "publishedAt": "2026-12-02T07:31:03.000Z",
+    "detectedAt": "2026-12-02T10:14:12.339Z",
+    "deliveredAt": "2026-12-02T10:14:12.339Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a39651154be2f00f17fc6fd0",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "DHL-Abholpunkte bei Shopify: Paketshops und Postfilialen im Checkout",
+    "link": "https://onlinemarktplatz.de/297169/dhl-abholpunkte-bei-shopify/",
+    "pageDate": "Wed, 02 Dec 2026 08:09:35 +0000",
+    "publishedAt": "2026-12-02T08:09:35.000Z",
+    "detectedAt": "2026-12-02T10:14:12.339Z",
+    "deliveredAt": "2026-12-02T10:14:12.339Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9aaf77b66f5a0693b33acc7e",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Genug Betrug: Gutes tun zur Weihnachtszeit",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/genug-betrug-gutes-tun-zur-weihnachtszeit-127685",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.335Z",
+    "deliveredAt": "2026-12-02T10:14:12.335Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5550e66574356b55a5013294",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Kostenfalle digitales Coaching: Regierung plant Senkung des Verbraucherschutzes",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/kostenfalle-digitales-coaching-regierung-plant-senkung-des-verbraucherschutzes-127714",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.333Z",
+    "deliveredAt": "2026-12-02T10:14:12.333Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8bd3387c84dba908400af81f",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "02.12.2026Kostenfalle digitales Coaching: Regierung plant Senkung des Verbraucherschutzes",
+    "link": "https://www.vzbv.de/pressemitteilungen/kostenfalle-digitales-coaching-regierung-plant-senkung-des-verbraucherschutzes",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.332Z",
+    "deliveredAt": "2026-12-02T10:14:12.332Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f368e4355588c9d213668024",
+    "source": "Momox Presse",
+    "sourceKey": "src-347c1a155304dbda",
+    "sourceLabel": "Momox",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "E-Commerce",
+      "Studien & Marktdaten"
+    ],
+    "priority": 2,
+    "title": "Second Hand Jahresrückblick 2026: Vom „Café am Rande der Welt“ über „Inception“ bis zur Barrel-Jeans",
+    "link": "https://momox.biz/presse/8-pressemeldungen/261-2026/1304-momox-second-hand-bestseller-2026",
+    "pageDate": "02.12.2026",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.317Z",
+    "deliveredAt": "2026-12-02T10:14:12.317Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b90949cb301e3757c64cd769",
+    "source": "Tencent News",
+    "sourceKey": "src-185f9a8b3d183058",
+    "sourceLabel": "Tencent News",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Studien & Marktdaten",
+      "Events"
+    ],
+    "priority": 2,
+    "title": "Stories of Games, From Our Community",
+    "link": "https://www.tencent.com/stories-of-games-from-our-community/",
+    "pageDate": "December 2, 2026",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "detectedAt": "2026-12-02T10:14:12.310Z",
+    "deliveredAt": "2026-12-02T10:14:12.310Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "8bffa02617f9e081e5d51212",
     "source": "Wero",
     "sourceKey": "src-b3076904e4e4545a",
@@ -4714,26 +5143,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "7b257c4bb7219ec525a3da82",
-    "source": "Wero",
-    "sourceKey": "src-b3076904e4e4545a",
-    "sourceLabel": "Wero",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Media & insights",
-    "link": "https://epicompany.eu/media-insights/media-insights/epi-company-initiates-wero-roll-out-in-the-netherlands",
-    "pageDate": "November 25, 2026",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.714Z",
-    "deliveredAt": "2026-11-25T20:13:15.714Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "f0525f624f9ab19612d484d4",
@@ -10875,418 +11284,6 @@
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "detectedAt": "2026-11-18T19:38:26.534Z",
     "deliveredAt": "2026-11-18T19:38:26.534Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "586752d314042b2b3464168d",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch the trailer for 'One Night in Idaho: Catching a Killer,' coming to Prime Video December 28",
-    "link": "https://www.aboutamazon.com/news/entertainment/one-night-in-idaho-documentary-amazon-prime-video",
-    "pageDate": "Nov. 18, 2026",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.534Z",
-    "deliveredAt": "2026-11-18T19:38:26.534Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9c21eede7974983d4e71b066",
-    "source": "Hermes",
-    "sourceKey": "src-024599969bf8c986",
-    "sourceLabel": "Hermes",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Mobiler Service für den Weihnachtsversand: Pop Up PaketShops von Hermes Germany in Hamburg, Berlin und München gestartet",
-    "link": "https://newsroom.hermesworld.com/mobiler-service-fuer-den-weihnachtsversand-pop-up-paketshops-von-hermes-germany-in-hamburg-berlin-und-muenchen-gestartet-35347/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.524Z",
-    "deliveredAt": "2026-11-18T19:38:26.524Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a4a26d95713c8cb09ee63348",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "HDE begrüßt Arbeitsrechtspaket der Bundesregierung",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15446-hde-begruesst-arbeitsrechtspaket-der-bundesregierung",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-18T19:38:26.494Z",
-    "deliveredAt": "2026-11-18T19:38:26.494Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "43f7a3af983993eda2ba2bbb",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "HDE-Präsident Alexander von Preen mit großer Mehrheit im Amt bestätigt - Neuer HDE-Vorstand gewählt",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15447-hde-praesident-alexander-von-preen-mit-grosser-mehrheit-im-amt-bestaetigt-neuer-hde-vorstand-gewaehlt",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-18T19:38:26.494Z",
-    "deliveredAt": "2026-11-18T19:38:26.494Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cb52225b247eb1a8a0e60160",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Allegro Quartalszahlen: GMV in Polen wächst um 14,7 Prozent",
-    "link": "https://wortfilter.de/allegro-quartalszahlen-q3-2026/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cdf8ae32f06c55f4b4d0c107",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Office Partner Cyberangriff: Rechnungen in fremden Händen",
-    "link": "https://wortfilter.de/office-partner-cyberangriff/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "801790cd8b8352ac4cc6f530",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "UVP-Vergleich vor dem Aus: Digital Fairness Act plant Verbot",
-    "link": "https://wortfilter.de/uvp-vergleich-digital-fairness-act/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3a1087e089e0b135462d8051",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "GLS DPD Fusion: Marke DPD soll aus Deutschland verschwinden",
-    "link": "https://wortfilter.de/gls-dpd-fusion/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4ccf189cade0042e3a55cfef",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "In eigener Sache: Diversität in Beitragsbildern – Der Würfel entscheidet",
-    "link": "https://wortfilter.de/diversitaet-beitragsbilder/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4c51ab5598e222a12632b543",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "WordPress Update 7.1.5 schließt 18 Lücken, vier ohne Login",
-    "link": "https://wortfilter.de/wordpress-update-7-1-5/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.493Z",
-    "deliveredAt": "2026-11-18T19:38:26.493Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "15f9e75cfee9b6b34f83914a",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "DHL Express Schweden baut Gateway für über 55 Millionen Euro",
-    "link": "https://onlinemarktplatz.de/295737/dhl-express-schweden-gateway-arlanda/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.491Z",
-    "deliveredAt": "2026-11-18T19:38:26.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a3a2a13a508c876c3d4e1482",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazons Preisverlauf: Jahresansicht hilft beim Prüfen von Angeboten",
-    "link": "https://onlinemarktplatz.de/295839/amazons-preisverlauf/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.491Z",
-    "deliveredAt": "2026-11-18T19:38:26.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f575c72e992a196e94ed7f51",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "eBay Angebotserstellung: Foto-KI wird breiter verfügbar",
-    "link": "https://onlinemarktplatz.de/295548/ebay-angebotserstellung-foto-ki/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.491Z",
-    "deliveredAt": "2026-11-18T19:38:26.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "014d121d5f7aa4529705c3a0",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Ungültiger Traffic: Google Ads zeigt Einsparungen und Gutschriften",
-    "link": "https://onlinemarktplatz.de/295649/ungueltiger-traffic-google-ads/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.491Z",
-    "deliveredAt": "2026-11-18T19:38:26.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "865dfd2a70b2314f9f8eb388",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Sheins Logistikausbau: Polen-Investitionen sollen eine Milliarde Euro erreichen",
-    "link": "https://onlinemarktplatz.de/295718/sheins-logistikausbau-polen/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.491Z",
-    "deliveredAt": "2026-11-18T19:38:26.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d0bb933cf8de311a6e055afc",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Gemeinsam für mehr Wertschätzung und Transparenz bei regionalen Lebensmitteln",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/gemeinsam-fuer-mehr-wertschaetzung-und-transparenz-bei-regionalen-lebensmitteln-127308",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.488Z",
-    "deliveredAt": "2026-11-18T19:38:26.488Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ec4e8ad03939fb3f877a03ab",
-    "source": "Google Ads & Commerce Blog",
-    "sourceKey": "src-147cfee3d1361ebb",
-    "sourceLabel": "Google Ads & Commerce",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Win the holiday shopping season with November’s Demand Gen Drop.",
-    "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-18T19:38:26.469Z",
-    "deliveredAt": "2026-11-18T19:38:26.469Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0cdd6d17325a1c853f7d81b6",
-    "source": "DPD Presse",
-    "sourceKey": "src-bb722a60d74f3965",
-    "sourceLabel": "DPD",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "GLS Group und Geo­post pla­nen neuen füh­ren­den Pa­ket­dienst­leis­ter in Deutsch­land",
-    "link": "https://www.dpd.com/de/de/news/gls-group-und-geopost-planen-neuen-fuehrenden-paketdienstleister-in-deutschland/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-18T19:38:26.429Z",
-    "deliveredAt": "2026-11-18T19:38:26.429Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
