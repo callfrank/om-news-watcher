@@ -1,25 +1,5 @@
 [
   {
-    "guid": "ae4bd064d52b5d72ca9c30b4",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/tpg-sells-auto-parts-division/98a02ee3-fd24-4402-8b0c-bb2426cd28cd?disposition=inline",
-    "pageDate": "Dec 03, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.703Z",
-    "deliveredAt": "2026-12-03T11:26:29.703Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
     "guid": "ec5c4d7ddddcc4f532a77392",
     "source": "TPG QZ",
     "sourceKey": "src-29d9014e1b396d31",
@@ -31,6 +11,178 @@
     "priority": 2,
     "title": "Open news detail page",
     "link": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-apozin-group-pharmazin-gmbh-and-the-pharmacy-platform-amamed-aep-acquisition/afe092ce-bd73-4104-b609-e6e1ba7d4aa5?disposition=inline",
+    "pageDate": "Dec 03, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.695Z",
+    "deliveredAt": "2026-12-03T13:23:49.695Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "5fdf5b7b50c6366c38e138fb",
+    "source": "Gfu",
+    "sourceKey": "src-e47d0ee60e79a7e8",
+    "sourceLabel": "Gfu",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Mehr als jeder Zweite plant den Kauf mindestens eines technischen Geräts",
+    "link": "https://gfu.de/mehr-als-jeder-zweite-plant-den-kauf-mindestens-eines-technischen-geraets/",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.665Z",
+    "deliveredAt": "2026-12-03T13:23:49.665Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e70471103841b0234a3898c0",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "NIQ Launches Beauty Channel, Advancing The Full View™ of Beauty",
+    "link": "https://nielseniq.com/global/en/news-center/2026/niq-launches-beauty-channel-advancing-the-full-view-of-beauty/",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.664Z",
+    "deliveredAt": "2026-12-03T13:23:49.664Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b0a8ad266ace1d0e3874a09e",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.660Z",
+    "deliveredAt": "2026-12-03T13:23:49.660Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "6b7c685241982f188c9e3148",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.659Z",
+    "deliveredAt": "2026-12-03T13:23:49.659Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "32f212eb9de47916f00b1e0b",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "E-Commerce: Das ist diese Woche in der Politik passiert",
+    "link": "https://wortfilter.de/e-commerce-politik-kw-49-2026/",
+    "pageDate": "Thu, 03 Dec 2026 12:46:55 +0000",
+    "publishedAt": "2026-12-03T12:46:55.000Z",
+    "detectedAt": "2026-12-03T13:23:49.622Z",
+    "deliveredAt": "2026-12-03T13:23:49.622Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null,
+    "duplicateSources": []
+  },
+  {
+    "guid": "2e02889e80fce0c72af72d71",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Wero bei Edeka: Per App an der Kasse bezahlen",
+    "link": "https://onlinemarktplatz.de/297390/wero-bei-edeka-kasse-app/",
+    "pageDate": "Thu, 03 Dec 2026 12:24:11 +0000",
+    "publishedAt": "2026-12-03T12:24:11.000Z",
+    "detectedAt": "2026-12-03T13:23:49.620Z",
+    "deliveredAt": "2026-12-03T13:23:49.620Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "16c64567c5baf6718b7cb206",
+    "source": "Meta Newsroom DE",
+    "sourceKey": "src-cff07d38ae11809f",
+    "sourceLabel": "Meta",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "KI-Brillen: Meta kündigt neue Partnerschaften mit dem Deutschen Blinden- und Sehbehindertenverband und UnternehmerTUM an",
+    "link": "https://about.fb.com/de/news/2026/12/partnerschaft-meta-dbsv-unternehmertum/",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-03T13:23:49.593Z",
+    "deliveredAt": "2026-12-03T13:23:49.593Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ae4bd064d52b5d72ca9c30b4",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/tpg-sells-auto-parts-division/98a02ee3-fd24-4402-8b0c-bb2426cd28cd?disposition=inline",
     "pageDate": "Dec 03, 2026",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "detectedAt": "2026-12-03T11:26:29.703Z",
@@ -137,26 +289,6 @@
     "priority": 2,
     "title": "VIZEKANZLER IM „TEAM CHRISTKIND“-EINSATZ",
     "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20%26bdquo%3BTEAM%20CHRISTKIND%26ldquo%3B-EINSATZ%26nbsp%3B",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.683Z",
-    "deliveredAt": "2026-12-03T11:26:29.683Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
     "pageDate": "03.12.2026",
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-03T11:26:29.683Z",
@@ -720,26 +852,6 @@
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "b0a8ad266ace1d0e3874a09e",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.450Z",
-    "deliveredAt": "2026-12-03T08:32:08.450Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
   },
   {
     "guid": "f9d5a58bc4417580947f8a16",
@@ -5882,26 +5994,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "17c49c0b1e6e385eb784c43a",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/the-platform-group-increases-its-equity-stakes-in-existing-subsidiaries/7e85523c-c663-4c16-8a97-3474a1f6cedb?disposition=inline",
-    "pageDate": "Nov 26, 2026",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.562Z",
-    "deliveredAt": "2026-11-26T12:32:38.562Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
     "guid": "16d7a2a5fa5473dc5bef45b3",
     "source": "DM",
     "sourceKey": "src-fd6e846f7c6683bc",
@@ -6090,29 +6182,6 @@
     "priority": 2,
     "title": "Umsatzrückgang vor Black Friday: Amazon-Händler minus 53 %",
     "link": "https://wortfilter.de/umsatzrueckgang-vor-black-friday/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.485Z",
-    "deliveredAt": "2026-11-26T12:32:38.485Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2046ac3de4b152e3467520b6",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "E-Commerce: Das ist diese Woche in der Politik passiert",
-    "link": "https://wortfilter.de/e-commerce-politik-kw-48-2026/",
     "pageDate": "26.11.2026",
     "publishedAt": "2026-11-26T12:00:00.000Z",
     "detectedAt": "2026-11-26T12:32:38.485Z",
@@ -11182,72 +11251,6 @@
     "publishedAt": null,
     "detectedAt": "2026-11-20T08:33:20.631Z",
     "deliveredAt": "2026-11-20T08:33:20.631Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7c547694a1145cb644f879bf",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS invests $1 billion to embed AI forward deployed engineers with customers",
-    "link": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers",
-    "pageDate": "Nov. 19, 2026",
-    "publishedAt": "2026-11-19T00:00:00.000Z",
-    "detectedAt": "2026-11-20T00:57:31.219Z",
-    "deliveredAt": "2026-11-20T00:57:31.219Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ec026dbf484d89340a8af60f",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Prime Air: How Amazon drone delivery works to bring everyday essentials to customers fast",
-    "link": "https://www.aboutamazon.com/news/transportation/amazon-drone-deliver-package",
-    "pageDate": "Nov. 19, 2026",
-    "publishedAt": "2026-11-19T00:00:00.000Z",
-    "detectedAt": "2026-11-20T00:57:31.219Z",
-    "deliveredAt": "2026-11-20T00:57:31.219Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "13bad5c6d672602bc542157d",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Consumer Confidence up two points to -22 in November",
-    "link": "https://nielseniq.com/global/en/news-center/2026/consumer-confidence-up-two-points-to-22-in-november/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T00:57:31.216Z",
-    "deliveredAt": "2026-11-20T00:57:31.216Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
