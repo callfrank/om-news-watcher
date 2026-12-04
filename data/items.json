@@ -1,5 +1,433 @@
 [
   {
+    "guid": "98e88c02c7bc9a52107c6689",
+    "source": "Meta QZ",
+    "sourceKey": "e570b06e-f24a-45ea-a7b2-12f32fa2ed1d",
+    "sourceLabel": "Meta QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Meta Announces Quarterly Cash Dividend",
+    "link": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+    "pageDate": "December 03, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "detectedAt": "2026-12-04T02:23:29.514Z",
+    "deliveredAt": "2026-12-04T02:23:29.514Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ae4bd064d52b5d72ca9c30b4",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/tpg-sells-auto-parts-division/98a02ee3-fd24-4402-8b0c-bb2426cd28cd?disposition=inline",
+    "pageDate": "Dec 03, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "detectedAt": "2026-12-04T02:23:29.509Z",
+    "deliveredAt": "2026-12-04T02:23:29.509Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "a6473b8afd1a1f14143c337a",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Rohit Bhagat Named Executive Chair and CEO of Flipkart Group",
+    "link": "https://corporate.walmart.com/news/2026/12/rohit-bhagat-named-ceo-of-flipkart-group",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-04T02:23:29.504Z",
+    "deliveredAt": "2026-12-04T02:23:29.504Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "988f1b21de4d9f041fda14df",
+    "source": "Kaufland",
+    "sourceKey": "src-824d896356b1a926",
+    "sourceLabel": "Kaufland",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "E-Commerce",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Vom Neustart zur Jahrgangsbesten: Zwei Eisenacher Kaufland-Auszubildende für Spitzenleistungen geehrt",
+    "link": "https://unternehmen.kaufland.de/presse/newsroom/2026/dezember/vom-neustart-zur-jahrgangsbesten-zwei-eisenacher-kaufland-auszubildende-fuer-spitzenleistungen-geehrt",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-04T02:23:29.500Z",
+    "deliveredAt": "2026-12-04T02:23:29.500Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null,
+    "duplicateSources": [
+      "Kaufland Newsroom"
+    ]
+  },
+  {
+    "guid": "1c13fa6ec8aaefe6049d9ef5",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+    "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "pageDate": "Dec. 3, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "detectedAt": "2026-12-04T02:23:29.497Z",
+    "deliveredAt": "2026-12-04T02:23:29.497Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0f3ddd2afd8ac5d566274bab",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-04T02:23:29.492Z",
+    "deliveredAt": "2026-12-04T02:23:29.492Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "6b7c685241982f188c9e3148",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-04T02:23:29.492Z",
+    "deliveredAt": "2026-12-04T02:23:29.492Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "491ab21a2fe7aa847291db1c",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon announces new seller fees in Europe",
+    "link": "https://ecommercenews.eu/amazon-announces-new-seller-fees-in-europe/",
+    "pageDate": "Thu, 03 Dec 2026 13:38:36 +0000",
+    "publishedAt": "2026-12-03T13:38:36.000Z",
+    "detectedAt": "2026-12-04T02:23:29.487Z",
+    "deliveredAt": "2026-12-04T02:23:29.487Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "151c55bdcbb9595c82cc54e7",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Roche Datenleck? Hacker drohen mit rund 2,9 Mio. Patientendaten",
+    "link": "https://wortfilter.de/roche-datenleck/",
+    "pageDate": "Thu, 03 Dec 2026 15:03:05 +0000",
+    "publishedAt": "2026-12-03T15:03:05.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8493a0009429aa4c77d8868a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Warenversand im Brief 2027: Erlaubt – aber nur bis 3 cm",
+    "link": "https://wortfilter.de/warenversand-brief-2027/",
+    "pageDate": "Thu, 03 Dec 2026 19:36:54 +0000",
+    "publishedAt": "2026-12-03T19:36:54.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a4f4100731be45c6787ca529",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Fake-Werbung Facebook: EU droht Meta Strafe bis zu 6 Prozent",
+    "link": "https://wortfilter.de/fake-werbung-facebook-meta-dsa/",
+    "pageDate": "Thu, 03 Dec 2026 19:48:41 +0000",
+    "publishedAt": "2026-12-03T19:48:41.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5f3fd07a71580608d48a2ec2",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "TikTok-Videos wiederverwenden: Meta-Ads statt TikTok-Kasse",
+    "link": "https://wortfilter.de/tiktok-videos-wiederverwenden/",
+    "pageDate": "Thu, 03 Dec 2026 21:31:08 +0000",
+    "publishedAt": "2026-12-03T21:31:08.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c8450a2c2bf3e6b556ab4635",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Logistik: Das müssen Händler für 2027 wissen",
+    "link": "https://wortfilter.de/logistikkosten-2027/",
+    "pageDate": "Thu, 03 Dec 2026 22:10:07 +0000",
+    "publishedAt": "2026-12-03T22:10:07.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bad6ed4989d7e99da5330596",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Krypto-Geldwäsche: BKA stoppt SEVA – über 270 Mio. € Arrest",
+    "link": "https://wortfilter.de/krypto-geldwaesche-seva-bka/",
+    "pageDate": "Thu, 03 Dec 2026 23:01:51 +0000",
+    "publishedAt": "2026-12-03T23:01:51.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "03beee9da308a2d143fb4948",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Totalausfall der IT bei EU-Kommission",
+    "link": "https://wortfilter.de/totalausfall-it-eu-kommission/",
+    "pageDate": "Thu, 03 Dec 2026 23:15:44 +0000",
+    "publishedAt": "2026-12-03T23:15:44.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bec7859c58e8e1188dc03830",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "AEP-Deal geplatzt, DefShop verkauft: 2 Deals, kein Preis",
+    "link": "https://wortfilter.de/aep-deal-geplatzt-defshop-verkauft/",
+    "pageDate": "Thu, 03 Dec 2026 23:32:33 +0000",
+    "publishedAt": "2026-12-03T23:32:33.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "94893394f1566083a19c7bd4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI-Spielzeug Amazon: Meiste Angebote weg, Freigabe Pflicht",
+    "link": "https://wortfilter.de/ki-spielzeug-amazon/",
+    "pageDate": "Thu, 03 Dec 2026 23:53:34 +0000",
+    "publishedAt": "2026-12-03T23:53:34.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c6ab1f4c620dfb2d7f70880a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Wero bei Adyen: Europas Bezahl-App landet im Shop-Checkout",
+    "link": "https://wortfilter.de/wero-bei-adyen/",
+    "pageDate": "Fri, 04 Dec 2026 01:01:42 +0000",
+    "publishedAt": "2026-12-04T01:01:42.000Z",
+    "detectedAt": "2026-12-04T02:23:29.467Z",
+    "deliveredAt": "2026-12-04T02:23:29.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "56c841aa7aaa6d1516d2c768",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "The Platform Group kauft Mehrheit an der ApoZin Group und stoppt AEP-Deal",
+    "link": "https://onlinemarktplatz.de/297422/apozin-group-tpg-amamed-aep/",
+    "pageDate": "Thu, 03 Dec 2026 14:16:32 +0000",
+    "publishedAt": "2026-12-03T14:16:32.000Z",
+    "detectedAt": "2026-12-04T02:23:29.466Z",
+    "deliveredAt": "2026-12-04T02:23:29.466Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "ec5c4d7ddddcc4f532a77392",
     "source": "TPG QZ",
     "sourceKey": "src-29d9014e1b396d31",
@@ -82,26 +510,6 @@
     "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T13:23:49.659Z",
-    "deliveredAt": "2026-12-03T13:23:49.659Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
     "guid": "32f212eb9de47916f00b1e0b",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -172,26 +580,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "ae4bd064d52b5d72ca9c30b4",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/tpg-sells-auto-parts-division/98a02ee3-fd24-4402-8b0c-bb2426cd28cd?disposition=inline",
-    "pageDate": "Dec 03, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.703Z",
-    "deliveredAt": "2026-12-03T11:26:29.703Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
     "guid": "f479de5b65bff273e1f98bfa",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -253,26 +641,6 @@
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-03T11:26:29.685Z",
     "deliveredAt": "2026-12-03T11:26:29.685Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0f3ddd2afd8ac5d566274bab",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.683Z",
-    "deliveredAt": "2026-12-03T11:26:29.683Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
@@ -10885,372 +11253,6 @@
     "publishedAt": null,
     "detectedAt": "2026-11-20T12:18:14.722Z",
     "deliveredAt": "2026-11-20T12:18:14.722Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e966a6a467fe097c4d905e39",
-    "source": "SHEIN Newsroom",
-    "sourceKey": "src-7d01254fcbc3e629",
-    "sourceLabel": "SHEIN",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "SHEIN and SPEAC Further Strengthen Marketplace Seller Compliance Education with Training on EU Chemical Safety Requirements",
-    "link": "https://www.sheingroup.com/newsroom/shein-and-speac-further-strengthen-marketplace-seller-compliance-education-with-training-on-eu",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-20T12:18:14.707Z",
-    "deliveredAt": "2026-11-20T12:18:14.707Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "919f223c9df65a0d45e88148",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Erzeugerpreise im Oktober 2026: +8,1 % gegenüber Oktober 2025",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_407_61241.html",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.708Z",
-    "deliveredAt": "2026-11-20T08:33:20.708Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dce0835b5731dd7c78702448",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Elektrischer Strom im Wert von 4,3 Milliarden Euro im 1. bis 3. Quartal 2026 exportiert",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_406_51.html",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.708Z",
-    "deliveredAt": "2026-11-20T08:33:20.708Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0e702fb7171b559b09a8148c",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Financial stability risks facing the euro area",
-    "link": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/index.en.html",
-    "pageDate": "18.11.2026",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.689Z",
-    "deliveredAt": "2026-11-20T08:33:20.689Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6dee70369198ec5ce0e5eb7a",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Seller Central Menü: Altes Menü zurück – nur pro Sitzung",
-    "link": "https://wortfilter.de/seller-central-menue-klassisch/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.686Z",
-    "deliveredAt": "2026-11-20T08:33:20.686Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c53639781cc07e4eb6e31490",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "PHP Update: 7 kritische Lücken – und Java4Shell obendrauf",
-    "link": "https://wortfilter.de/php-update-java4shell/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.686Z",
-    "deliveredAt": "2026-11-20T08:33:20.686Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ebf234f5f2a0d38685a75162",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Walmarts Marktplatz wächst um 49 Prozent: Filialen stärken Fulfillment",
-    "link": "https://onlinemarktplatz.de/295990/walmarts-marktplatz-waechst-q3-fy27/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0e51f38981e8390f70a4ac33",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "PDD Quartalszahlen: Umsatz stagniert, operativer Gewinn steigt",
-    "link": "https://onlinemarktplatz.de/295995/pdd-quartalszahlen-q3-2026/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "969480d651d4686ab01c81b8",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Alibaba Quartalszahlen 2026: Cloud wächst, Handel unter Druck",
-    "link": "https://onlinemarktplatz.de/295996/alibaba-quartalszahlen-2026/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c80d50f84374f9b7c1012f80",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Nielsens Werbeauswertung: Handel prägt Black Friday 2026",
-    "link": "https://onlinemarktplatz.de/295948/nielsens-werbeauswertung-black-friday/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f0be0c0d39aa09b59666c2da",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Studie zur Werbemessung: Nur 13 Prozent der untersuchten Shops nutzen serverseitiges Tagging",
-    "link": "https://onlinemarktplatz.de/295810/digitl-tracking-studie-dach-shops-2026/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "eba5a746d11d399ebbf0a10e",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Etsy-Synchronisierung mit Shopify: Marketplace Connect steigt aus",
-    "link": "https://onlinemarktplatz.de/296023/etsy-synchronisierung-mit-shopify/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "126f5122119d0287497067cc",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Intelligente Haushaltsroboter: Saugroboterumsatz steigt um 16 Prozent",
-    "link": "https://onlinemarktplatz.de/295767/intelligente-haushaltsroboter-2026/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "66cd3c2f46cff30b827102eb",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Temu und TrueLayer: Bankzahlungen starten in Deutschland",
-    "link": "https://onlinemarktplatz.de/295946/temu-und-truelayer-bankzahlungen/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.684Z",
-    "deliveredAt": "2026-11-20T08:33:20.684Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "510124f016ad79589e812584",
-    "source": "JD Corporate News",
-    "sourceKey": "src-9261fd3fa3c1f896",
-    "sourceLabel": "JD",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Black Friday Meets “China Haul”: Discover More with JD.com, Wherever You Are",
-    "link": "https://jdcorporateblog.com/black-friday-meets-china-haul-discover-more-with-jd-com-wherever-you-are/",
-    "pageDate": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T00:00:00.000Z",
-    "detectedAt": "2026-11-20T08:33:20.649Z",
-    "deliveredAt": "2026-11-20T08:33:20.649Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "49389d33a20e63d7c8db22b4",
-    "source": "EY Newsroom",
-    "sourceKey": "src-8fc60553640bf464",
-    "sourceLabel": "EY",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "EY-Studie Weihnachtsgeschenke 2026",
-    "link": "https://www.ey.com/de_de/newsroom/2026/11/ey-studie-ausgaben-fuer-weihnachtsgeschenke-in-deutschland-2026",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-20T08:33:20.631Z",
-    "deliveredAt": "2026-11-20T08:33:20.631Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
