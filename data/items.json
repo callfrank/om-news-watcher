@@ -1,5 +1,400 @@
 [
   {
+    "guid": "ec5c4d7ddddcc4f532a77392",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-apozin-group-pharmazin-gmbh-and-the-pharmacy-platform-amamed-aep-acquisition/afe092ce-bd73-4104-b609-e6e1ba7d4aa5?disposition=inline",
+    "pageDate": "Dec 03, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:08.024Z",
+    "deliveredAt": "2026-12-04T08:25:08.024Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "b0a8ad266ace1d0e3874a09e",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:08.003Z",
+    "deliveredAt": "2026-12-04T08:25:08.003Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "6b7c685241982f188c9e3148",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:08.003Z",
+    "deliveredAt": "2026-12-04T08:25:08.003Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "a3d9c29cc5b294febd2b74c2",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "04.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372711/SH&Ouml;PPING.AT:%20BLACK%20WEEK%20ZEIGT,%20WAS%20HEUER%20UNTERM%20CHRISTBAUM%20LIEGT",
+    "pageDate": "04.12.2026",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:08.003Z",
+    "deliveredAt": "2026-12-04T08:25:08.003Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "032c4e8d0f864df1ba991256",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "SHÖPPING.AT: BLACK WEEK ZEIGT, WAS HEUER UNTERM CHRISTBAUM LIEGT",
+    "link": "https://news.post.at/presse/de/post/id/2372711/SH%26Ouml%3BPPING.AT%3A%20BLACK%20WEEK%20ZEIGT%2C%20WAS%20HEUER%20UNTERM%20CHRISTBAUM%20LIEGT",
+    "pageDate": "04.12.2026",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:08.003Z",
+    "deliveredAt": "2026-12-04T08:25:08.003Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d6fc7bdf29a5c4bf742ed3bd",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "7,4 Millionen junge Menschen in Angeboten der öffentlich geförderten Jugendarbeit 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_422_22.html",
+    "pageDate": "Fri, 4 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-04T07:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.997Z",
+    "deliveredAt": "2026-12-04T08:25:07.997Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "cdec4377d8ad1205fa2160c4",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+    "pageDate": "Fri, 4 Dec 2026 09:00:00 +0100",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.997Z",
+    "deliveredAt": "2026-12-04T08:25:07.997Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3e5e46a416ef5c3abcfffbf8",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "The AI opportunity for Europe",
+    "link": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "pageDate": "4 December 2026",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.978Z",
+    "deliveredAt": "2026-12-04T08:25:07.978Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ed011567a08eaa8fd5b99b46",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Realitätscheck: eBay Praktiken 2026",
+    "link": "https://wortfilter.de/ebay-praktiken-2026-realitaetscheck/",
+    "pageDate": "Fri, 04 Dec 2026 04:30:00 +0000",
+    "publishedAt": "2026-12-04T04:30:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.974Z",
+    "deliveredAt": "2026-12-04T08:25:07.974Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3de8d3f94d64d176b553555e",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Fake-Daten für Hacker: 600 Millionen Köder gegen Datenklau",
+    "link": "https://wortfilter.de/fake-daten-fuer-hacker/",
+    "pageDate": "Fri, 04 Dec 2026 05:00:00 +0000",
+    "publishedAt": "2026-12-04T05:00:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.974Z",
+    "deliveredAt": "2026-12-04T08:25:07.974Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b184f8685019199706030709",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Vape Handel GmbH insolvent: Komisches Konstrukt",
+    "link": "https://wortfilter.de/vape-handel-liquidation/",
+    "pageDate": "Fri, 04 Dec 2026 05:30:00 +0000",
+    "publishedAt": "2026-12-04T05:30:00.000Z",
+    "detectedAt": "2026-12-04T08:25:07.974Z",
+    "deliveredAt": "2026-12-04T08:25:07.974Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "dd1d0f3465135b91b2cb02f0",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Amazon-Verkäufergebühren 2027: Was sich in Europa ändert",
+    "link": "https://onlinemarktplatz.de/297429/amazon-verkaeufergebuehren-2027/",
+    "pageDate": "Fri, 04 Dec 2026 06:01:10 +0000",
+    "publishedAt": "2026-12-04T06:01:10.000Z",
+    "detectedAt": "2026-12-04T08:25:07.972Z",
+    "deliveredAt": "2026-12-04T08:25:07.972Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1219fdac592d483dde2baee5",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "eKomi-Bewertungen prüfen: Wie viel ist das Siegel wert?",
+    "link": "https://onlinemarktplatz.de/297455/ekomi-bewertungen-pruefen/",
+    "pageDate": "Fri, 04 Dec 2026 06:30:04 +0000",
+    "publishedAt": "2026-12-04T06:30:04.000Z",
+    "detectedAt": "2026-12-04T08:25:07.972Z",
+    "deliveredAt": "2026-12-04T08:25:07.972Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b34e15297eac120435ba71e5",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "DeepTech Startup Monitor 2026: Milliarden treffen auf Transferhürden",
+    "link": "https://onlinemarktplatz.de/296280/deeptech-startup-monitor-2026/",
+    "pageDate": "Fri, 04 Dec 2026 07:01:37 +0000",
+    "publishedAt": "2026-12-04T07:01:37.000Z",
+    "detectedAt": "2026-12-04T08:25:07.972Z",
+    "deliveredAt": "2026-12-04T08:25:07.972Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a20c4936a5d6805067f11e23",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Digitale Zahlungsklage: Neuer Zugang für Kanzleien",
+    "link": "https://onlinemarktplatz.de/296947/digitale-zahlungsklage-moeglich/",
+    "pageDate": "Fri, 04 Dec 2026 07:33:49 +0000",
+    "publishedAt": "2026-12-04T07:33:49.000Z",
+    "detectedAt": "2026-12-04T08:25:07.972Z",
+    "deliveredAt": "2026-12-04T08:25:07.972Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3b3a9292f893416380e9580a",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Paketdienstrechnung prüfen: Woher kommen die Zuschläge?",
+    "link": "https://onlinemarktplatz.de/296865/paketdienstrechnung-pruefen-zuschlaege/",
+    "pageDate": "Fri, 04 Dec 2026 08:00:17 +0000",
+    "publishedAt": "2026-12-04T08:00:17.000Z",
+    "detectedAt": "2026-12-04T08:25:07.972Z",
+    "deliveredAt": "2026-12-04T08:25:07.972Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bbbe6ddfae63f2e30835fc9c",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom mit Herz dabei",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-mitarbeitende-mit-herz-im-einsatz-fuer-kinder-in-not",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-04T08:25:07.964Z",
+    "deliveredAt": "2026-12-04T08:25:07.964Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e0a681fb3cf67464531b22f2",
+    "source": "SHEIN Newsroom",
+    "sourceKey": "src-7d01254fcbc3e629",
+    "sourceLabel": "SHEIN",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "New SHEIN User Survey in the U.S. and Europe Highlights SHEIN's Appeal for Fashionable Styles, Product Variety and Quality",
+    "link": "https://www.sheingroup.com/newsroom/beyond-affordable-prices-new-shein-user-survey-in-the-u-s-and-europe-highlights-shein-s-appeal",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-04T08:25:07.962Z",
+    "deliveredAt": "2026-12-04T08:25:07.962Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "98e88c02c7bc9a52107c6689",
     "source": "Meta QZ",
     "sourceKey": "e570b06e-f24a-45ea-a7b2-12f32fa2ed1d",
@@ -72,8 +467,7 @@
       "Firmen"
     ],
     "tags": [
-      "E-Commerce",
-      "Unternehmensstrategie"
+      "E-Commerce"
     ],
     "priority": 2,
     "title": "Vom Neustart zur Jahrgangsbesten: Zwei Eisenacher Kaufland-Auszubildende für Spitzenleistungen geehrt",
@@ -123,26 +517,6 @@
     "priority": 2,
     "title": "03.12.2026",
     "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-04T02:23:29.492Z",
-    "deliveredAt": "2026-12-04T02:23:29.492Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
     "pageDate": "03.12.2026",
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-04T02:23:29.492Z",
@@ -428,26 +802,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "ec5c4d7ddddcc4f532a77392",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-apozin-group-pharmazin-gmbh-and-the-pharmacy-platform-amamed-aep-acquisition/afe092ce-bd73-4104-b609-e6e1ba7d4aa5?disposition=inline",
-    "pageDate": "Dec 03, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "detectedAt": "2026-12-03T13:23:49.695Z",
-    "deliveredAt": "2026-12-03T13:23:49.695Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
     "guid": "5fdf5b7b50c6366c38e138fb",
     "source": "Gfu",
     "sourceKey": "src-e47d0ee60e79a7e8",
@@ -488,26 +842,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "b0a8ad266ace1d0e3874a09e",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T13:23:49.660Z",
-    "deliveredAt": "2026-12-03T13:23:49.660Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "32f212eb9de47916f00b1e0b",
@@ -10918,341 +11252,6 @@
     "publishedAt": null,
     "detectedAt": "2026-11-20T23:22:49.732Z",
     "deliveredAt": "2026-11-20T23:22:49.732Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "83c0065b8a8ca6bb81974c50",
-    "source": "PayPal US",
-    "sourceKey": "src-036682c8cc9a64e1",
-    "sourceLabel": "PayPal US",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Unternehmensnews",
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "PayPal Announces Executive Leadership Appointments to Advance Three-Year Strategy",
-    "link": "https://newsroom.paypal-corp.com/2026-11-20-PayPal-Announces-Executive-Leadership-Appointments-to-Advance-Three-Year-Strategy",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T17:19:09.805Z",
-    "deliveredAt": "2026-11-20T17:19:09.805Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7d90fef5362d148b21e76ea8",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon’s commitment to low prices every day",
-    "link": "https://www.aboutamazon.com/news/retail/amazon-orders-savings-discounts-shopping",
-    "pageDate": "Nov. 20, 2026",
-    "publishedAt": "2026-11-20T00:00:00.000Z",
-    "detectedAt": "2026-11-20T17:19:09.794Z",
-    "deliveredAt": "2026-11-20T17:19:09.794Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "ec73a87e3527ff5b3436f692",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How Amazon and Prime make everyday life more affordable for American families",
-    "link": "https://www.aboutamazon.com/news/retail/amazon-prime-affordable-everyday-savings",
-    "pageDate": "Nov. 20, 2026",
-    "publishedAt": "2026-11-20T00:00:00.000Z",
-    "detectedAt": "2026-11-20T17:19:09.794Z",
-    "deliveredAt": "2026-11-20T17:19:09.794Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "b19a16a8ee5c2d4c221bb5bb",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "NIQ Launches NIQ AI Gauge to Help Brands Turn AI Adoption into Growth",
-    "link": "https://nielseniq.com/global/en/news-center/2026/niq-launches-niq-ai-gauge-to-help-brands-turn-ai-adoption-into-growth/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T17:19:09.790Z",
-    "deliveredAt": "2026-11-20T17:19:09.790Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "277bb49c5f9095cf35ddb03c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Galeria Kaufhof Schließung: So könnt ihr davon profitieren",
-    "link": "https://wortfilter.de/galeria-kaufhof-schliessung/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T17:19:09.759Z",
-    "deliveredAt": "2026-11-20T17:19:09.759Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "821b83e7fdfe82e63bf58312",
-    "source": "PayPal US",
-    "sourceKey": "src-036682c8cc9a64e1",
-    "sourceLabel": "PayPal US",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Unternehmensnews",
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "Brian J. Lee to Join PayPal's Board of Directors",
-    "link": "https://newsroom.paypal-corp.com/2026-11-20-Brian-J-Lee-to-Join-PayPals-Board-of-Directors",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.791Z",
-    "deliveredAt": "2026-11-20T12:18:14.791Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "15693211a3e0a8cca5dae063",
-    "source": "DM",
-    "sourceKey": "src-fd6e846f7c6683bc",
-    "sourceLabel": "DM",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Neueröffnung – Velbert-Langenberg, Donnerstag, 26. November 2026",
-    "link": "https://newsroom.dm.de/pressreleases/neueroeffnung-velbert-langenberg-donnerstag-26-november-2026-3479465",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.785Z",
-    "deliveredAt": "2026-11-20T12:18:14.785Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "70e986a187663f4adc056bf5",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch 'I Play Rocky,' the true story behind ‘Rocky,’ out now in theaters",
-    "link": "https://www.aboutamazon.com/news/entertainment/i-play-rocky-trailer-cast-release-date-amazon-mgm-studios",
-    "pageDate": "Nov. 20, 2026",
-    "publishedAt": "2026-11-20T00:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.775Z",
-    "deliveredAt": "2026-11-20T12:18:14.775Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "ad4e086145c8b00fd67cadd0",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch 'Perfect Liars,' the adaptation of the hit novel streaming now on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/perfect-liars-prime-video",
-    "pageDate": "Nov. 20, 2026",
-    "publishedAt": "2026-11-20T00:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.774Z",
-    "deliveredAt": "2026-11-20T12:18:14.774Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "c8f43e8cd69a77c63365d7b6",
-    "source": "Bundeskartellamt",
-    "sourceKey": "src-65453440d7dc3b0e",
-    "sourceLabel": "Bundeskartellamt",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "10. Deutsch-Französischer Wettbewerbstag in Bonn",
-    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/11_20_2026_DFWT.html?nn=52004",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.759Z",
-    "deliveredAt": "2026-11-20T12:18:14.759Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "68a8a6aed7ae1c36f47e655e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Shopify Etsy: Sync endet 2027 – lohnt sich Etsy noch?",
-    "link": "https://wortfilter.de/shopify-etsy-marketplace-connect/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.723Z",
-    "deliveredAt": "2026-11-20T12:18:14.723Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e5a021496cc7cdfc945e215",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Temu Pay by Bank: Bankzahlung startet vor dem Black Friday",
-    "link": "https://wortfilter.de/temu-pay-by-bank-truelayer/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.723Z",
-    "deliveredAt": "2026-11-20T12:18:14.723Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c2105d63cdf83a7c3e1e1d24",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Safety Gate: 6 gefährliche Produkte trotz Warnung im Handel",
-    "link": "https://wortfilter.de/safety-gate-kw-46-2026/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.723Z",
-    "deliveredAt": "2026-11-20T12:18:14.723Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a9019274cbea3cf38c2d460d",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "KI-Konfigurator-Test: Warum ich den Shop wechselte",
-    "link": "https://wortfilter.de/ki-konfigurator-test-hoodie/",
-    "pageDate": "20.11.2026",
-    "publishedAt": "2026-11-20T12:00:00.000Z",
-    "detectedAt": "2026-11-20T12:18:14.723Z",
-    "deliveredAt": "2026-11-20T12:18:14.723Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "639f28b3c8f25c38cbdaaae5",
-    "source": "DHL",
-    "sourceKey": "src-e5330506f57b7169",
-    "sourceLabel": "DHL",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Barbara Eleota wird neue CEO von Hillebrand Gori – a company of DHL",
-    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/barbara-eleota-wird-neue-ceo-von-hillebrand-gori.html",
-    "pageDate": "20.11.2026, 11:00 MEZ DHL GLOBAL FORWARDING",
-    "publishedAt": null,
-    "detectedAt": "2026-11-20T12:18:14.722Z",
-    "deliveredAt": "2026-11-20T12:18:14.722Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
