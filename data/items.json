@@ -1,5 +1,145 @@
 [
   {
+    "guid": "026f587a36971c2c6ac59290",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Icecat sues OpenAI over use of ecommerce product data",
+    "link": "https://ecommercenews.eu/icecat-sues-openai-over-use-of-ecommerce-product-data/",
+    "pageDate": "Sat, 05 Dec 2026 14:34:27 +0000",
+    "publishedAt": "2026-12-05T14:34:27.000Z",
+    "detectedAt": "2026-12-05T16:38:29.404Z",
+    "deliveredAt": "2026-12-05T16:38:29.404Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "57018615b5b273b5f8b7fb04",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI für Onlinehändler: 20 Einsätze ohne teure Extra-Abos",
+    "link": "https://wortfilter.de/ki-fuer-onlinehaendler-anwendungsfaelle/",
+    "pageDate": "Sat, 05 Dec 2026 09:25:41 +0000",
+    "publishedAt": "2026-12-05T09:25:41.000Z",
+    "detectedAt": "2026-12-05T16:38:29.381Z",
+    "deliveredAt": "2026-12-05T16:38:29.381Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "603659593997786eeb91ffbe",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "MediaMarkt Klage: Kunde kämpft 9 Monate um 69,99€ Headset",
+    "link": "https://wortfilter.de/mediamarkt-klage-headset/",
+    "pageDate": "Sat, 05 Dec 2026 10:00:59 +0000",
+    "publishedAt": "2026-12-05T10:00:59.000Z",
+    "detectedAt": "2026-12-05T16:38:29.381Z",
+    "deliveredAt": "2026-12-05T16:38:29.381Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4a627c967bb2943539de80d3",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Schoko-Nikolaus im Preisvergleich: 99 Cent beim Discounter, mehr bei der Marke",
+    "link": "https://onlinemarktplatz.de/297073/schoko-nikolaus-im-preisvergleich-2026/",
+    "pageDate": "Sat, 05 Dec 2026 08:11:29 +0000",
+    "publishedAt": "2026-12-05T08:11:29.000Z",
+    "detectedAt": "2026-12-05T16:38:29.380Z",
+    "deliveredAt": "2026-12-05T16:38:29.380Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ca3fa4d8538eaaa569bc43eb",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "momox Jahresrückblick 2026: Was sich gebraucht verkauft",
+    "link": "https://onlinemarktplatz.de/297325/momox-jahresrueckblick-2026/",
+    "pageDate": "Sat, 05 Dec 2026 08:51:38 +0000",
+    "publishedAt": "2026-12-05T08:51:38.000Z",
+    "detectedAt": "2026-12-05T16:38:29.380Z",
+    "deliveredAt": "2026-12-05T16:38:29.380Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d7baa976ca07413bfa599063",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "QR-Code-Betrug bei Vinted: Polizei meldet 800 Euro Schaden",
+    "link": "https://onlinemarktplatz.de/297413/qr-code-betrug-bei-vinted/",
+    "pageDate": "Sat, 05 Dec 2026 10:14:39 +0000",
+    "publishedAt": "2026-12-05T10:14:39.000Z",
+    "detectedAt": "2026-12-05T16:38:29.380Z",
+    "deliveredAt": "2026-12-05T16:38:29.380Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "0f3ddd2afd8ac5d566274bab",
     "source": "Post AT",
     "sourceKey": "src-7233e5eef034b3db",
@@ -11,26 +151,6 @@
     "priority": 2,
     "title": "03.12.2026",
     "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-05T07:45:17.740Z",
-    "deliveredAt": "2026-12-05T07:45:17.740Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
     "pageDate": "03.12.2026",
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-05T07:45:17.740Z",
@@ -152,26 +272,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "b0a8ad266ace1d0e3874a09e",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-05T00:14:12.327Z",
-    "deliveredAt": "2026-12-05T00:14:12.327Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "0481191f829125ed363114a7",
@@ -11137,98 +11237,6 @@
     "priority": 2,
     "title": "Anleitung Agentisches Browsing: So bedient KI deinen Blog und Shop",
     "link": "https://wortfilter.de/agentisches-browsing-anleitung-blog-onlineshop/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "88c2bd137bfc1dbd1ef82a89",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Shortcodes Ultimate Sicherheitslücken: 6 Lücken, eine ohne Login",
-    "link": "https://wortfilter.de/shortcodes-ultimate-sicherheitsluecken/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6e61326268a2bd2ae2a15f1a",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "CVE-Nummer erklärt: 104904 ist nicht die 104.904. Lücke",
-    "link": "https://wortfilter.de/cve-nummer-erklaert/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4283df0ca96c659656007efc",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Security Alert Ticker: Alle Quellen, alle 5 Minuten geprüft",
-    "link": "https://wortfilter.de/security-alert-wortfilter/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e0430528d28d76e7da8aee9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Yoast SEO Sicherheitslücke: Rund 7 Mio. Websites ohne Patch",
-    "link": "https://wortfilter.de/yoast-seo-sicherheitsluecke/",
     "pageDate": "22.11.2026",
     "publishedAt": "2026-11-22T12:00:00.000Z",
     "detectedAt": "2026-11-22T15:43:00.603Z",
