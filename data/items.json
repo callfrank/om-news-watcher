@@ -1,5 +1,115 @@
 [
   {
+    "guid": "0f3ddd2afd8ac5d566274bab",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-05T07:45:17.740Z",
+    "deliveredAt": "2026-12-05T07:45:17.740Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "6b7c685241982f188c9e3148",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-05T07:45:17.740Z",
+    "deliveredAt": "2026-12-05T07:45:17.740Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "a446ff73ce3effd20cee9769",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Office 2021 Support-Ende: 82 % der Kleinfirmen ohne Updates",
+    "link": "https://wortfilter.de/office-2021-support-ende/",
+    "pageDate": "Sat, 05 Dec 2026 07:03:32 +0000",
+    "publishedAt": "2026-12-05T07:03:32.000Z",
+    "detectedAt": "2026-12-05T07:45:17.713Z",
+    "deliveredAt": "2026-12-05T07:45:17.713Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "07840dda93306002d7cd802b",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Sternsteiger Insolvenz: GmbH pleite, Uhren-Kampagne läuft",
+    "link": "https://wortfilter.de/sternsteiger-insolvenz/",
+    "pageDate": "Sat, 05 Dec 2026 07:06:03 +0000",
+    "publishedAt": "2026-12-05T07:06:03.000Z",
+    "detectedAt": "2026-12-05T07:45:17.713Z",
+    "deliveredAt": "2026-12-05T07:45:17.713Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "83431b1142e3b3304a4c4d0d",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Secondhand unterm Weihnachtsbaum: Viele freuen sich über gebrauchte Geschenke",
+    "link": "https://onlinemarktplatz.de/297056/secondhand-unterm-weihnachtsbaum/",
+    "pageDate": "Sat, 05 Dec 2026 07:13:25 +0000",
+    "publishedAt": "2026-12-05T07:13:25.000Z",
+    "detectedAt": "2026-12-05T07:45:17.712Z",
+    "deliveredAt": "2026-12-05T07:45:17.712Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "a0689d16057662571adf509d",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -59,26 +169,6 @@
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-05T00:14:12.327Z",
     "deliveredAt": "2026-12-05T00:14:12.327Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-05T00:14:12.326Z",
-    "deliveredAt": "2026-12-05T00:14:12.326Z",
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
@@ -214,26 +304,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "0f3ddd2afd8ac5d566274bab",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.411Z",
-    "deliveredAt": "2026-12-04T17:28:15.411Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "0efc11e1187115f2c9fc9a1f",
@@ -11163,76 +11233,6 @@
     "publishedAt": "2026-11-22T12:00:00.000Z",
     "detectedAt": "2026-11-22T15:43:00.603Z",
     "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e7c33d3b729e4d19ea70425",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "ERPNext Sicherheitslücken: 62 CVEs – Patch seit Oktober da",
-    "link": "https://wortfilter.de/erpnext-sicherheitsluecken-62-cves/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "db3da87fae39c64a266e8fd2",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Wetter morgen: Schneefall – so machen Onlinehändler Kasse",
-    "link": "https://wortfilter.de/wetter-morgen-schneefall-onlinehaendler/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.603Z",
-    "deliveredAt": "2026-11-22T15:43:00.603Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "68ae25ed10fc39f5dde2e0e2",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Spielwarenmarkt 2026: Wie Lego, Tonies und erwachsene Fans das Wachstum treiben",
-    "link": "https://onlinemarktplatz.de/295899/spielwarenmarkt-2026/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.602Z",
-    "deliveredAt": "2026-11-22T15:43:00.602Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
