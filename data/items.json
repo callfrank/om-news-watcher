@@ -1,5 +1,135 @@
 [
   {
+    "guid": "a0689d16057662571adf509d",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "What to know about Amazon’s holiday return policy",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy",
+    "pageDate": "Dec. 4, 2026",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "detectedAt": "2026-12-05T00:14:12.332Z",
+    "deliveredAt": "2026-12-05T00:14:12.332Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "96d98faefa74789b46ec14af",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "​​​Black Friday sees UK Tech & Durables volumes fall to lowest level since 2018, NIQ finds",
+    "link": "https://nielseniq.com/global/en/news-center/2026/black-friday-sees-uk-tech-durables-volumes-fall-to-lowest-level-since-2018-niq-finds/",
+    "pageDate": "04.12.2026",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "detectedAt": "2026-12-05T00:14:12.330Z",
+    "deliveredAt": "2026-12-05T00:14:12.330Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b0a8ad266ace1d0e3874a09e",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-05T00:14:12.327Z",
+    "deliveredAt": "2026-12-05T00:14:12.327Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "6b7c685241982f188c9e3148",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "03.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
+    "pageDate": "03.12.2026",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "detectedAt": "2026-12-05T00:14:12.326Z",
+    "deliveredAt": "2026-12-05T00:14:12.326Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "0481191f829125ed363114a7",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "DoorDash Datenleck: KI-Angriff erbeutet Lieferadressen",
+    "link": "https://wortfilter.de/doordash-datenleck/",
+    "pageDate": "Fri, 04 Dec 2026 23:14:04 +0000",
+    "publishedAt": "2026-12-04T23:14:04.000Z",
+    "detectedAt": "2026-12-05T00:14:12.295Z",
+    "deliveredAt": "2026-12-05T00:14:12.295Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6c49a6fef36e953de4be6256",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "eBay Live Rabatt: bis zu 500 Dollar – auf eBays Rechnung",
+    "link": "https://wortfilter.de/ebay-live-rabatt/",
+    "pageDate": "Fri, 04 Dec 2026 23:20:40 +0000",
+    "publishedAt": "2026-12-04T23:20:40.000Z",
+    "detectedAt": "2026-12-05T00:14:12.295Z",
+    "deliveredAt": "2026-12-05T00:14:12.295Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "232a4831beb35e1b12f02c6e",
     "source": "DM",
     "sourceKey": "src-fd6e846f7c6683bc",
@@ -97,26 +227,6 @@
     "priority": 2,
     "title": "03.12.2026",
     "link": "https://news.post.at/presse/de/post/id/2372591/VIZEKANZLER%20IM%20&bdquo;TEAM%20CHRISTKIND&ldquo;-EINSATZ&nbsp;",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.411Z",
-    "deliveredAt": "2026-12-04T17:28:15.411Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "6b7c685241982f188c9e3148",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2373131/&bdquo;SCHLAPFENRADIUS&ldquo;:%20&Ouml;STERREICHISCHE%20POST%20HAT%20WORT%20DES%20JAHRES%202026%20ERFUNDEN",
     "pageDate": "03.12.2026",
     "publishedAt": "2026-12-03T12:00:00.000Z",
     "detectedAt": "2026-12-04T17:28:15.411Z",
@@ -432,26 +542,6 @@
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "detectedAt": "2026-12-04T08:25:08.024Z",
     "deliveredAt": "2026-12-04T08:25:08.024Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "b0a8ad266ace1d0e3874a09e",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "03.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2372195/DAS%20GROSSE%20WEIHNACHTSPOSTEN:%20CREATOR*INNEN%20PACKEN%20AN",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-04T08:25:08.003Z",
-    "deliveredAt": "2026-12-04T08:25:08.003Z",
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
@@ -11143,100 +11233,6 @@
     "publishedAt": "2026-11-22T12:00:00.000Z",
     "detectedAt": "2026-11-22T15:43:00.602Z",
     "deliveredAt": "2026-11-22T15:43:00.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e22f4358ad1389d4f161ed48",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "eBay Sammlertrends 2026: NeeDoh-Absatz wächst um über 9.400 Prozent",
-    "link": "https://onlinemarktplatz.de/295924/ebay-sammlertrends-2026-needoh-pokemon/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T15:43:00.602Z",
-    "deliveredAt": "2026-11-22T15:43:00.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bb7705e7c1bf9f6a6ff4b7cb",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Teure Adventskalender: Viele zweifeln am Gegenwert und wollen trotzdem kaufen",
-    "link": "https://onlinemarktplatz.de/295898/teure-adventskalender/",
-    "pageDate": "22.11.2026",
-    "publishedAt": "2026-11-22T12:00:00.000Z",
-    "detectedAt": "2026-11-22T07:30:50.172Z",
-    "deliveredAt": "2026-11-22T07:30:50.172Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "44f62ad54441d4c6811bab09",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "WP Fastest Cache Sicherheitslücke: Dateien löschen ohne Login",
-    "link": "https://wortfilter.de/wp-fastest-cache-sicherheitsluecke/",
-    "pageDate": "21.11.2026",
-    "publishedAt": "2026-11-21T12:00:00.000Z",
-    "detectedAt": "2026-11-22T00:21:12.228Z",
-    "deliveredAt": "2026-11-22T00:21:12.228Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dd62ef7830d6add561d2c8df",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Hugendubel Hackerangriff: Shop offline kurz vor Black Friday",
-    "link": "https://wortfilter.de/hugendubel-hackerangriff/",
-    "pageDate": "21.11.2026",
-    "publishedAt": "2026-11-21T12:00:00.000Z",
-    "detectedAt": "2026-11-22T00:21:12.228Z",
-    "deliveredAt": "2026-11-22T00:21:12.228Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
