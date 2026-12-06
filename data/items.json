@@ -1,5 +1,120 @@
 [
   {
+    "guid": "de77d108870d1ce15c77d788",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "JTL Trade Network: Aus gratis wird bis zu 0,25 € pro Auftrag",
+    "link": "https://wortfilter.de/jtl-trade-network-kosten-2027/",
+    "pageDate": "Sun, 06 Dec 2026 13:31:59 +0000",
+    "publishedAt": "2026-12-06T13:31:59.000Z",
+    "detectedAt": "2026-12-06T21:31:51.419Z",
+    "deliveredAt": "2026-12-06T21:31:51.419Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ad9c6d36c5e2302e486171b4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "QR-Code-Betrug bei Vinted: Scan kostet Käuferin 800 Euro",
+    "link": "https://wortfilter.de/qr-code-betrug-vinted/",
+    "pageDate": "Sun, 06 Dec 2026 16:24:16 +0000",
+    "publishedAt": "2026-12-06T16:24:16.000Z",
+    "detectedAt": "2026-12-06T21:31:51.419Z",
+    "deliveredAt": "2026-12-06T21:31:51.419Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0570ab4f8f1fc429b5a2dd18",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI-Spielzeug eBay: Verbot weltweit, auch auf ebay.de",
+    "link": "https://wortfilter.de/ki-spielzeug-ebay/",
+    "pageDate": "Sun, 06 Dec 2026 17:17:11 +0000",
+    "publishedAt": "2026-12-06T17:17:11.000Z",
+    "detectedAt": "2026-12-06T21:31:51.419Z",
+    "deliveredAt": "2026-12-06T21:31:51.419Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5b8d044f6711cac4f80648f9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Google KI-Modus: Live-Lesen von JSON-LD ist ein Mythos",
+    "link": "https://wortfilter.de/google-ki-modus-json-ld/",
+    "pageDate": "Sun, 06 Dec 2026 17:22:28 +0000",
+    "publishedAt": "2026-12-06T17:22:28.000Z",
+    "detectedAt": "2026-12-06T21:31:51.419Z",
+    "deliveredAt": "2026-12-06T21:31:51.419Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "21d674c6303de22dba52158a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Fake-Paketmails: BSI warnt, echte Logos beweisen nichts",
+    "link": "https://wortfilter.de/fake-paketmails-bsi-warnung/",
+    "pageDate": "Sun, 06 Dec 2026 19:47:53 +0000",
+    "publishedAt": "2026-12-06T19:47:53.000Z",
+    "detectedAt": "2026-12-06T21:31:51.418Z",
+    "deliveredAt": "2026-12-06T21:31:51.418Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "fb995e59895506d183aa83ba",
     "source": "bol",
     "sourceKey": "src-4a0926dd52e60011",
@@ -11127,121 +11242,6 @@
     "publishedAt": "2026-11-23T12:00:00.000Z",
     "detectedAt": "2026-11-23T09:53:21.570Z",
     "deliveredAt": "2026-11-23T09:53:21.570Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "04fda137dbbdefa9bb1d6c9e",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "TikTok in Europa: Deutschland und Österreich wollen neue Eigentümer",
-    "link": "https://onlinemarktplatz.de/296044/tiktok-in-europa-eigentuemer/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.570Z",
-    "deliveredAt": "2026-11-23T09:53:21.570Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2232d99a1e955a8bc152cddc",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Shack im Porträt: Wie der Schweizer Marktplatz Privatverkäufer gewinnen will",
-    "link": "https://onlinemarktplatz.de/296094/marktplatz-app-shack/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.570Z",
-    "deliveredAt": "2026-11-23T09:53:21.570Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c1a46140002f7d6d6b8d4724",
-    "source": "Verbraucherzentrale Hamburg Presse",
-    "sourceKey": "src-17979740ef54054e",
-    "sourceLabel": "Verbraucherzentrale Hamburg",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Großpackungen: Günstiger Preis, teurer Einkauf?",
-    "link": "https://www.vzhh.de/presse/grosspackungen-guenstiger-preis-teurer-einkauf",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-23T09:53:21.566Z",
-    "deliveredAt": "2026-11-23T09:53:21.566Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a5bc5aedca4d28e9fb9894bc",
-    "source": "Visa Newsroom DE",
-    "sourceKey": "src-7defdf77aa356e20",
-    "sourceLabel": "Visa",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "Visa Payment Monitor 2026: Hohe Zufriedenheit beim Bezahlen in Deutschland, der Blick ins europäische Ausland zeigt jedoch Potenzial",
-    "link": "https://www.visa.de/uber-visa/newsroom/press-releases.3481388.html",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-23T09:53:21.564Z",
-    "deliveredAt": "2026-11-23T09:53:21.564Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c88f75c6f52ad7e2d2d1660b",
-    "source": "Startup-Verband Presse",
-    "sourceKey": "src-515b92a6da1e3698",
-    "sourceLabel": "Startup-Verband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Logistik",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "DeepTech Startup Monitor 2026: Deutschlands nächste Wachstumswelle kommt aus dem Labor",
-    "link": "https://startupverband.de/presse/pressemitteilungen/deeptech-startup-monitor-2026-deutschlands-naechste-wachstumswelle-kommt-aus-dem-labor-23-11-2026/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.561Z",
-    "deliveredAt": "2026-11-23T09:53:21.561Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
