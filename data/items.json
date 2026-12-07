@@ -1,5 +1,74 @@
 [
   {
+    "guid": "abf32d1786e5e863c701fbf9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Digitaler Euro Annahmepflicht: EU erwägt Schonfrist für Händler",
+    "link": "https://wortfilter.de/digitaler-euro-annahmepflicht-haendler/",
+    "pageDate": "Sun, 06 Dec 2026 22:13:24 +0000",
+    "publishedAt": "2026-12-06T22:13:24.000Z",
+    "detectedAt": "2026-12-07T02:55:01.775Z",
+    "deliveredAt": "2026-12-07T02:55:01.775Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "75250b9f401ae4bcd418764d",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Weihnachtsgeschäft 2026: Nur jeder sechste Händler zufrieden",
+    "link": "https://wortfilter.de/haendler-im-weihnachtsgeschaeft-2026/",
+    "pageDate": "Sun, 06 Dec 2026 22:19:02 +0000",
+    "publishedAt": "2026-12-06T22:19:02.000Z",
+    "detectedAt": "2026-12-07T02:55:01.775Z",
+    "deliveredAt": "2026-12-07T02:55:01.775Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e48b94f358fe10b1c41306ff",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Solebox Datenleck: Drei Deichmann-Shops, derselbe Text",
+    "link": "https://wortfilter.de/solebox-datenleck/",
+    "pageDate": "Sun, 06 Dec 2026 22:20:34 +0000",
+    "publishedAt": "2026-12-06T22:20:34.000Z",
+    "detectedAt": "2026-12-07T02:55:01.775Z",
+    "deliveredAt": "2026-12-07T02:55:01.775Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "de77d108870d1ce15c77d788",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11172,76 +11241,6 @@
     "publishedAt": "2026-11-23T12:00:00.000Z",
     "detectedAt": "2026-11-23T09:53:21.572Z",
     "deliveredAt": "2026-11-23T09:53:21.572Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a7a966c7623abe2bc5dc77d0",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "About You Marktplatz sucht Händler: 4 bis 22 % Provision",
-    "link": "https://wortfilter.de/about-you-marktplatz-haendler/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.571Z",
-    "deliveredAt": "2026-11-23T09:53:21.571Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0fc712b019bf2fc6dc6b9e6c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Sale-Preis im Merchant Center: Google will höchstens 30 Tage",
-    "link": "https://wortfilter.de/sale-preis-merchant-center-30-tage/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.571Z",
-    "deliveredAt": "2026-11-23T09:53:21.571Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9963a22fa5644d9b902370f8",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "PayPals Führungsumbau: Neue Spitzenkräfte für die Dreijahresstrategie",
-    "link": "https://onlinemarktplatz.de/296111/paypals-fuehrungsumbau/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T09:53:21.570Z",
-    "deliveredAt": "2026-11-23T09:53:21.570Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
