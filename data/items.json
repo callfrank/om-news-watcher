@@ -1,5 +1,391 @@
 [
   {
+    "guid": "33a232a6281c8e554412bf83",
+    "source": "Handelskraft",
+    "sourceKey": "src-6c1c923af06aedde",
+    "sourceLabel": "Handelskraft",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Das kann euer Content-Management-System: Beispiele und Use-Cases aus der Praxis",
+    "link": "https://www.handelskraft.de/content-management-system-beispiele/",
+    "pageDate": "Mon, 07 Dec 2026 08:07:47 +0000",
+    "publishedAt": "2026-12-07T08:07:47.000Z",
+    "detectedAt": "2026-12-08T03:13:16.413Z",
+    "deliveredAt": "2026-12-08T03:13:16.413Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "800489c69caa5c847f993af5",
+    "source": "Uber",
+    "sourceKey": "src-9ca710b31d1e337a",
+    "sourceLabel": "Uber",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Events",
+      "Quartalszahlen",
+      "Logistik",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Uber Eats and Leap Partner to Bring Exclusive Access to More than 20 Premium Fashion, Accessories, and Lifestyle Brands to On-Demand Delivery",
+    "link": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Eats-and-Leap-Partner-to-Bring-Exclusive-Access-to-More-than-20-Premium-Fashion-Accessories-and-Lifestyle-Brands-to-On-Demand-Delivery/default.aspx",
+    "pageDate": "December 7, 2026",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.411Z",
+    "deliveredAt": "2026-12-08T03:13:16.411Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a955c155c34ecbb94f29c1c3",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "The Holiday Toy Trends Walmart’s Merchants Love",
+    "link": "https://corporate.walmart.com/news/2026/12/Holiday-Top-Toys",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-08T03:13:16.408Z",
+    "deliveredAt": "2026-12-08T03:13:16.408Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "33816cf102d39ccb26020457",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Watch the teaser trailer for 'Road House 2' starring Jake Gyllenhaal, coming to Prime Video March 31, 2027",
+    "link": "https://www.aboutamazon.com/news/entertainment/road-house-jake-gyllenhaal-prime-video",
+    "pageDate": "Dec. 7, 2026",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.403Z",
+    "deliveredAt": "2026-12-08T03:13:16.403Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "cdfdedec08a4d91ae53c3c2f",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+    "link": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+    "pageDate": "Dec. 7, 2026",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.403Z",
+    "deliveredAt": "2026-12-08T03:13:16.403Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "11550198193be7e9d34943fa",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Innovating the delivery experience with new, collaborative technology",
+    "link": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+    "pageDate": "Dec. 7, 2026",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.403Z",
+    "deliveredAt": "2026-12-08T03:13:16.403Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "affa7becc1bebd483710c639",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "European Parliament hearings on 7 December",
+    "link": "https://www.ecb.europa.eu/ecb-and-you/explainers/html/choosingboardmembers.en.html",
+    "pageDate": "7 December 2026",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.371Z",
+    "deliveredAt": "2026-12-08T03:13:16.371Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "42172143b53c431b69db3d36",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI-Agent Muse: Meta-KI kauft ab sofort in Deutschland ein",
+    "link": "https://wortfilter.de/ki-agent-muse/",
+    "pageDate": "Mon, 07 Dec 2026 14:50:51 +0000",
+    "publishedAt": "2026-12-07T14:50:51.000Z",
+    "detectedAt": "2026-12-08T03:13:16.366Z",
+    "deliveredAt": "2026-12-08T03:13:16.366Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8f8104ba1a2b0c1150bf46ef",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Messe Dortmund Ticketshop: Hacker kopieren Kundendaten",
+    "link": "https://wortfilter.de/messe-dortmund-ticketshop-hackerangriff/",
+    "pageDate": "Mon, 07 Dec 2026 15:51:12 +0000",
+    "publishedAt": "2026-12-07T15:51:12.000Z",
+    "detectedAt": "2026-12-08T03:13:16.366Z",
+    "deliveredAt": "2026-12-08T03:13:16.366Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e4f02f6aaa7346271ecb39d9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI bei der Gründung: Nur 47 Prozent der Gründer nutzen sie",
+    "link": "https://wortfilter.de/ki-bei-der-gruendung/",
+    "pageDate": "Mon, 07 Dec 2026 19:07:20 +0000",
+    "publishedAt": "2026-12-07T19:07:20.000Z",
+    "detectedAt": "2026-12-08T03:13:16.366Z",
+    "deliveredAt": "2026-12-08T03:13:16.366Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "64b2b1374f0946b90882b2e3",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Dark Traffic: Jeder dritte Aufruf in Deutschland werbefrei",
+    "link": "https://wortfilter.de/dark-traffic-adblocker/",
+    "pageDate": "Mon, 07 Dec 2026 19:14:47 +0000",
+    "publishedAt": "2026-12-07T19:14:47.000Z",
+    "detectedAt": "2026-12-08T03:13:16.366Z",
+    "deliveredAt": "2026-12-08T03:13:16.366Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9addc4a660cb21dddd934f08",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "CLP-Verordnung Online-Shop: Volles Etikett, 1,2 mm Schrift",
+    "link": "https://wortfilter.de/clp-verordnung-online-shop/",
+    "pageDate": "Mon, 07 Dec 2026 19:21:37 +0000",
+    "publishedAt": "2026-12-07T19:21:37.000Z",
+    "detectedAt": "2026-12-08T03:13:16.366Z",
+    "deliveredAt": "2026-12-08T03:13:16.366Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "738ff12e7b0cce2967a84fc4",
+    "source": "Meta Newsroom DE",
+    "sourceKey": "src-cff07d38ae11809f",
+    "sourceLabel": "Meta",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Muse übernimmt die Arbeit, Nutzer*innen behalten die Kontrolle",
+    "link": "https://about.fb.com/de/news/2026/12/muse-uebernimmt-die-arbeit-nutzerinnen-behalten-die-kontrolle/",
+    "pageDate": "07.12.2026",
+    "publishedAt": "2026-12-07T12:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.340Z",
+    "deliveredAt": "2026-12-08T03:13:16.340Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "daade2699b4f7df465634a71",
+    "source": "Meta Newsroom DE",
+    "sourceKey": "src-cff07d38ae11809f",
+    "sourceLabel": "Meta",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Muse startet in Deutschland: Der persönliche KI-Agent, den du steuerst",
+    "link": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/",
+    "pageDate": "07.12.2026",
+    "publishedAt": "2026-12-07T12:00:00.000Z",
+    "detectedAt": "2026-12-08T03:13:16.340Z",
+    "deliveredAt": "2026-12-08T03:13:16.340Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ab36ea3f8d4d0bf4d09895ba",
+    "source": "Forrester Press Newsroom",
+    "sourceKey": "src-b4a8f14e403e1f2f",
+    "sourceLabel": "Forrester",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Studien & Marktdaten",
+      "KI"
+    ],
+    "priority": 2,
+    "title": "BBC News – Nvidia Shares Slip As Trump’s Role In Jensen Huang’s Comeback Questioned By US Politicians",
+    "link": "https://www.forrester.com/press-newsroom/bbc-news-nvidia-shares-slip-as-trumps-role-in-jensen-huangs-comeback-questioned-by-us-politicians/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-08T03:13:16.320Z",
+    "deliveredAt": "2026-12-08T03:13:16.320Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d45129bfdb755478b26cf9f4",
+    "source": "Forrester Press Newsroom",
+    "sourceKey": "src-b4a8f14e403e1f2f",
+    "sourceLabel": "Forrester",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Studien & Marktdaten",
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Fortune – Black Friday Will Put AI Shopping Agents To The Test. Consumers Aren’t Buying It Yet",
+    "link": "https://www.forrester.com/press-newsroom/fortune-black-friday-will-put-ai-shopping-agents-to-the-test-consumers-arent-buying-it-yet/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-08T03:13:16.320Z",
+    "deliveredAt": "2026-12-08T03:13:16.320Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ec1f8c40972c1a9aba36bfbd",
+    "source": "Forrester Press Newsroom",
+    "sourceKey": "src-b4a8f14e403e1f2f",
+    "sourceLabel": "Forrester",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Studien & Marktdaten",
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Business Insider – Streamers Are Betting Big On Short Videos To Stay Relevant With Gen Z",
+    "link": "https://www.forrester.com/press-newsroom/business-insider-streamers-are-betting-big-on-short-videos-to-stay-relevant-with-gen-z/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-08T03:13:16.320Z",
+    "deliveredAt": "2026-12-08T03:13:16.320Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "4feb01cb5ef68f4be6b98789",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -10860,393 +11246,6 @@
     "publishedAt": "2026-11-24T12:00:00.000Z",
     "detectedAt": "2026-11-24T09:18:36.721Z",
     "deliveredAt": "2026-11-24T09:18:36.721Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "93aea77730138682673a9744",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Manipulierte WordPress-Plugins: WooCommerce-Anbindung gesperrt",
-    "link": "https://onlinemarktplatz.de/296232/manipulierte-wordpress-plugins/",
-    "pageDate": "24.11.2026",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "detectedAt": "2026-11-24T09:18:36.721Z",
-    "deliveredAt": "2026-11-24T09:18:36.721Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1a2d6b6b51359baed7d0f153",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Googles Sale-Kennzeichnung: Empfehlung für maximal 30 Tage",
-    "link": "https://onlinemarktplatz.de/296147/googles-sale-kennzeichnung/",
-    "pageDate": "24.11.2026",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "detectedAt": "2026-11-24T09:18:36.721Z",
-    "deliveredAt": "2026-11-24T09:18:36.721Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b956691d1aa6668d4a8abf72",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Richtig gut versichert: Hilfe und Unterstützung im Alltag nach einem Unfall",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/richtig-gut-versichert-hilfe-und-unterstuetzung-im-alltag-nach-einem-unfall-127430",
-    "pageDate": "24.11.2026",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "detectedAt": "2026-11-24T09:18:36.716Z",
-    "deliveredAt": "2026-11-24T09:18:36.716Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cfb0d55f9b224c33161e4e7f",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Reform der Altersvorsorge: Öffentliches Standarddepot lässt auf sich warten – Riester-Probleme bleiben?",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/reform-der-altersvorsorge-oeffentliches-standarddepot-laesst-auf-sich-warten-riesterprobleme-bleiben-127418",
-    "pageDate": "24.11.2026",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "detectedAt": "2026-11-24T09:18:36.714Z",
-    "deliveredAt": "2026-11-24T09:18:36.714Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d2ddcc0228143e11130058b1",
-    "source": "JD Corporate News",
-    "sourceKey": "src-9261fd3fa3c1f896",
-    "sourceLabel": "JD",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "JD.com Brings Global Partners Together to Strengthen Cross-Border Trade and Brand Growth in China",
-    "link": "https://jdcorporateblog.com/jd-com-brings-global-partners-together-to-strengthen-cross-border-trade-and-brand-growth-in-china/",
-    "pageDate": "Nov 24, 2026",
-    "publishedAt": "2026-11-24T00:00:00.000Z",
-    "detectedAt": "2026-11-24T09:18:36.692Z",
-    "deliveredAt": "2026-11-24T09:18:36.692Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2b1bbcb5a2a79cd6cb41f1e8",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Exchange rates",
-    "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-24T05:08:43.802Z",
-    "deliveredAt": "2026-11-24T05:08:43.802Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "a004ebef6950d00f3b6d8262",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Impressum melden: Kein Problemtyp für Händler",
-    "link": "https://wortfilter.de/amazon-impressum-melden/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-24T05:08:43.799Z",
-    "deliveredAt": "2026-11-24T05:08:43.799Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d7593327c8eed2222b5f8c4e",
-    "source": "Forrester Press Newsroom",
-    "sourceKey": "src-b4a8f14e403e1f2f",
-    "sourceLabel": "Forrester",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Studien & Marktdaten",
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Forrester: More Than Two-Thirds Of Consumers Expect Their Banking App To Manage All Financial Tasks",
-    "link": "https://www.forrester.com/press-newsroom/forrester-more-than-two-thirds-of-consumers-expect-their-banking-app-to-manage-all-financial-tasks/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-24T05:08:43.764Z",
-    "deliveredAt": "2026-11-24T05:08:43.764Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "63027c446578b679bdbbd880",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Your Thanksgiving Questions, Answered",
-    "link": "https://corporate.walmart.com/news/2026/11/your-thanksgiving-questions-answered",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-23T22:03:56.871Z",
-    "deliveredAt": "2026-11-23T22:03:56.871Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4d462910101a50e5f60e476e",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
-    "link": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-    "pageDate": "Nov. 23, 2026",
-    "publishedAt": "2026-11-23T00:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.860Z",
-    "deliveredAt": "2026-11-23T22:03:56.860Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5dc94f81c1b40564124230e6",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AI safety can’t depend on an emergency brake. It needs better engineering.",
-    "link": "https://www.aboutamazon.com/news/aws/aws-ceo-ai-safety-engineering",
-    "pageDate": "Nov. 23, 2026",
-    "publishedAt": "2026-11-23T00:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.860Z",
-    "deliveredAt": "2026-11-23T22:03:56.860Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e0f6657e0fc05def3352ec21",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Allegro and Zalando climb European top 10",
-    "link": "https://ecommercenews.eu/allegro-and-zalando-climb-european-top-10/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.845Z",
-    "deliveredAt": "2026-11-23T22:03:56.845Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "addc177d97b1e3b49411a244",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Warum Händler selbst die schrägste Kundenfrage smart beantworten sollten",
-    "link": "https://wortfilter.de/amazon-kundenfragen-beantworten/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-23T22:03:56.809Z",
-    "deliveredAt": "2026-11-23T22:03:56.809Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "16db67e9df6ba3c0f60d5758",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Neu als Chef? 8 Fallen, die Probleme machen",
-    "link": "https://wortfilter.de/anfaengerfehler-als-chef/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.809Z",
-    "deliveredAt": "2026-11-23T22:03:56.809Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4f9350cf61448a3a2672c853",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Fakeshop-Studie: 97 % der Opfer kaufen danach vorsichtiger",
-    "link": "https://wortfilter.de/fakeshop-studie-vertrauen/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.809Z",
-    "deliveredAt": "2026-11-23T22:03:56.809Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8df680ed4585509e65c74c97",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Snapchat Werbung: KI sucht Creator, Snap Map zeigt ihre Läden",
-    "link": "https://wortfilter.de/snapchat-werbung-creator-snap-map/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.809Z",
-    "deliveredAt": "2026-11-23T22:03:56.809Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c1482f574b1b18d5730df098",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Agentic Commerce: bis zu 5 Billionen Dollar – und viel Skepsis",
-    "link": "https://wortfilter.de/agentic-commerce-billionen-skepsis/",
-    "pageDate": "23.11.2026",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "detectedAt": "2026-11-23T22:03:56.809Z",
-    "deliveredAt": "2026-11-23T22:03:56.809Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
