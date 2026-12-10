@@ -1,5 +1,341 @@
 [
   {
+    "guid": "ffe31e24a3901fc24c44e69f",
+    "source": "bol",
+    "sourceKey": "src-4a0926dd52e60011",
+    "sourceLabel": "bol",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Logistik",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "ACM formalises bol’s commitments in a final decision",
+    "link": "https://over.bol.com/en/news/acm-formalises-bol-s-commitments-in-a-final-decision/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T03:44:51.381Z",
+    "deliveredAt": "2026-12-10T03:44:51.381Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "97f6f828617fbae69fae475f",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to watch live sports like the NBA, NFL, and more on Prime Video",
+    "link": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video",
+    "pageDate": "Dec. 9, 2026",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.379Z",
+    "deliveredAt": "2026-12-10T03:44:51.379Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "4abf8a164c09290bcc43d26c",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon Leo mission updates: Next mission on SpaceX Falcon 9 rocket set for December 19",
+    "link": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+    "pageDate": "Dec. 9, 2026",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.379Z",
+    "deliveredAt": "2026-12-10T03:44:51.379Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "4bdb4c01e541d8a70b799955",
+    "source": "Mittelstand Digital",
+    "sourceKey": "src-3fbff5b0f3b52fe1",
+    "sourceLabel": "Mittelstand Digital",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Podcast: KI-Verordnung im Handel: Wann ist ein Hinweis Pflicht?",
+    "link": "https://digitalzentrumhandel.de/author/kinga-schumacher/",
+    "pageDate": "09.12.2026",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.372Z",
+    "deliveredAt": "2026-12-10T03:44:51.372Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "1c296fbd3bc62c8f83c5069b",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "AI and risks to cryptography",
+    "link": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "pageDate": "9 December 2026",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.336Z",
+    "deliveredAt": "2026-12-10T03:44:51.336Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "dab3f2c92eb0a6eea93ec449",
+    "source": "BEVH",
+    "sourceKey": "src-0a9ea9df2176887f",
+    "sourceLabel": "BEVH",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Onlinehandel braucht Offenheit, Zuversicht und Innovation statt Abschottung",
+    "link": "https://bevh.org/detail/onlinehandel-fordert-antworten-auf-den-rechtsruck",
+    "pageDate": "09.12.2026",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.332Z",
+    "deliveredAt": "2026-12-10T03:44:51.332Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bf8d33306a254ba151aa4271",
+    "source": "BSI",
+    "sourceKey": "src-64a086442adaeeab",
+    "sourceLabel": "BSI",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": ", Düsseldorf, 09.12.2026 Cybersicherheit in Bund und Ländern: BSI und Nordrhein-Westfalen vereinbaren Kooperation Das BSI und das Land Nordrhein-Westfalen vertiefen ihre Zusammenarbeit in der Cyber- und Informationssicherheit. Dazu wurde eine gemeinsame Kooperationsvereinbarung unterzeichnet.",
+    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261209_BSI_NRW_Kooperation.html",
+    "pageDate": "09.12.2026",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "detectedAt": "2026-12-10T03:44:51.331Z",
+    "deliveredAt": "2026-12-10T03:44:51.331Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c1b8a90ce403af6947c41c71",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Geplante EU-Abgabe auf Elektro-Altgeräte: HDE wendet sich an Bundeskanzler",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15466-geplante-eu-abgabe-auf-elektro-altgeraete-hde-wendet-sich-an-bundeskanzler",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T03:44:51.330Z",
+    "deliveredAt": "2026-12-10T03:44:51.330Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "42f2805fc50d7b74fdd2193e",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Schwere Pakete: HDE gegen starre Gewichtsgrenze",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15467-schwere-pakete-hde-gegen-starre-gewichtsgrenze",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T03:44:51.330Z",
+    "deliveredAt": "2026-12-10T03:44:51.330Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "cbde311b840b2c2147338757",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "HDE: Einheitlicher Vollzug des Datenschutzrechts positiv für den Handel",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15465-hde-einheitlicher-vollzug-des-datenschutzrechts-positiv-fuer-den-handel",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T03:44:51.330Z",
+    "deliveredAt": "2026-12-10T03:44:51.330Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bd9be602844917b1379434a2",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Marktplaats Muse: Nach Kleinanzeigen dockt die Schwester an",
+    "link": "https://wortfilter.de/marktplaats-muse/",
+    "pageDate": "Wed, 09 Dec 2026 20:13:06 +0000",
+    "publishedAt": "2026-12-09T20:13:06.000Z",
+    "detectedAt": "2026-12-10T03:44:51.329Z",
+    "deliveredAt": "2026-12-10T03:44:51.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c47cf5e8c985ad882e965eb0",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "eBay Mastercard: 5 % für Live, nichts für Wareneinkauf",
+    "link": "https://wortfilter.de/ebay-mastercard/",
+    "pageDate": "Wed, 09 Dec 2026 20:19:02 +0000",
+    "publishedAt": "2026-12-09T20:19:02.000Z",
+    "detectedAt": "2026-12-10T03:44:51.329Z",
+    "deliveredAt": "2026-12-10T03:44:51.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d3d58c8ea00ed4cae8681b33",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Dunekacke & Wilms Insolvenz: Sardinen-Engpass nach 122 Jahren",
+    "link": "https://wortfilter.de/dunekacke-wilms-insolvenz/",
+    "pageDate": "Wed, 09 Dec 2026 20:33:11 +0000",
+    "publishedAt": "2026-12-09T20:33:11.000Z",
+    "detectedAt": "2026-12-10T03:44:51.329Z",
+    "deliveredAt": "2026-12-10T03:44:51.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9b3a98b8fa2445c4654d89aa",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "TeamViewer Update: Warnmail an Nutzer – Lücke mit CVSS 10",
+    "link": "https://wortfilter.de/teamviewer-update-warnmail/",
+    "pageDate": "Wed, 09 Dec 2026 22:52:42 +0000",
+    "publishedAt": "2026-12-09T22:52:42.000Z",
+    "detectedAt": "2026-12-10T03:44:51.329Z",
+    "deliveredAt": "2026-12-10T03:44:51.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "645a9ccff0b889116f5036d3",
+    "source": "Forrester Press Newsroom",
+    "sourceKey": "src-b4a8f14e403e1f2f",
+    "sourceLabel": "Forrester",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Studien & Marktdaten",
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Forrester’s The State Of Business Buying, 2027: AI Is Now Integral To B2B Buying, But Human Judgment And Trust Remain Critical",
+    "link": "https://www.forrester.com/press-newsroom/forresters-the-state-of-business-buying-2027/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T03:44:51.266Z",
+    "deliveredAt": "2026-12-10T03:44:51.266Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "b8b812f071abe9944a8b757c",
     "source": "WERO News",
     "sourceKey": "src-2a68fce167742775",
@@ -10900,337 +11236,6 @@
     "publishedAt": "2026-11-25T12:00:00.000Z",
     "detectedAt": "2026-11-25T20:13:15.672Z",
     "deliveredAt": "2026-11-25T20:13:15.672Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f53f8612084f0c4405fcfe99",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Urteil gegen Hornbach rechtskräftig: Falle im Textbaustein",
-    "link": "https://wortfilter.de/urteil-gegen-hornbach-greenwashing/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.672Z",
-    "deliveredAt": "2026-11-25T20:13:15.672Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b9242366cb8d2632cd899db0",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Joomla Sicherheitslücken: 58 Fixes, 4 kritisch – BSI warnt",
-    "link": "https://wortfilter.de/joomla-sicherheitsluecken/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.672Z",
-    "deliveredAt": "2026-11-25T20:13:15.672Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "49f9fa51d8c2c2aba32af0ec",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Fälschung beim Zoll: Wer Temu-Fakes weiterverkauft, haftet",
-    "link": "https://wortfilter.de/temu-zoll-faelschung/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.672Z",
-    "deliveredAt": "2026-11-25T20:13:15.672Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "56bb0fa40a7df90666636d79",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Podcast: Temus Transaktionsanteil in der EU halbiert sich laut ECDB",
-    "link": "https://onlinemarktplatz.de/296290/temus-transaktionsanteil-eu-ecdb/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.671Z",
-    "deliveredAt": "2026-11-25T20:13:15.671Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bc1ac16dd56acb2963631399",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Welche Heizung passt zu mir?",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/welche-heizung-passt-zu-mir-127497",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.668Z",
-    "deliveredAt": "2026-11-25T20:13:15.668Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "459c9cb8e6b08c00180c470d",
-    "source": "Fressnapf Newsroom",
-    "sourceKey": "src-94258df63c219915",
-    "sourceLabel": "Fressnapf",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Logistik"
-    ],
-    "priority": 2,
-    "title": "Personelle Veränderung im Executive Management Board von Fressnapf | Maxi Zoo",
-    "link": "https://www.mynewsdesk.com/de/fressnapf-holding-se/pressreleases/personelle-veraenderung-im-executive-management-board-von-fressnapf-maxi-zoo-3483679",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.633Z",
-    "deliveredAt": "2026-11-25T20:13:15.633Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "13562be04ef8e9d2f97ed8c5",
-    "source": "EY Newsroom",
-    "sourceKey": "src-8fc60553640bf464",
-    "sourceLabel": "EY",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "EY-Studie: Resilienz als Motor für Deutschlands Wettbewerbsfähigkeit",
-    "link": "https://www.ey.com/de_de/newsroom/2026/11/ey-analyse-resilienzperspektiven",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.630Z",
-    "deliveredAt": "2026-11-25T20:13:15.630Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e3d4f587957a43fd34dc7d9f",
-    "source": "DM",
-    "sourceKey": "src-fd6e846f7c6683bc",
-    "sourceLabel": "DM",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "50 Jahre dm Österreich: Vom ersten Markt in Linz zum Ausgangspunkt der internationalen Expansion von dm",
-    "link": "https://newsroom.dm.de/pressreleases/50-jahre-dm-oesterreich-vom-ersten-markt-in-linz-zum-ausgangspunkt-der-internationalen-expansion-von-dm-3472658",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.311Z",
-    "deliveredAt": "2026-11-25T10:31:53.311Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fe493e598b965f68db778865",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch ‘The Lord of the Rings: The Rings of Power’ Season 3, streaming now on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/lord-of-the-rings-rings-of-power-season-3-prime-video",
-    "pageDate": "Nov. 24, 2026",
-    "publishedAt": "2026-11-24T00:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.302Z",
-    "deliveredAt": "2026-11-25T10:31:53.302Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "b9c79bd8d053b9187bbd9263",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch 'Blade Runner 2099,' the new sci-fi series streaming now on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/blade-runner-2099-prime-video",
-    "pageDate": "Nov. 25, 2026",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.302Z",
-    "deliveredAt": "2026-11-25T10:31:53.302Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "4d2e2618bb18528ca0fd3214",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "ZEW-Ökonom Friedrich Heinemann zum Bundeshaushalt 2027 // „Bundeshaushalt setzt sicherheitspolitisch die richtigen Akzente, Probleme im Kernhaushalt“",
-    "link": "https://www.zew.de/presse/pressearchiv/zew-oekonom-friedrich-heinemann-zum-bundeshaushalt-2027",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.301Z",
-    "deliveredAt": "2026-11-25T10:31:53.301Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "eda5c33ed5db66c31e31e030",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "25.11.2026",
-    "link": "https://news.post.at/presse/de/post/id/2369876/&Ouml;STERREICHISCHE%20POST%20NIMMT%207.000STES%20E-FAHRZEUG%20IN%20BETRIEB",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.297Z",
-    "deliveredAt": "2026-11-25T10:31:53.297Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4679077bf772f62dd5f2d9a5",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "ÖSTERREICHISCHE POST NIMMT 7.000STES E-FAHRZEUG IN BETRIEB",
-    "link": "https://news.post.at/presse/de/post/id/2369876/%26Ouml%3BSTERREICHISCHE%20POST%20NIMMT%207.000STES%20E-FAHRZEUG%20IN%20BETRIEB",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.297Z",
-    "deliveredAt": "2026-11-25T10:31:53.297Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "742c67e4276080431fa7bb15",
-    "source": "Bundeskartellamt",
-    "sourceKey": "src-65453440d7dc3b0e",
-    "sourceLabel": "Bundeskartellamt",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Stellungnahme: EU-Konsultation zu territorialen Lieferbeschränkungen",
-    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/AktuelleMeldungen/2026/11_25_2026_Stellungnahme_TSC.html?nn=52004",
-    "pageDate": "24.11.2026",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.291Z",
-    "deliveredAt": "2026-11-25T10:31:53.291Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cd102af6a1f0f74453758c48",
-    "source": "Bundeskartellamt",
-    "sourceKey": "src-65453440d7dc3b0e",
-    "sourceLabel": "Bundeskartellamt",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Veröffentlichte Entscheidung: Bundeskartellamt gibt Übernahme von 38 tegut-Märkten durch REWE unter Nebenbestimmungen frei (Entscheidung vom 14. Oktober 2026)",
-    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/AktuelleMeldungen/2026/11_25_2026_Entscheidung_REWE_tegut.html?nn=52004",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T10:31:53.291Z",
-    "deliveredAt": "2026-11-25T10:31:53.291Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
