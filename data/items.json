@@ -1,5 +1,1204 @@
 [
   {
+    "guid": "3615ea6ff56741d74c1b0466",
+    "source": "Baidu QZ",
+    "sourceKey": "0b16875f-ed8a-4824-948a-653a40b8121b",
+    "sourceLabel": "Baidu QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Baidu Announces Inaugural Cash Dividend",
+    "link": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-inaugural-cash-dividend",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.170Z",
+    "deliveredAt": "2026-12-10T18:59:18.170Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5d5cb416d2c66e3e9047b917",
+    "source": "WERO News",
+    "sourceKey": "src-2a68fce167742775",
+    "sourceLabel": "WERO News",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Österreich wird Wero-Land",
+    "link": "https://demoshops.de/oesterreich-wero-bezahlen/",
+    "pageDate": "Thu, 10 Dec 2026 12:05:00 +0000",
+    "publishedAt": "2026-12-10T12:05:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.159Z",
+    "deliveredAt": "2026-12-10T18:59:18.159Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fd4b83994c32a017fd6d9998",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Walmart and the Walmart Foundation Commit $500,000 for Weekend Storm Response",
+    "link": "https://corporate.walmart.com/news/2026/12/walmart-and-the-walmart-foundation-commit-500000-for-weekend-storm-response",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.151Z",
+    "deliveredAt": "2026-12-10T18:59:18.151Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3585d9e60ff61aab5d7e9434",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "A first look at ‘Off Campus’ Season 2, coming to Prime Video April 28, 2027",
+    "link": "https://www.aboutamazon.com/news/entertainment/off-campus-hockey-series-prime-video",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "a508f40f79f1efe033ecc60b",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Watch the trailer for ‘Bloodaxe,’ the epic Viking drama coming to Prime Video January 20, 2027",
+    "link": "https://www.aboutamazon.com/news/entertainment/bloodaxe-vikings-prime-video",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "05f05443361a94b581033482",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Watch the teaser trailer for ‘Spaceballs: The New One,' coming to theaters April 23, 2027, from Amazon MGM Studios",
+    "link": "https://www.aboutamazon.com/news/entertainment/spaceballs-2-sequel-amazon-mgm-studios",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b541f8b7d1c200eb67b6d134",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+    "link": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9aff9f48f18d2f9a2ae4798b",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
+    "link": "https://www.aboutamazon.com/news/books-and-authors/amazon-2027-book-trends",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5c9baad3b737058c34a547d1",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How Amazon uses predictive meteorology to help employees and partners stay safe this winter",
+    "link": "https://www.aboutamazon.com/news/workplace/amazon-employee-driver-safety-winter",
+    "pageDate": "Dec. 10, 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.143Z",
+    "deliveredAt": "2026-12-10T18:59:18.143Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "99ba681c5088c76380480e23",
+    "source": "Zew",
+    "sourceKey": "src-f3985f12770a41ec",
+    "sourceLabel": "Zew",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [
+      "Studien & Marktdaten",
+      "Recht & Regulierung",
+      "Events"
+    ],
+    "priority": 3,
+    "title": "Gelder umbuchen erhöht die Summe nicht // Zukunftsquote: ZEW und WWF analysieren die Zukunftsausgaben des Bundes",
+    "link": "https://www.zew.de/presse/pressearchiv/gelder-umbuchen-erhoeht-die-summe-nicht",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.142Z",
+    "deliveredAt": "2026-12-10T18:59:18.142Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d33c6475605b838a8874205e",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "NIQ and the BRC release first listening figures from South Africa’s new radio measurement currency",
+    "link": "https://nielseniq.com/global/en/news-center/2026/niq-and-the-brc-release-first-listening-figures-from-south-africas-new-radio-measurement-currency/",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.140Z",
+    "deliveredAt": "2026-12-10T18:59:18.140Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5c9bf5eaac60063baf8b32cb",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2375183/ST&Auml;RKSTER%20TAG%20DES%20JAHRES:%20POST%20TRANSPORTIERT%201,57%20MILLIONEN%20PAKETE",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f96a73d8679327c7f5eb3f96",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "STÄRKSTER TAG DES JAHRES: POST TRANSPORTIERT 1,57 MILLIONEN PAKETE",
+    "link": "https://news.post.at/presse/de/post/id/2375183/ST%26Auml%3BRKSTER%20TAG%20DES%20JAHRES%3A%20POST%20TRANSPORTIERT%201%2C57%20MILLIONEN%20PAKETE",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9d0bc556580dbc2d749aee05",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "962f1fda737b933f419ba22c",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "ÖSTERREICHISCHE POST ÜBERNIMMT 90 PROZENT AN SEVEN SENDERS",
+    "link": "https://news.post.at/presse/de/post/id/2375477/%26Ouml%3BSTERREICHISCHE%20POST%20%26Uuml%3BBERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2c1abe9d1e5823b6f2de62eb",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376011/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "71c1d850481b6e7e88cbef4a",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "ÖSTERREICHISCHE POST ÜBERNIMMT LOGISTIK-TECH-PLATTFORM SEVEN SENDERS",
+    "link": "https://news.post.at/presse/de/post/id/2376011/%26Ouml%3BSTERREICHISCHE%20POST%20%26Uuml%3BBERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.139Z",
+    "deliveredAt": "2026-12-10T18:59:18.139Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4ef71d260dff86dfea2b9d2c",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Geldbuße gegen den Sportgerätehersteller Hammer Sport AG wegen Preisbindung",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_10_2026_Kartell_Sportger%C3%A4te.html?nn=52004",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.134Z",
+    "deliveredAt": "2026-12-10T18:59:18.134Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "53b964ebeeee27496369c37e",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Öffentliche Bildungsausgaben im Jahr 2025 um 5 % gestiegen",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_430_21711.html",
+    "pageDate": "Thu, 10 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.134Z",
+    "deliveredAt": "2026-12-10T18:59:18.134Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f7ebabd5ab6e980bb6279f45",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+    "pageDate": "Thu, 10 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.134Z",
+    "deliveredAt": "2026-12-10T18:59:18.134Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "cb0e76712f8ee7099bc7b9be",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
+    "pageDate": "Thu, 10 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.134Z",
+    "deliveredAt": "2026-12-10T18:59:18.134Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "026f4f13b7d53292387b3222",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Inflationsrate im November 2026 bei +2,6 %",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+    "pageDate": "Thu, 10 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.134Z",
+    "deliveredAt": "2026-12-10T18:59:18.134Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "200a13aec696d27294f35d40",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "A new look for euro banknotes",
+    "link": "https://youtube.com/live/WLAutYLUJVg",
+    "pageDate": "10 December 2026",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.114Z",
+    "deliveredAt": "2026-12-10T18:59:18.114Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b77355d1c2f0e45c7e474083",
+    "source": "BEVH",
+    "sourceKey": "src-0a9ea9df2176887f",
+    "sourceLabel": "BEVH",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "European Product Act: Mehr Verantwortung für Marktplätze – faire Regeln für alle",
+    "link": "https://bevh.org/detail/bevh-zum-entwurf-des-european-product-act-mehr-verantwortung-fuer-marktplaetze-faire-regeln-fuer-alle",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.111Z",
+    "deliveredAt": "2026-12-10T18:59:18.111Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "69f69bbe157b19f5cd8b6e60",
+    "source": "BSI",
+    "sourceKey": "src-64a086442adaeeab",
+    "sourceLabel": "BSI",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Meldung:, 10.12.2026 BSI-Magazin 02/2026 erschienen: Cybersicherheit für Bund und Länder Das BSI hat die Ausgabe 02/2026 des BSI‑Magazins veröffentlicht. Die Titelrubrik \"Im Blickpunkt\" beleuchtet die gesamtstaatliche Aufgabe der Cybersicherheit für Bund und Länder. Weitere Themen sind die zivile Luftfahrt, die Übung Cyber Europe 2026 sowie Schutzmaßnahmen im digitalen Alltag.",
+    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/BSI-Magazin_Bund_Laender_261210.html",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.110Z",
+    "deliveredAt": "2026-12-10T18:59:18.110Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b8c6975cff47ba058001b308",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Digitaler Euro: HDE befürwortet europäische Einigung, warnt aber vor geplantem Gebührenmodell",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15469-digitaler-euro-hde-befuerwortet-europaeische-einigung-warnt-aber-vor-geplantem-gebuehrenmodell",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.109Z",
+    "deliveredAt": "2026-12-10T18:59:18.109Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "050f20a7c60923ae245ad56e",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Product Act: Regeln für Produkte aus Drittstaaten nachschärfen - Händlerpflichten begrenzen",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15470-product-act-regeln-fuer-produkte-aus-drittstaaten-nachschaerfen-haendlerpflichten-begrenzen",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.109Z",
+    "deliveredAt": "2026-12-10T18:59:18.109Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e02a00d491c5c3bebb57960c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "BGH-Urteil trifft Onlinehändler hart",
+    "link": "https://wortfilter.de/verpackung-sachmangel-bgh/",
+    "pageDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f9529e4323b93741843f3538",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "3% Marktplatzsteuer: Das wissen wir bis jetzt",
+    "link": "https://wortfilter.de/marktplatzsteuer-eu/",
+    "pageDate": "Thu, 10 Dec 2026 07:25:20 +0000",
+    "publishedAt": "2026-12-10T07:25:20.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "eae848b4fe3aab62dbdb4aed",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Digitalsteuer: Ja! Aber das Geld muss bei Bedürftigen landen",
+    "link": "https://wortfilter.de/digitalsteuer-kommentar/",
+    "pageDate": "Thu, 10 Dec 2026 08:45:27 +0000",
+    "publishedAt": "2026-12-10T08:45:27.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6353abd16a8961570c58d3b9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Inflation November 2026: Computer +13,6 %, Spielzeug −5,3 %",
+    "link": "https://wortfilter.de/inflation-november-2026-computer-spielzeug/",
+    "pageDate": "Thu, 10 Dec 2026 09:43:59 +0000",
+    "publishedAt": "2026-12-10T09:43:59.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a26d475ca1dbf3b69b224eda",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "FBA USt-IdNr: Seit 2021 Pflicht – Kleinunternehmer überrascht",
+    "link": "https://wortfilter.de/fba-ust-idnr-kleinunternehmer/",
+    "pageDate": "Thu, 10 Dec 2026 10:16:53 +0000",
+    "publishedAt": "2026-12-10T10:16:53.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2cc2a57caa927669c3e9532c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "E-Commerce: Das ist diese Woche KW50 in der Politik passiert",
+    "link": "https://wortfilter.de/e-commerce-politik-kw-50-2026/",
+    "pageDate": "Thu, 10 Dec 2026 11:04:16 +0000",
+    "publishedAt": "2026-12-10T11:04:16.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "70469060d1c84f5319221ed4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon Kartellverfahren: FTC sieht rund 11 Mrd. $ Preiseffekt",
+    "link": "https://wortfilter.de/amazon-kartellverfahren-ftc/",
+    "pageDate": "Thu, 10 Dec 2026 12:50:10 +0000",
+    "publishedAt": "2026-12-10T12:50:10.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c6822b4978b487d2b85a3e5c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "DPD Paketstau in Darmstadt: Zustellpartner fällt plötzlich weg",
+    "link": "https://wortfilter.de/dpd-paketstau-darmstadt/",
+    "pageDate": "Thu, 10 Dec 2026 14:12:33 +0000",
+    "publishedAt": "2026-12-10T14:12:33.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c8b8675e821dac35c3d3d21c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Shein Lager Wrocław: 6.500 Roboter, 100.000+ Pakete täglich",
+    "link": "https://wortfilter.de/shein-lager-wroclaw-fotos/",
+    "pageDate": "Thu, 10 Dec 2026 15:07:10 +0000",
+    "publishedAt": "2026-12-10T15:07:10.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8961a896bb2cc6427d73cec3",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "DHL Datenleck: 2 gekaperte Konten, Geschäftskunden betroffen",
+    "link": "https://wortfilter.de/dhl-datenleck/",
+    "pageDate": "Thu, 10 Dec 2026 18:18:48 +0000",
+    "publishedAt": "2026-12-10T18:18:48.000Z",
+    "detectedAt": "2026-12-10T18:59:18.108Z",
+    "deliveredAt": "2026-12-10T18:59:18.108Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "af018a0489306f772626f035",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "DHL Global Forwarding und Sinotrans unterzeichnen Absichtserklärung zum Ausbau ihrer Zusammenarbeit in der Logistik für komplexe Industrieprojekte",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/dhl-global-forwarding-und-sinotrans-unterzeichnen-absichtserklaerung-zum-ausbau-ihrer-zusammenarbeit.html",
+    "pageDate": "10.12.2026, 09:00 MEZ DHL GLOBAL FORWARDING",
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.107Z",
+    "deliveredAt": "2026-12-10T18:59:18.107Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "58874c0f052e4af0130e9c03",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Statement zu einem unbefugten Datenzugriff durch Dritte",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html",
+    "pageDate": "10.12.2026, 17:00 MEZ DHL",
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.107Z",
+    "deliveredAt": "2026-12-10T18:59:18.107Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "454ccdc8981232de54f0d249",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "B-Ware beschreiben – eine Vorlage für den Wiederverkauf",
+    "link": "https://onlinemarktplatz.de/296640/b-ware-beschreiben-vorlage/",
+    "pageDate": "Thu, 10 Dec 2026 07:03:10 +0000",
+    "publishedAt": "2026-12-10T07:03:10.000Z",
+    "detectedAt": "2026-12-10T18:59:18.106Z",
+    "deliveredAt": "2026-12-10T18:59:18.106Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0398fe599a532f74d7214a76",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Refurbished-Angebote im Vergleich: Was „sehr gut“ beim iPhone 13 bedeutet",
+    "link": "https://onlinemarktplatz.de/297037/refurbished-angebote-im-vergleich/",
+    "pageDate": "Thu, 10 Dec 2026 07:35:35 +0000",
+    "publishedAt": "2026-12-10T07:35:35.000Z",
+    "detectedAt": "2026-12-10T18:59:18.106Z",
+    "deliveredAt": "2026-12-10T18:59:18.106Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3e25b8059466caf9530698fd",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "AgentCore Payments bringt den KI-Checkout in den eigenen Shop",
+    "link": "https://onlinemarktplatz.de/297408/agentcore-payments-aws/",
+    "pageDate": "Thu, 10 Dec 2026 08:05:22 +0000",
+    "publishedAt": "2026-12-10T08:05:22.000Z",
+    "detectedAt": "2026-12-10T18:59:18.106Z",
+    "deliveredAt": "2026-12-10T18:59:18.106Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6664c627f9ad95cb567846b5",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Lakrids by Bülow: US-Start mit Eigenversand und Amazon FBA",
+    "link": "https://onlinemarktplatz.de/297514/lakrids-by-buelow-usa-amazon-fba/",
+    "pageDate": "Thu, 10 Dec 2026 12:15:00 +0000",
+    "publishedAt": "2026-12-10T12:15:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.106Z",
+    "deliveredAt": "2026-12-10T18:59:18.106Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "400605678de64c039c8e8d71",
+    "source": "Verbraucherzentrale Hamburg Presse",
+    "sourceKey": "src-17979740ef54054e",
+    "sourceLabel": "Verbraucherzentrale Hamburg",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Neuerungen beim Energieausweis 2027",
+    "link": "https://www.vzhh.de/presse/neuerungen-beim-energieausweis-2027",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.102Z",
+    "deliveredAt": "2026-12-10T18:59:18.102Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null,
+    "duplicateSources": [
+      "Verbraucherzentrale BW Presse"
+    ]
+  },
+  {
+    "guid": "e34f4727fb80edc3b1f8b748",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "10.12.2026European Product Act: Chance für mehr Produktsicherheit",
+    "link": "https://www.vzbv.de/pressemitteilungen/european-product-act-chance-fuer-mehr-produktsicherheit",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.101Z",
+    "deliveredAt": "2026-12-10T18:59:18.101Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3c81bc3bed0277671cb3e80a",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "10.12.2026Wenn ein Klick das Konto leert: Verbraucher:innen besser vor Betrug schützen",
+    "link": "https://www.vzbv.de/pressemitteilungen/wenn-ein-klick-das-konto-leert-verbraucherinnen-besser-vor-betrug-schuetzen",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.101Z",
+    "deliveredAt": "2026-12-10T18:59:18.101Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b16e7f5e330e8808b484a685",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "10.12.2026Verbraucherzentrale startet Sammelklage gegen 1&1",
+    "link": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-startet-sammelklage-gegen-11",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.101Z",
+    "deliveredAt": "2026-12-10T18:59:18.101Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "53e11d8c759f211344cd6295",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Tim Höttges setzt Telekom-Jahr 2026 in Szene",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/tim-hoettges-setzt-telekom-jahr-2026-in-szene",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.098Z",
+    "deliveredAt": "2026-12-10T18:59:18.098Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fb986573526a939927aba221",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Souveräne Arbeitsplätze in der deutschen Verwaltung",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-und-ekom21-sorgen-fuer-souveraene-arbeitsplaetze-in-der-deutschen-verwaltung",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.098Z",
+    "deliveredAt": "2026-12-10T18:59:18.098Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "cd384ee4aba4b99383dcb90d",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom treibt Glasfaserausbau im Landkreis Göppingen voran",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-treibt-glasfaserausbau-im-landkreis-goeppingen-voran",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.098Z",
+    "deliveredAt": "2026-12-10T18:59:18.098Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4be56320e7d718738c08670a",
+    "source": "Google Ads & Commerce Blog",
+    "sourceKey": "src-147cfee3d1361ebb",
+    "sourceLabel": "Google Ads & Commerce",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+    "link": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+    "pageDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.090Z",
+    "deliveredAt": "2026-12-10T18:59:18.090Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3dd3f6a09eb90cad9503b51e",
+    "source": "LKA Prävention",
+    "sourceKey": "src-02d707caf7513f21",
+    "sourceLabel": "LKA Prävention",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Events",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Ghost Pairing: heimlicher Zugriff auf WhatsApp",
+    "link": "https://www.polizei-praevention.de/aktuelles/ghost-pairing-heimlicher-zugriff-auf-whatsapp.html",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-10T18:59:18.085Z",
+    "deliveredAt": "2026-12-10T18:59:18.085Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0af422790d5d03b164c909e5",
+    "source": "JD Corporate News",
+    "sourceKey": "src-9261fd3fa3c1f896",
+    "sourceLabel": "JD",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "The rise of the AI personal shopper: What 1.3 million queries reveal about how consumers shop ahead of Christmas",
+    "link": "https://jdcorporateblog.com/the-rise-of-the-ai-personal-shopper-what-1-3-million-queries-reveal-about-how-consumers-shop-ahead-of-christmas/",
+    "pageDate": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.083Z",
+    "deliveredAt": "2026-12-10T18:59:18.083Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c3ddc4460962ff7348035dcd",
+    "source": "Fressnapf Newsroom",
+    "sourceKey": "src-94258df63c219915",
+    "sourceLabel": "Fressnapf",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Logistik"
+    ],
+    "priority": 2,
+    "title": "Fressnapf | Maxi Zoo verzeichnet im dritten Quartal ein starkes Umsatzwachstum und setzt damit seine positive Geschäftsdynamik fort",
+    "link": "https://www.mynewsdesk.com/de/fressnapf-holding-se/pressreleases/fressnapf-maxi-zoo-verzeichnet-im-dritten-quartal-ein-starkes-umsatzwachstum-und-setzt-damit-seine-positive-geschaeftsdynamik-fort-3486893",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-10T18:59:18.070Z",
+    "deliveredAt": "2026-12-10T18:59:18.070Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "ffe31e24a3901fc24c44e69f",
     "source": "bol",
     "sourceKey": "src-4a0926dd52e60011",
@@ -10022,1220 +11221,6 @@
     "publishedAt": "2026-11-27T12:00:00.000Z",
     "detectedAt": "2026-11-27T11:42:48.602Z",
     "deliveredAt": "2026-11-27T11:42:48.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6daf07be9e6ca1b33fa43d5c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Safety Gate KW47: 8 gefährliche Produkte trotz Warnung im Handel",
-    "link": "https://wortfilter.de/safety-gate-kw-47-2026/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.602Z",
-    "deliveredAt": "2026-11-27T11:42:48.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a7efcb40da096d3f6691f399",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Das jetzt auch noch: 27 Mrd. Dollar Amazon-Export seit 2015 von indischen Händlern",
-    "link": "https://wortfilter.de/haendler-aus-indien-amazon-export/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.602Z",
-    "deliveredAt": "2026-11-27T11:42:48.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d005d7325ecb875af23a7851",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Alltagshelfer unter der Lupe: Wie sicher sind Vorratsdosen & Co.?",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/alltagshelfer-unter-der-lupe-wie-sicher-sind-vorratsdosen-co-127606",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.598Z",
-    "deliveredAt": "2026-11-27T11:42:48.598Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "43c511e9721de379049e7a38",
-    "source": "VZBV Pressemitteilungen",
-    "sourceKey": "src-89cdb65f3f059fb8",
-    "sourceLabel": "VZBV",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "27.11.2026Ramona Pop verlässt den vzbv zur Jahresmitte 2027",
-    "link": "https://www.vzbv.de/pressemitteilungen/ramona-pop-verlaesst-den-vzbv-zur-jahresmitte-2027",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.595Z",
-    "deliveredAt": "2026-11-27T11:42:48.595Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "819a5f0f154096180d933e4f",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom erneut mit Rekordmonat beim Glasfaserausbau",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/telekom-erneut-mit-rekordmonat-beim-glasfaserausbau",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-27T11:42:48.592Z",
-    "deliveredAt": "2026-11-27T11:42:48.592Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7cdd32b888c119943828e962",
-    "source": "Hahnclassic",
-    "sourceKey": "src-4e8676d7ff867c65",
-    "sourceLabel": "Hahnclassic",
-    "groups": [],
-    "tags": [],
-    "priority": 2,
-    "title": "Porsche Boxster (981)",
-    "link": "https://hahnclassic.de/porsche-boxster",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T21:57:47.917Z",
-    "deliveredAt": "2026-11-26T21:57:47.917Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "24d2df0ff3ce0087eaf1f5f2",
-    "source": "Gfu",
-    "sourceKey": "src-e47d0ee60e79a7e8",
-    "sourceLabel": "Gfu",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Vom Air Fryer bis zum Fernseher",
-    "link": "https://gfu.de/vom-air-fryer-bis-zum-fernseher/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.892Z",
-    "deliveredAt": "2026-11-26T21:57:47.892Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6805b5df8a93adbdb5f8b86d",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "​​​GTA VI sends UK games retail sales soaring 99% to £142m in launch week",
-    "link": "https://nielseniq.com/global/en/news-center/2026/gta-vi-sends-uk-games-retail-sales-soaring-99-to-142m-in-launch-week/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.890Z",
-    "deliveredAt": "2026-11-26T21:57:47.890Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f3ccab8dbab533154b027f9b",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Rachel White Leads NIQ Delegation at China Investment Expo",
-    "link": "https://nielseniq.com/global/en/news-center/2026/rachel-white-leads-niq-delegation-at-china-investment-expo/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.890Z",
-    "deliveredAt": "2026-11-26T21:57:47.890Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bb8af9c911c332884b52ba08",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "‘72% of German TikTok Shop merchants sell across borders’",
-    "link": "https://ecommercenews.eu/72-of-german-tiktok-shop-merchants-sell-across-borders/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.879Z",
-    "deliveredAt": "2026-11-26T21:57:47.879Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "13b105d09d318656b9bd295a",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Arvato acquires Ekol Logistics",
-    "link": "https://ecommercenews.eu/arvato-acquires-ekol-logistics/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.878Z",
-    "deliveredAt": "2026-11-26T21:57:47.878Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0260d9957c71b01652bb1df3",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": ", Bonn, 26.11.2026 Offensive agentische KI verschärft Bedrohungslage Agentic Offensive Frameworks können mit selbstgewählten KI-Modellen betrieben und frei zugänglichen KI-Modellen weitgehend selbstständig Ziele angreifen. Das BSI hat im Rahmen des AISI Deutschland dieses Vorgehen untersucht und stellt erneut eine deutliche Verschärfung der Bedrohungslage im Cyberraum fest.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.835Z",
-    "deliveredAt": "2026-11-26T21:57:47.835Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "11d9248631efe7db824928f5",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Ausgefallene Tastaturen und Mäuse: 12 Design-Fundstücke",
-    "link": "https://wortfilter.de/ausgefallene-tastaturen-maeuse-design/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dc8616be36617868285482c1",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "9 ausgefallene Monitore: Vom Touch-Streifen bis 55 Zoll",
-    "link": "https://wortfilter.de/ausgefallene-monitore-design-business/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9540f4e7a932f124f1022c3a",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Back Market Freenet: Bis zu 240 € Rabatt mit Handyvertrag",
-    "link": "https://wortfilter.de/back-market-freenet/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e4f89cc3378f0d23c9cd9542",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Erfolgreich in den Onlinehandel starten – Rechtliches (2/2)",
-    "link": "https://wortfilter.de/verpackungslizenzierung-im-onlinehandel/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c67df7d4cbd13ec8dd4d0b6f",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "WhatsApp geplante Nachrichten: Senden bis zu 14 Tage später",
-    "link": "https://wortfilter.de/whatsapp-geplante-nachrichten/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "066a26e762850804dad615c6",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Sicherheitslücken für Onlinehändler: JTL, Germanized & WP-Plugins",
-    "link": "https://wortfilter.de/sicherheitsluecken-onlinehaendler-jtl-germanized/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0500d49e30363041eaeee30b",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Germanized Sicherheitslücke: Achtung beim Widerrufsbutton",
-    "link": "https://wortfilter.de/germanized-sicherheitsluecke/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4d7dbb2b1f5a0a654bb336d7",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Joybuy (JD.com) Lager Oberhausen: 700 Roboter, bis zu 350.000 Teile/Tag",
-    "link": "https://wortfilter.de/joybuy-lager-oberhausen-roboter/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "49acfa7db708487780cafa7c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Monatsabrechnung weg wegen CCD II: Händler-Geld bis zu 30 Tage früher",
-    "link": "https://wortfilter.de/amazon-monatsabrechnung-abgeschafft/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "371ab7d3499c2ab9ee78e257",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Premiumversand: Schluss mit der Auto-Anmeldung",
-    "link": "https://wortfilter.de/amazon-premiumversand/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T21:57:47.832Z",
-    "deliveredAt": "2026-11-26T21:57:47.832Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "16d7a2a5fa5473dc5bef45b3",
-    "source": "DM",
-    "sourceKey": "src-fd6e846f7c6683bc",
-    "sourceLabel": "DM",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Für ein respektvolles und sicheres Miteinander: Orange Days in Karlsruhe gestartet",
-    "link": "https://newsroom.dm.de/pressreleases/fuer-ein-respektvolles-und-sicheres-miteinander-orange-days-in-karlsruhe-gestartet-3479363",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.547Z",
-    "deliveredAt": "2026-11-26T12:32:38.547Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "953d32cbacf8543b70202817",
-    "source": "bol",
-    "sourceKey": "src-4a0926dd52e60011",
-    "sourceLabel": "bol",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Logistik",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Technology is changing how we shop and makes trust more important than ever",
-    "link": "https://over.bol.com/en/news/technology-is-changing-how-we-shop-and-makes-trust-more-important-than-ever/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T12:32:38.534Z",
-    "deliveredAt": "2026-11-26T12:32:38.534Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "919ead5bd5f520b2e1b8d8bc",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "Kostenlose CO₂-Zertifikate gezielter einsetzen // ZEW-Analyse zur Reform der kostenlosen Zuteilung im EU-Emissionshandel",
-    "link": "https://www.zew.de/presse/pressearchiv/kostenlose-co2-zertifikate-gezielter-einsetzen",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T12:32:38.530Z",
-    "deliveredAt": "2026-11-26T12:32:38.530Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0bb458bcec46e3594dbb2db8",
-    "source": "Ifhkoeln",
-    "sourceKey": "src-ce9e70954500f828",
-    "sourceLabel": "Ifhkoeln",
-    "groups": [
-      "Research"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Digitaler Handel wird persönlich: Live-Shopping gewinnt an Relevanz",
-    "link": "https://www.ifhkoeln.de/digitaler-handel-wird-persoenlich-live-shopping-gewinnt-an-relevanz/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.529Z",
-    "deliveredAt": "2026-11-26T12:32:38.529Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4213310896f9ecc6f43a76c0",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.517Z",
-    "deliveredAt": "2026-11-26T12:32:38.517Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "03a965f53ef0eb6bf72e0ddb",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Reallöhne im 3. Quartal 2026 um 1,3 % höher als im Vorjahresquartal",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.517Z",
-    "deliveredAt": "2026-11-26T12:32:38.517Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3bde8e22451f6fb3b35c6bdf",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Account of October monetary policy meeting",
-    "link": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.491Z",
-    "deliveredAt": "2026-11-26T12:32:38.491Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e9b2ee3560ecd0f7a25c9eb9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Ein Jahr eBay Live: Seit Januar 7-fach – Marktschreier zurück",
-    "link": "https://wortfilter.de/ebay-live-ein-jahr/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.485Z",
-    "deliveredAt": "2026-11-26T12:32:38.485Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d71225f9472a727bbe130040",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Umsatzrückgang vor Black Friday: Amazon-Händler minus 53 %",
-    "link": "https://wortfilter.de/umsatzrueckgang-vor-black-friday/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.485Z",
-    "deliveredAt": "2026-11-26T12:32:38.485Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0eaf2c0b67a06b8d54749c8a",
-    "source": "DHL",
-    "sourceKey": "src-e5330506f57b7169",
-    "sourceLabel": "DHL",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "DHL unterstützt den europäischen Pferdesport als offizieller Logistikpartner der Longines EEF Series",
-    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/dhl-unterstuetzt-den-europaeischen-pferdesport-als-offizieller-logistikpartner-der-longines-eef-series.html",
-    "pageDate": "26.11.2026, 10:00 MEZ DHL FREIGHT",
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T12:32:38.484Z",
-    "deliveredAt": "2026-11-26T12:32:38.484Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8e678f625b619f3ebf843d73",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Drei Milliarden mehr für Digitalisierung: Wohin das Geld fließt",
-    "link": "https://onlinemarktplatz.de/296358/digitalhaushalt-2026/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d672a906c35f4a510b5c6636",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazon erstattet verlorene und abgelehnte FBM-Retouren ab 10. Dezember automatisch",
-    "link": "https://onlinemarktplatz.de/296352/automatische-fbm-erstattungen-amazon/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "471751cfc34a00acbd667000",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "JINGDONG Cross-Border: JD.com meldet Ausbau des Markenangebots",
-    "link": "https://onlinemarktplatz.de/296255/jingdong-cross-border/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "27811c81448ae6f2b52ae6fe",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "KI-Nutzung 2026: 37 Prozent der Unternehmen setzen KI ein",
-    "link": "https://onlinemarktplatz.de/296257/ki-nutzung-2026-unternehmen-deutschland/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8c6185f82761cbe4c71dd41a",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Computerpreise steigen: Laptops im Oktober 14,9 Prozent teurer",
-    "link": "https://onlinemarktplatz.de/296253/computerpreise-steigen-oktober-2026/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dca9941a5cbd3067fed6e7c6",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "eBay meldet Live-Wachstum – was die Zahlen für Händler bedeuten",
-    "link": "https://onlinemarktplatz.de/296425/live-shopping-fuer-haendler-ebay/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "463c96ff1ad1cfea9e1c62ad",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Podcast: Thalias Buchhandelsstrategie – Beratung, BookTok und Treffpunkte",
-    "link": "https://onlinemarktplatz.de/295858/thalias-buchhandelsstrategie-podcast/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T12:32:38.483Z",
-    "deliveredAt": "2026-11-26T12:32:38.483Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7275cd08713f5e2c2acc402a",
-    "source": "Verbraucherzentrale Hamburg Presse",
-    "sourceKey": "src-17979740ef54054e",
-    "sourceLabel": "Verbraucherzentrale Hamburg",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Heizen und Strom: Wichtige Änderungen im Jahr 2027",
-    "link": "https://www.vzhh.de/presse/heizen-strom-wichtige-aenderungen-im-jahr-2027",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T12:32:38.477Z",
-    "deliveredAt": "2026-11-26T12:32:38.477Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "14e0aea8e4812e62755b5f0c",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Millionenfacher Schutz für Kunden",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/cybersicherheit-millionenfacher-schutz-fuer-telekomkunden",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T12:32:38.471Z",
-    "deliveredAt": "2026-11-26T12:32:38.471Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "849e96fd11e502f23cb90db4",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Indian Products Add to Walmart’s Holiday Gifting, Home and Lifestyle Assortment",
-    "link": "https://corporate.walmart.com/news/2026/11/Indian-Products-Add-to-Walmarts-Holiday-Gifting-Assortment",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-26T05:34:49.628Z",
-    "deliveredAt": "2026-11-26T05:34:49.628Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b4d098048acb22cc8b565b25",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "Drei Milliarden Euro mehr für Digitalisierung im Kernhaushalt – besonders durch Verteidigung // ZEW berechnet für Agora Digitale Transformation den Digitalhaushalt des Bundes 2026",
-    "link": "https://www.zew.de/presse/pressearchiv/drei-milliarden-euro-mehr-fuer-digitalisierung-im-kernhaushalt-besonders-durch-verteidigung",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-26T05:34:49.619Z",
-    "deliveredAt": "2026-11-26T05:34:49.619Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dd84d3ff2fb98fc749307899",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How the AWS Nitro System protects customers’ most sensitive data",
-    "link": "https://www.aboutamazon.com/news/aws/aws-nitro-system-customer-data-privacy",
-    "pageDate": "Nov. 25, 2026",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "detectedAt": "2026-11-26T02:52:07.100Z",
-    "deliveredAt": "2026-11-26T02:52:07.100Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ec72b5518ab3362df0631f64",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Etsy KI-Klausel neu: Lizenz für Partner bleibt unbefristet",
-    "link": "https://wortfilter.de/etsy-ki-klausel-neu/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-26T02:52:07.066Z",
-    "deliveredAt": "2026-11-26T02:52:07.066Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e40d577631bb8648e4ce6c3d",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Verbraucherzentrale verklagt OpenAI: Kündigen per „Abbrechen“",
-    "link": "https://wortfilter.de/verbraucherzentrale-verklagt-openai/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-26T02:52:07.066Z",
-    "deliveredAt": "2026-11-26T02:52:07.066Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b2faa1079889c9ac4e96d929",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Odoo gewinnt in Deutschland an Boden – warum JTL-Agenturen ihr Angebot erweitern",
-    "link": "https://wortfilter.de/odoo-jtl-agenturen/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-26T02:52:07.066Z",
-    "deliveredAt": "2026-11-26T02:52:07.066Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e91f3acdb98f6b58aebd83da",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Steam schließt Wero an",
-    "link": "https://demoshops.de/steam-wero-bezahlen/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.717Z",
-    "deliveredAt": "2026-11-25T20:13:15.717Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f0525f624f9ab19612d484d4",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Kalyan Krishnamurthy to Leave Flipkart After More Than Eleven Years with the Company",
-    "link": "https://corporate.walmart.com/news/2026/11/kalyan-krishnamurthy-to-leave-flipkart",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-11-25T20:13:15.709Z",
-    "deliveredAt": "2026-11-25T20:13:15.709Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "242153eaf1a51efd09d9e1c4",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "'God of War' on Prime Video: Everything to know about the video game adaptation",
-    "link": "https://www.aboutamazon.com/news/entertainment/god-of-war-prime-video-series",
-    "pageDate": "Nov. 25, 2026",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.701Z",
-    "deliveredAt": "2026-11-25T20:13:15.701Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "79b4feba568586d0ebe3aaec",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Top 10 Original films and series on Prime Video: See the weekly rankings",
-    "link": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
-    "pageDate": "Nov. 25, 2026",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.701Z",
-    "deliveredAt": "2026-11-25T20:13:15.701Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "13522b6b123a6de9f2a2d195",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Sweden joins T2",
-    "link": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.676Z",
-    "deliveredAt": "2026-11-25T20:13:15.676Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cdac81d795b3a75b73901aa5",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Steiff Hackerangriff: Datenklau möglich – und der Shop?",
-    "link": "https://wortfilter.de/steiff-hackerangriff/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.672Z",
-    "deliveredAt": "2026-11-25T20:13:15.672Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8cde10454757fc77436095bf",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Fast 2 Milliarden Zugangsdaten offen: Amazon, PayPal, eBay dabei",
-    "link": "https://wortfilter.de/2-milliarden-zugangsdaten-datenleck/",
-    "pageDate": "25.11.2026",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "detectedAt": "2026-11-25T20:13:15.672Z",
-    "deliveredAt": "2026-11-25T20:13:15.672Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
