@@ -1,6 +1,6 @@
 [
   {
-    "guid": "9d0bc556580dbc2d749aee05",
+    "guid": "5c9bf5eaac60063baf8b32cb",
     "source": "Post AT",
     "sourceKey": "src-7233e5eef034b3db",
     "sourceLabel": "Post AT",
@@ -10,11 +10,11 @@
     "tags": [],
     "priority": 2,
     "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
+    "link": "https://news.post.at/presse/de/post/id/2375183/ST&Auml;RKSTER%20TAG%20DES%20JAHRES:%20POST%20TRANSPORTIERT%201,57%20MILLIONEN%20PAKETE",
     "pageDate": "10.12.2026",
     "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-11T04:23:42.048Z",
-    "deliveredAt": "2026-12-11T04:23:42.048Z",
+    "detectedAt": "2026-12-11T04:36:09.279Z",
+    "deliveredAt": "2026-12-11T04:36:09.279Z",
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
@@ -31,6 +31,26 @@
     "priority": 2,
     "title": "10.12.2026",
     "link": "https://news.post.at/presse/de/post/id/2376011/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-11T04:36:09.278Z",
+    "deliveredAt": "2026-12-11T04:36:09.278Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "9d0bc556580dbc2d749aee05",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
     "pageDate": "10.12.2026",
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "detectedAt": "2026-12-11T04:23:42.048Z",
@@ -372,26 +392,6 @@
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "detectedAt": "2026-12-10T18:59:18.140Z",
     "deliveredAt": "2026-12-10T18:59:18.140Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5c9bf5eaac60063baf8b32cb",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2375183/ST&Auml;RKSTER%20TAG%20DES%20JAHRES:%20POST%20TRANSPORTIERT%201,57%20MILLIONEN%20PAKETE",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.139Z",
-    "deliveredAt": "2026-12-10T18:59:18.139Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
