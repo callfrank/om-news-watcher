@@ -1,5 +1,140 @@
 [
   {
+    "guid": "9d0bc556580dbc2d749aee05",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-11T04:23:42.048Z",
+    "deliveredAt": "2026-12-11T04:23:42.048Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "2c1abe9d1e5823b6f2de62eb",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376011/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-11T04:23:42.048Z",
+    "deliveredAt": "2026-12-11T04:23:42.048Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "866fefbc5130abdacb7acd2a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Rate pünktlicher Lieferung: Händler bei 60 % – warum kein FBA?",
+    "link": "https://wortfilter.de/rate-puenktlicher-lieferung-fba/",
+    "pageDate": "Thu, 10 Dec 2026 19:22:46 +0000",
+    "publishedAt": "2026-12-10T19:22:46.000Z",
+    "detectedAt": "2026-12-11T04:23:42.025Z",
+    "deliveredAt": "2026-12-11T04:23:42.025Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0cda97c931fc2667c6b82f06",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "European Product Act: bevh will Gebühr nicht für alle Händler",
+    "link": "https://wortfilter.de/european-product-act-bevh/",
+    "pageDate": "Thu, 10 Dec 2026 20:01:34 +0000",
+    "publishedAt": "2026-12-10T20:01:34.000Z",
+    "detectedAt": "2026-12-11T04:23:42.025Z",
+    "deliveredAt": "2026-12-11T04:23:42.025Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2242e2024261ce9b29f3c171",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Alle großen Onlinehändler aus Sachsen-Anhalt lehnen die AfD ab",
+    "link": "https://wortfilter.de/onlinehaendler-sachsen-anhalt-afd-regierung/",
+    "pageDate": "Thu, 10 Dec 2026 21:40:22 +0000",
+    "publishedAt": "2026-12-10T21:40:22.000Z",
+    "detectedAt": "2026-12-11T04:23:42.025Z",
+    "deliveredAt": "2026-12-11T04:23:42.025Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a80de9d3a121749cc465b73d",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Neuerungen beim Energieausweis 2027",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/neuerungen-beim-energieausweis-2027-127906",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-11T04:23:42.020Z",
+    "deliveredAt": "2026-12-11T04:23:42.020Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Verbraucherzentrale Hamburg Presse"
+    ]
+  },
+  {
     "guid": "3615ea6ff56741d74c1b0466",
     "source": "Baidu QZ",
     "sourceKey": "0b16875f-ed8a-4824-948a-653a40b8121b",
@@ -282,26 +417,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "9d0bc556580dbc2d749aee05",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.139Z",
-    "deliveredAt": "2026-12-10T18:59:18.139Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
     "guid": "962f1fda737b933f419ba22c",
     "source": "Post AT",
     "sourceKey": "src-7233e5eef034b3db",
@@ -313,26 +428,6 @@
     "priority": 2,
     "title": "ÖSTERREICHISCHE POST ÜBERNIMMT 90 PROZENT AN SEVEN SENDERS",
     "link": "https://news.post.at/presse/de/post/id/2375477/%26Ouml%3BSTERREICHISCHE%20POST%20%26Uuml%3BBERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.139Z",
-    "deliveredAt": "2026-12-10T18:59:18.139Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2c1abe9d1e5823b6f2de62eb",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376011/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
     "pageDate": "10.12.2026",
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "detectedAt": "2026-12-10T18:59:18.139Z",
@@ -950,32 +1045,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "400605678de64c039c8e8d71",
-    "source": "Verbraucherzentrale Hamburg Presse",
-    "sourceKey": "src-17979740ef54054e",
-    "sourceLabel": "Verbraucherzentrale Hamburg",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Neuerungen beim Energieausweis 2027",
-    "link": "https://www.vzhh.de/presse/neuerungen-beim-energieausweis-2027",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.102Z",
-    "deliveredAt": "2026-12-10T18:59:18.102Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null,
-    "duplicateSources": [
-      "Verbraucherzentrale BW Presse"
-    ]
   },
   {
     "guid": "e34f4727fb80edc3b1f8b748",
@@ -11152,75 +11221,6 @@
     "publishedAt": "2026-11-27T12:00:00.000Z",
     "detectedAt": "2026-11-27T11:42:48.606Z",
     "deliveredAt": "2026-11-27T11:42:48.606Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "221fcdddb388b1668304e18c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Temu Verbraucherschutz: Glücksrad weg, Drittlandhändler bleiben",
-    "link": "https://wortfilter.de/temu-verbraucherschutz-eu-zusagen/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.602Z",
-    "deliveredAt": "2026-11-27T11:42:48.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7f46ff137960faca78a02981",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Streik Black Friday: Zwergenaufstand an 11 Lagern",
-    "link": "https://wortfilter.de/amazon-streik-black-friday/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.602Z",
-    "deliveredAt": "2026-11-27T11:42:48.602Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fb73afdb47824bd67a772230",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "SAP Stellenabbau: 10.000 Jobs wackeln – radikal, aber richtig",
-    "link": "https://wortfilter.de/sap-stellenabbau-ki/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-27T11:42:48.602Z",
-    "deliveredAt": "2026-11-27T11:42:48.602Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
