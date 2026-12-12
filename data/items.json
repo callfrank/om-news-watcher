@@ -1,6 +1,50 @@
 [
   {
-    "guid": "9d0bc556580dbc2d749aee05",
+    "guid": "a57553a5a391f5f54891eb65",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Everything to know about the upcoming ‘Tomb Raider’ video games",
+    "link": "https://www.aboutamazon.com/news/entertainment/amazon-game-studios-lara-croft-tomb-raider-new-games",
+    "pageDate": "Dec. 11, 2026",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "detectedAt": "2026-12-12T02:53:43.407Z",
+    "deliveredAt": "2026-12-12T02:53:43.407Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "3854565cc1c9d2b226f8fd40",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Watch the 'Fallout' Season 3 sneak peek, coming to Prime Video summer 2027",
+    "link": "https://www.aboutamazon.com/news/entertainment/fallout-season-2-season-3-prime-video",
+    "pageDate": "Dec. 11, 2026",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "detectedAt": "2026-12-12T02:53:43.407Z",
+    "deliveredAt": "2026-12-12T02:53:43.407Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5c9bf5eaac60063baf8b32cb",
     "source": "Post AT",
     "sourceKey": "src-7233e5eef034b3db",
     "sourceLabel": "Post AT",
@@ -10,11 +54,11 @@
     "tags": [],
     "priority": 2,
     "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
+    "link": "https://news.post.at/presse/de/post/id/2375183/ST&Auml;RKSTER%20TAG%20DES%20JAHRES:%20POST%20TRANSPORTIERT%201,57%20MILLIONEN%20PAKETE",
     "pageDate": "10.12.2026",
     "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-11T09:45:26.171Z",
-    "deliveredAt": "2026-12-11T09:45:26.171Z",
+    "detectedAt": "2026-12-12T02:53:43.398Z",
+    "deliveredAt": "2026-12-12T02:53:43.398Z",
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
@@ -31,6 +75,159 @@
     "priority": 2,
     "title": "10.12.2026",
     "link": "https://news.post.at/presse/de/post/id/2376011/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%20LOGISTIK-TECH-PLATTFORM%20SEVEN%20SENDERS",
+    "pageDate": "10.12.2026",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "detectedAt": "2026-12-12T02:53:43.398Z",
+    "deliveredAt": "2026-12-12T02:53:43.398Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "f026cddac41c9a652d6a93d8",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Douglas online sales drove revenue growth",
+    "link": "https://ecommercenews.eu/douglas-online-sales-drove-revenue-growth/",
+    "pageDate": "Fri, 11 Dec 2026 14:37:19 +0000",
+    "publishedAt": "2026-12-11T14:37:19.000Z",
+    "detectedAt": "2026-12-12T02:53:43.390Z",
+    "deliveredAt": "2026-12-12T02:53:43.390Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "eac2632434d52c7d8f04e7a5",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Insolvenzen im Handel bis September: +9,6 %, Online −11 %",
+    "link": "https://wortfilter.de/insolvenzen-handel-september-2026/",
+    "pageDate": "Fri, 11 Dec 2026 10:23:49 +0000",
+    "publishedAt": "2026-12-11T10:23:49.000Z",
+    "detectedAt": "2026-12-12T02:53:43.356Z",
+    "deliveredAt": "2026-12-12T02:53:43.356Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "200732517dc9570b2ac5cf9c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Hagemeyer Cyberangriff: Kundenkartendaten lagen im Onlineshop",
+    "link": "https://wortfilter.de/hagemeyer-cyberangriff/",
+    "pageDate": "Fri, 11 Dec 2026 16:21:51 +0000",
+    "publishedAt": "2026-12-11T16:21:51.000Z",
+    "detectedAt": "2026-12-12T02:53:43.356Z",
+    "deliveredAt": "2026-12-12T02:53:43.356Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d710fc617efa4d5e4b7f468f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Urteil: Dafür braucht ihr keinen Kündigungsbutton",
+    "link": "https://wortfilter.de/kuendigungsbutton-bgh-urteil/",
+    "pageDate": "Fri, 11 Dec 2026 20:54:00 +0000",
+    "publishedAt": "2026-12-11T20:54:00.000Z",
+    "detectedAt": "2026-12-12T02:53:43.356Z",
+    "deliveredAt": "2026-12-12T02:53:43.356Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d753227d7e662d9ddde4f9ba",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Glasfaserausbau im Rems-Murr-Kreis",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/rems-murr-kreis-fast-drei-viertel-aller-glasfaseranschluesse-entstanden-mit-der-telekom",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-12T02:53:43.343Z",
+    "deliveredAt": "2026-12-12T02:53:43.343Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4bece995c963e12503d70b84",
+    "source": "eco Presse",
+    "sourceKey": "src-b784bc4111de43c5",
+    "sourceLabel": "eco",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Nach angekündigter DNS-Abschaltung in Belgien: eco warnt vor Folgen nationaler Netzsperren",
+    "link": "https://www.eco.de/presse/nach-angekuendigter-dns-abschaltung-in-belgien-eco-warnt-vor-folgen-nationaler-netzsperren/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-12T02:53:43.290Z",
+    "deliveredAt": "2026-12-12T02:53:43.290Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9d0bc556580dbc2d749aee05",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "10.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2375477/&Ouml;STERREICHISCHE%20POST%20&Uuml;BERNIMMT%2090%20PROZENT%20AN%20SEVEN%20SENDERS",
     "pageDate": "10.12.2026",
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "detectedAt": "2026-12-11T09:45:26.171Z",
@@ -518,26 +715,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "5c9bf5eaac60063baf8b32cb",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "10.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2375183/ST&Auml;RKSTER%20TAG%20DES%20JAHRES:%20POST%20TRANSPORTIERT%201,57%20MILLIONEN%20PAKETE",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-11T04:36:09.279Z",
-    "deliveredAt": "2026-12-11T04:36:09.279Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "866fefbc5130abdacb7acd2a",
@@ -11054,191 +11231,6 @@
     "publishedAt": "2026-11-28T12:00:00.000Z",
     "detectedAt": "2026-11-28T13:04:44.568Z",
     "deliveredAt": "2026-11-28T13:04:44.568Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ecdcaf5e6c3bced35f2b9064",
-    "source": "eBay DE",
-    "sourceKey": "src-af482dcfb65eaa40",
-    "sourceLabel": "eBay DE",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Ein Jahr eBay Live in Deutschland: Handelsvolumen seit Jahresbeginn mehr als versiebenfacht",
-    "link": "https://www.ebayinc.com/stories/press-room/de/ebay-recommerce-report-82-prozent-kaufen-gebraucht-bei-ebay-doch-der-grenz%C3%BCberschreitende-handel-stockt/",
-    "pageDate": "26.11.2026",
-    "publishedAt": "2026-11-26T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.140Z",
-    "deliveredAt": "2026-11-28T04:17:07.140Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h",
-    "duplicateSources": []
-  },
-  {
-    "guid": "3f0aa9ee11e0bb6ce20691a1",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Erfolgreich in den Onlinehandel starten – Marketing (1/2)",
-    "link": "https://wortfilter.de/marketing-fuer-onlineshops-teil-1/",
-    "pageDate": "28.11.2026",
-    "publishedAt": "2026-11-28T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.104Z",
-    "deliveredAt": "2026-11-28T04:17:07.104Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cd0b1231058825819edee3b3",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "KI in der Buchhaltung: Dos & Don’ts – du haftest, nicht ChatGPT",
-    "link": "https://wortfilter.de/ki-buchhaltung-dos-donts/",
-    "pageDate": "28.11.2026",
-    "publishedAt": "2026-11-28T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.104Z",
-    "deliveredAt": "2026-11-28T04:17:07.104Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f5cd2a041dbdcff475d85bff",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "PDF Invoices Sicherheitslücke: Schadcode per Adressfeld",
-    "link": "https://wortfilter.de/pdf-invoices-sicherheitsluecke/",
-    "pageDate": "28.11.2026",
-    "publishedAt": "2026-11-28T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.104Z",
-    "deliveredAt": "2026-11-28T04:17:07.104Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ebc1bc7f53eecab5ce8f417f",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Erfolgreich in den Onlinehandel starten – Marketing (2/2)",
-    "link": "https://wortfilter.de/werbeanzeigen-fuer-onlineshops/",
-    "pageDate": "28.11.2026",
-    "publishedAt": "2026-11-28T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.104Z",
-    "deliveredAt": "2026-11-28T04:17:07.104Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2a8db09775345fcb2941087a",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "KI beim Rabattcheck: Kunden hoffen auf Schutz vor Fehlkäufen",
-    "link": "https://onlinemarktplatz.de/296385/ki-beim-rabattcheck/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.103Z",
-    "deliveredAt": "2026-11-28T04:17:07.103Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5eba700aa035f0296d01bf36",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Ver.di gegen Amazon: Wieder PR-Streik am Black Friday, wieder dieselben Forderungen",
-    "link": "https://onlinemarktplatz.de/296457/amazon-streik-2026-black-friday-wirkung/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.103Z",
-    "deliveredAt": "2026-11-28T04:17:07.103Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c98b519a66a2089d0cc13138",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgeschenke 2026: EY meldet stabile Budgets, mehr digitale Kaufhilfe",
-    "link": "https://onlinemarktplatz.de/296123/weihnachtsgeschenke-2026/",
-    "pageDate": "27.11.2026",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "detectedAt": "2026-11-28T04:17:07.103Z",
-    "deliveredAt": "2026-11-28T04:17:07.103Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
