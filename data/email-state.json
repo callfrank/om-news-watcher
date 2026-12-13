@@ -1,5 +1,23 @@
 {
   "sentGuids": [
+    "147af1c9313cfaadb64e3784",
+    "fd41949fe2509595a0f45d5a",
+    "217554c38ef0a8d0457f7f37",
+    "77491ca9c46832b7a8cf2ef0",
+    "50ec8ec56e80d26cb093e958",
+    "1efa925ed03742d3a85923c0",
+    "2ae23e09dc08c4163a09c4c7",
+    "48ce7253a77a4f261eaa404b",
+    "4e88d36507153e0837aa4f45",
+    "ef8f6f1d6deaba2db39788a6",
+    "d2390f6ffa09717fb4459a4b",
+    "11cf4a9f80e80f040e7359a8",
+    "bc0e861db1dbaad4661efe35",
+    "3d3a34acd562fa1868575a3c",
+    "505c6b8ff123f066b2fde4fe",
+    "fdce08ff9ada7db0cb74123f",
+    "6fc1adde0aef9938af4fede9",
+    "afc98cf4fc98002907d3d0b1",
     "d710fc617efa4d5e4b7f468f",
     "200732517dc9570b2ac5cf9c",
     "f026cddac41c9a652d6a93d8",
@@ -3140,9 +3158,27 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastSlot": "2026-12-12-08",
-  "lastSentAt": "2026-12-12T07:35:26.928Z",
+  "lastSlot": "2026-12-13-08",
+  "lastSentAt": "2026-12-13T07:34:49.446Z",
   "handledGuids": [
+    "147af1c9313cfaadb64e3784",
+    "fd41949fe2509595a0f45d5a",
+    "217554c38ef0a8d0457f7f37",
+    "77491ca9c46832b7a8cf2ef0",
+    "50ec8ec56e80d26cb093e958",
+    "1efa925ed03742d3a85923c0",
+    "2ae23e09dc08c4163a09c4c7",
+    "48ce7253a77a4f261eaa404b",
+    "4e88d36507153e0837aa4f45",
+    "ef8f6f1d6deaba2db39788a6",
+    "d2390f6ffa09717fb4459a4b",
+    "11cf4a9f80e80f040e7359a8",
+    "bc0e861db1dbaad4661efe35",
+    "3d3a34acd562fa1868575a3c",
+    "505c6b8ff123f066b2fde4fe",
+    "fdce08ff9ada7db0cb74123f",
+    "6fc1adde0aef9938af4fede9",
+    "afc98cf4fc98002907d3d0b1",
     "d710fc617efa4d5e4b7f468f",
     "200732517dc9570b2ac5cf9c",
     "f026cddac41c9a652d6a93d8",
@@ -7749,12 +7785,12 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastEvaluatedAt": "2026-12-12T07:35:26.928Z",
+  "lastEvaluatedAt": "2026-12-13T07:34:49.446Z",
   "lastFilterSummary": {
     "readerSeen": 0,
     "historical": 0,
     "lowPriority": 0,
     "quality": 0
   },
-  "lastSentCount": 7
+  "lastSentCount": 18
 }
