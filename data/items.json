@@ -1,5 +1,206 @@
 [
   {
+    "guid": "73e2fef68a9a93dfdc5e04ed",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "14.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376518/28%20WEBSHOPS,%2015%20MARKTPL&Auml;TZE:%20ACL%20STELLT%20E-COMMERCE%20VON%20JACK%20WOLFSKIN%20NEU%20AUF",
+    "pageDate": "14.12.2026",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.385Z",
+    "deliveredAt": "2026-12-15T07:11:38.385Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "d3a7d5faa88f20f115a64812",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
+    "pageDate": "Tue, 15 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.381Z",
+    "deliveredAt": "2026-12-15T07:11:38.381Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2a844e08dfd9c432ae4136db",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Umsatz im Dienstleistungsbereich im September 2026 um 0,9% höher als im Vormonat",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_420_474.html",
+    "pageDate": "Tue, 15 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.381Z",
+    "deliveredAt": "2026-12-15T07:11:38.381Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "538ba894ee05fd5cdf12c874",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "30 % der Großeltern betreuen regelmäßig ihre Enkelkinder",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_51_p002.html",
+    "pageDate": "Tue, 15 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.380Z",
+    "deliveredAt": "2026-12-15T07:11:38.380Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "56f93e0c892f6d50fe1b2bfb",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "25 Jahre Euro-Bargeld: Einführung führte nicht zu deutlichen Preissteigerungen",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+    "pageDate": "Tue, 15 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.380Z",
+    "deliveredAt": "2026-12-15T07:11:38.380Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1a7687a692ef4c0a695cead0",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "European Business Wallet: Einigung da, Start dauert Jahre",
+    "link": "https://wortfilter.de/european-business-wallet-einigung/",
+    "pageDate": "Tue, 15 Dec 2026 05:30:00 +0000",
+    "publishedAt": "2026-12-15T05:30:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.361Z",
+    "deliveredAt": "2026-12-15T07:11:38.361Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d3031abbba37ac96eea97f12",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Widerruf nur mit Originalverpackung: Händler verurteilt",
+    "link": "https://wortfilter.de/widerruf-originalverpackung-haendler-verurteilt/",
+    "pageDate": "Tue, 15 Dec 2026 06:00:00 +0000",
+    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "detectedAt": "2026-12-15T07:11:38.361Z",
+    "deliveredAt": "2026-12-15T07:11:38.361Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "07fa400cd4b74f8349ad167c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Erstattung ohne Rücksendung bei FBA: Sparmodell oder Betrug?",
+    "link": "https://wortfilter.de/erstattung-ohne-ruecksendung-fba-pro-contra/",
+    "pageDate": "Tue, 15 Dec 2026 06:56:30 +0000",
+    "publishedAt": "2026-12-15T06:56:30.000Z",
+    "detectedAt": "2026-12-15T07:11:38.361Z",
+    "deliveredAt": "2026-12-15T07:11:38.361Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "181775cecba1eda19e7402fd",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Kundendaten auf Marktplätzen: Was Händler nutzen können",
+    "link": "https://onlinemarktplatz.de/297035/kundendaten-auf-marktplaetzen-haendler/",
+    "pageDate": "Tue, 15 Dec 2026 07:02:58 +0000",
+    "publishedAt": "2026-12-15T07:02:58.000Z",
+    "detectedAt": "2026-12-15T07:11:38.360Z",
+    "deliveredAt": "2026-12-15T07:11:38.360Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "39bdc51719035a220275f1a0",
     "source": "Handelskraft",
     "sourceKey": "src-6c1c923af06aedde",
@@ -530,26 +731,6 @@
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "73e2fef68a9a93dfdc5e04ed",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "14.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376518/28%20WEBSHOPS,%2015%20MARKTPL&Auml;TZE:%20ACL%20STELLT%20E-COMMERCE%20VON%20JACK%20WOLFSKIN%20NEU%20AUF",
-    "pageDate": "14.12.2026",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "detectedAt": "2026-12-14T10:45:30.218Z",
-    "deliveredAt": "2026-12-14T10:45:30.218Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
   },
   {
     "guid": "098e13ec05ca6bc8ffb6b813",
@@ -11059,195 +11240,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-01T12:15:19.322Z",
     "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8a39d44a08079c377eab2831",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazon greift mit drei Office-Apps Microsoft und Google an",
-    "link": "https://onlinemarktplatz.de/296838/aws-quick-office-apps-ki-agenten/",
-    "pageDate": "Tue, 01 Dec 2026 05:34:50 +0000",
-    "publishedAt": "2026-12-01T05:34:50.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "27e7bfe25132211e4c643bb5",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazon Connect Customer erweitert KI für Retouren und Erstattungen",
-    "link": "https://onlinemarktplatz.de/296821/amazon-connect-customer-ki/",
-    "pageDate": "Tue, 01 Dec 2026 07:01:28 +0000",
-    "publishedAt": "2026-12-01T07:01:28.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b4256762ad77cb1b57ec4f59",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Shopify Payments parallel nutzen – mit 1,25 Prozent Aufschlag",
-    "link": "https://onlinemarktplatz.de/296889/shopify-payments-parallel/",
-    "pageDate": "Tue, 01 Dec 2026 07:25:26 +0000",
-    "publishedAt": "2026-12-01T07:25:26.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1289a5e25a70c25e1483b63a",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "EU-Digitalsteuer für Marktplätze findet laut von der Leyen breite Unterstützung",
-    "link": "https://onlinemarktplatz.de/296822/eu-digitalsteuer-fuer-marktplaetze/",
-    "pageDate": "Tue, 01 Dec 2026 07:59:41 +0000",
-    "publishedAt": "2026-12-01T07:59:41.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "20c4e83e1d63f57fd596c5b4",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Geplante EU-Abgabe auf Elektroaltgeräte: Handel warnt vor Mehrkosten",
-    "link": "https://onlinemarktplatz.de/296452/eu-abgabe-auf-elektroaltgeraete/",
-    "pageDate": "Tue, 01 Dec 2026 08:28:38 +0000",
-    "publishedAt": "2026-12-01T08:28:38.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "077b68ca3a9e72aafe52fe2f",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "KI beeinflusst Kaufentscheidungen schon vor dem Shopbesuch",
-    "link": "https://onlinemarktplatz.de/296333/ki-beeinflusst-kaufentscheidungen/",
-    "pageDate": "Tue, 01 Dec 2026 11:19:00 +0000",
-    "publishedAt": "2026-12-01T11:19:00.000Z",
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8ee162d4a7dc213609f13359",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Fisch zu Weihnachten: Tipps für einen nachhaltigen Einkauf",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/fisch-zu-weihnachten-tipps-fuer-einen-nachhaltigen-einkauf-127684",
-    "pageDate": "01.12.2026",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "detectedAt": "2026-12-01T12:15:19.318Z",
-    "deliveredAt": "2026-12-01T12:15:19.318Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "97f89a3b44ffeeeecf296008",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Versicherungsmakler XXV Versicherungen schob Verbraucher:innen Beratungsverzicht unter",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/versicherungsmakler-xxv-versicherungen-schob-verbraucherinnen-beratungsverzicht-unter-127682",
-    "pageDate": "01.12.2026",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "detectedAt": "2026-12-01T12:15:19.316Z",
-    "deliveredAt": "2026-12-01T12:15:19.316Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
