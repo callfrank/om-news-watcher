@@ -1,5 +1,72 @@
 [
   {
+    "guid": "ed42f9a6894bfe82db091d84",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "14.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376722/MEHR%20ALS%202,6%20MILLIONEN%20MITGLIEDER:%20PRINT-KOMMUNIKATION%20VON%20&Ouml;AMTC%20UND%20POST%20NIMMT%20WEITER%20FAHRT%20AUF",
+    "pageDate": "14.12.2026",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "detectedAt": "2026-12-15T08:00:11.768Z",
+    "deliveredAt": "2026-12-15T08:00:11.768Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "22ce137c841648201f990420",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "HDE-Handelsreport: Verbraucher sparen durch Handelsmarken jährlich Milliarden Euro beim Lebensmitteleinkauf",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15473-hde-handelsreport-verbraucher-sparen-durch-handelsmarken-jaehrlich-milliarden-euro-beim-lebensmitteleinkauf",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-15T08:00:11.732Z",
+    "deliveredAt": "2026-12-15T08:00:11.732Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "df3ec7f1a7475356d567f2cd",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "JD.com automatisiert das Joybuy-Lager in Oberhausen",
+    "link": "https://onlinemarktplatz.de/297690/joybuy-lager-in-oberhausen-versand/",
+    "pageDate": "Tue, 15 Dec 2026 07:33:44 +0000",
+    "publishedAt": "2026-12-15T07:33:44.000Z",
+    "detectedAt": "2026-12-15T08:00:11.730Z",
+    "deliveredAt": "2026-12-15T08:00:11.730Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "73e2fef68a9a93dfdc5e04ed",
     "source": "Post AT",
     "sourceKey": "src-7233e5eef034b3db",
@@ -330,26 +397,6 @@
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "detectedAt": "2026-12-15T05:18:49.967Z",
     "deliveredAt": "2026-12-15T05:18:49.967Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ed42f9a6894bfe82db091d84",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "14.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376722/MEHR%20ALS%202,6%20MILLIONEN%20MITGLIEDER:%20PRINT-KOMMUNIKATION%20VON%20&Ouml;AMTC%20UND%20POST%20NIMMT%20WEITER%20FAHRT%20AUF",
-    "pageDate": "14.12.2026",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "detectedAt": "2026-12-15T05:18:49.960Z",
-    "deliveredAt": "2026-12-15T05:18:49.960Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
@@ -11195,51 +11242,6 @@
     "publishedAt": "2026-12-01T09:19:40.000Z",
     "detectedAt": "2026-12-01T12:15:19.323Z",
     "deliveredAt": "2026-12-01T12:15:19.323Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6678e029d435aa5bdb5d2a74",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Temu Jahresbilanz 2026: 9 Preise, die 200-Mio-Strafe fehlt",
-    "link": "https://wortfilter.de/temu-jahresbilanz-2026/",
-    "pageDate": "Tue, 01 Dec 2026 12:09:31 +0000",
-    "publishedAt": "2026-12-01T12:09:31.000Z",
-    "detectedAt": "2026-12-01T12:15:19.323Z",
-    "deliveredAt": "2026-12-01T12:15:19.323Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4f66925e3419e48e0d0a12a9",
-    "source": "DHL",
-    "sourceKey": "src-e5330506f57b7169",
-    "sourceLabel": "DHL",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Black Week 2026 sorgt für Spitzenvolumen und Hochbetrieb in DHL-Netzwerken",
-    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/black-week-2026-sorgt-fuer-spitzenvolumen-und-hochbetrieb-in-dhl-netzwerken.html",
-    "pageDate": "01.12.2026, 13:00 MEZ DHL EXPRESSDHL ECOMMERCE",
-    "publishedAt": null,
-    "detectedAt": "2026-12-01T12:15:19.322Z",
-    "deliveredAt": "2026-12-01T12:15:19.322Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
