@@ -1,5 +1,343 @@
 [
   {
+    "guid": "6c819e4af09b096450ac7596",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Rethink the Remodel",
+    "link": "https://corporate.walmart.com/news/2026/12/rapid-remodel",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T03:45:45.856Z",
+    "deliveredAt": "2026-12-16T03:45:45.856Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "48e494716c4ac751fbd49bd4",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon Now 30-minute delivery expands to more than 300 cities and towns, reaching millions more customers just in time for the holidays",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery",
+    "pageDate": "Dec. 15, 2026",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.850Z",
+    "deliveredAt": "2026-12-16T03:45:45.850Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fe249140925b95440dca551a",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Alexa is now in the Amazon Photos app",
+    "link": "https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage",
+    "pageDate": "Dec. 15, 2026",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.850Z",
+    "deliveredAt": "2026-12-16T03:45:45.850Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "be6465784c89cc3f832326c7",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "New York City and the Delivery Protection Act",
+    "link": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon",
+    "pageDate": "Dec. 15, 2026",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.850Z",
+    "deliveredAt": "2026-12-16T03:45:45.850Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ed42f9a6894bfe82db091d84",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "14.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376722/MEHR%20ALS%202,6%20MILLIONEN%20MITGLIEDER:%20PRINT-KOMMUNIKATION%20VON%20&Ouml;AMTC%20UND%20POST%20NIMMT%20WEITER%20FAHRT%20AUF",
+    "pageDate": "14.12.2026",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.844Z",
+    "deliveredAt": "2026-12-16T03:45:45.844Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "222eb2f2bad3f683071de631",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Swedish ecommerce increased 7% in Q3",
+    "link": "https://ecommercenews.eu/swedish-ecommerce-increased-7-in-q3/",
+    "pageDate": "Tue, 15 Dec 2026 16:08:45 +0000",
+    "publishedAt": "2026-12-15T16:08:45.000Z",
+    "detectedAt": "2026-12-16T03:45:45.838Z",
+    "deliveredAt": "2026-12-16T03:45:45.838Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "929e0215db3b9f470b717036",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "REWE nimmt Anmeldung der Übernahme von 36 Feneberg-Märkten zurück",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_15_2026_REWE_Fenneberg.html?nn=52004",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.838Z",
+    "deliveredAt": "2026-12-16T03:45:45.838Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "519acab5ab5d298a51da35ac",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "So gelingt die USA-Expansion mit Amazon: Lorenz Fuchs von Lakrids by Bülow im #UdZ Podcast zum Amazon Marketplace",
+    "link": "https://wortfilter.de/usa-expansion-mit-amazon-lakrids-by-buelow/",
+    "pageDate": "Tue, 15 Dec 2026 16:17:00 +0000",
+    "publishedAt": "2026-12-15T16:17:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.811Z",
+    "deliveredAt": "2026-12-16T03:45:45.811Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "120d4513601328c85fb3030b",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "TikTok Shop Account Health Rating: Neue Abzüge ab 17.12.",
+    "link": "https://wortfilter.de/tiktok-shop-account-health-rating/",
+    "pageDate": "Tue, 15 Dec 2026 17:50:18 +0000",
+    "publishedAt": "2026-12-15T17:50:18.000Z",
+    "detectedAt": "2026-12-16T03:45:45.811Z",
+    "deliveredAt": "2026-12-16T03:45:45.811Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d67e9e35e2f85d3554711a96",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Metas Muse für Windows App wird ausgerollt",
+    "link": "https://wortfilter.de/muse-fuer-windows/",
+    "pageDate": "Tue, 15 Dec 2026 20:44:28 +0000",
+    "publishedAt": "2026-12-15T20:44:28.000Z",
+    "detectedAt": "2026-12-16T03:45:45.811Z",
+    "deliveredAt": "2026-12-16T03:45:45.811Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a67945b2167cc4782c8e4dd4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "HAIX Sicherheitsvorfall: Sieben Datenarten abgegriffen",
+    "link": "https://wortfilter.de/haix-sicherheitsvorfall/",
+    "pageDate": "Tue, 15 Dec 2026 23:51:46 +0000",
+    "publishedAt": "2026-12-15T23:51:46.000Z",
+    "detectedAt": "2026-12-16T03:45:45.811Z",
+    "deliveredAt": "2026-12-16T03:45:45.811Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6b3abd847367862442506e73",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-127997",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.804Z",
+    "deliveredAt": "2026-12-16T03:45:45.804Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Verbraucherzentrale RLP Presse"
+    ]
+  },
+  {
+    "guid": "32d2f4d5194a62a45fa39562",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "15.12.2026Gesundheit fördern statt Krankheit verwalten",
+    "link": "https://www.vzbv.de/pressemitteilungen/gesundheit-foerdern-statt-krankheit-verwalten",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-16T03:45:45.803Z",
+    "deliveredAt": "2026-12-16T03:45:45.803Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "06410a161520a46ccf454240",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom stellt sich im Vertrieb neu auf",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-stellt-sich-im-vertrieb-neu-auf",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T03:45:45.800Z",
+    "deliveredAt": "2026-12-16T03:45:45.800Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "18ea5063364468e7f8072bac",
+    "source": "OMT E-Commerce Events",
+    "sourceKey": "src-b0d6dce4f4e53f64",
+    "sourceLabel": "OMT E-Commerce",
+    "groups": [
+      "Events"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "AFFILIATE:KOSMOS",
+    "link": "https://www.omt.de/events/affiliatekosmos/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T03:45:45.760Z",
+    "deliveredAt": "2026-12-16T03:45:45.760Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "3cb18e73cc1e16accaa1b958",
     "source": "JD QZ",
     "sourceKey": "544a57fa-8f6d-4d8f-8205-461caa30a5d1",
@@ -477,32 +815,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "1e87e7458d9ab99287d1828b",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-128003",
-    "pageDate": "15.12.2026",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "detectedAt": "2026-12-15T12:41:08.722Z",
-    "deliveredAt": "2026-12-15T12:41:08.722Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null,
-    "duplicateSources": [
-      "Verbraucherzentrale BW Presse"
-    ]
-  },
-  {
     "guid": "f5568519a5fe0c07e42e21c1",
     "source": "Telekom Medieninformationen",
     "sourceKey": "src-6f65565f4749a295",
@@ -632,26 +944,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "ed42f9a6894bfe82db091d84",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "14.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376722/MEHR%20ALS%202,6%20MILLIONEN%20MITGLIEDER:%20PRINT-KOMMUNIKATION%20VON%20&Ouml;AMTC%20UND%20POST%20NIMMT%20WEITER%20FAHRT%20AUF",
-    "pageDate": "14.12.2026",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "detectedAt": "2026-12-15T08:00:11.768Z",
-    "deliveredAt": "2026-12-15T08:00:11.768Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "22ce137c841648201f990420",
@@ -10971,298 +11263,6 @@
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "detectedAt": "2026-12-02T04:02:07.947Z",
     "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "aa78e9cc491e5bb5b5d34b6d",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS Context now generally available with free graph creation",
-    "link": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7181ce71b5bc4804416df077",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
-    "link": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "be9d2a00d3a7425a349177ae",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed",
-    "link": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "14a4d2d49407d243e700abb3",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS Greenlight lets organizations trust AI agents with their most complex work",
-    "link": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e573a43e6234ce6d11ef3899",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
-    "link": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "43cd10905ad9ed44a17a9b51",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
-    "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3244155f4cc7a8fac15d6165",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon launches Discovery Labs to find new materials faster",
-    "link": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "854725ec2678f4811447282c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Hugging Face: Über 3 Mio. KI-Modelle – 5 Tests für Händler",
-    "link": "https://wortfilter.de/hugging-face-anwendungsfaelle/",
-    "pageDate": "Tue, 01 Dec 2026 12:29:51 +0000",
-    "publishedAt": "2026-12-01T12:29:51.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "02c56d91de3d4aaffd0b763e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Newsletter-Klickrate sinkt: Die KI im Postfach liest mit",
-    "link": "https://wortfilter.de/newsletter-klickrate-ki/",
-    "pageDate": "Tue, 01 Dec 2026 13:20:17 +0000",
-    "publishedAt": "2026-12-01T13:20:17.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f12c2cd8e4761f6f3234fb60",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "QR-Code Domain abgelaufen: Xerox-Etiketten führen zu Pornos",
-    "link": "https://wortfilter.de/qr-code-domain-abgelaufen/",
-    "pageDate": "Tue, 01 Dec 2026 19:46:34 +0000",
-    "publishedAt": "2026-12-01T19:46:34.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3c6acf79f3b372e846f38063",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachten Arbeitsrecht: Marzipantorte vor Gericht – 10 Tipps",
-    "link": "https://wortfilter.de/weihnachten-arbeitsrecht-arbeitgeber/",
-    "pageDate": "Tue, 01 Dec 2026 20:08:40 +0000",
-    "publishedAt": "2026-12-01T20:08:40.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0ad12cfb5418c373b6c5bbe3",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Breaking: Händlerbund gehackt – Rund 350.000 Datensätze im Netz",
-    "link": "https://wortfilter.de/haendlerbund-gehackt/",
-    "pageDate": "Tue, 01 Dec 2026 21:34:56 +0000",
-    "publishedAt": "2026-12-01T21:34:56.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1deaac66478a253864ebbef5",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "DHL Paketpreise 2028: Preiserhöhung schon jetzt beantragt",
-    "link": "https://wortfilter.de/dhl-paketpreise-2028/",
-    "pageDate": "Tue, 01 Dec 2026 22:55:17 +0000",
-    "publishedAt": "2026-12-01T22:55:17.000Z",
-    "detectedAt": "2026-12-02T04:02:07.910Z",
-    "deliveredAt": "2026-12-02T04:02:07.910Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
