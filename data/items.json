@@ -1,5 +1,681 @@
 [
   {
+    "guid": "2068318cb0653bb78fe0dc3f",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Meet Alexa Home Map, an interactive 3D map that lets you see and control your home",
+    "link": "https://www.aboutamazon.com/news/devices/alexa-home-map-3d-smart-home-view",
+    "pageDate": "Dec. 16, 2026",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.725Z",
+    "deliveredAt": "2026-12-16T14:55:51.725Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "91655c3aeaa679f01dcbae1a",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon unveils its newest lineup of Alexa devices",
+    "link": "https://www.aboutamazon.com/news/devices/new-alexa-devices-2026",
+    "pageDate": "Dec. 16, 2026",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.725Z",
+    "deliveredAt": "2026-12-16T14:55:51.725Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "b3904f304bc8038842d7732c",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Echo Show 16 starts shipping today. Here’s how to make it yours.",
+    "link": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+    "pageDate": "Dec. 16, 2026",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.725Z",
+    "deliveredAt": "2026-12-16T14:55:51.725Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fd300bdf2c90020290345f48",
+    "source": "Ifo",
+    "sourceKey": "src-63168d62c3d3a5c3",
+    "sourceLabel": "Ifo",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [],
+    "priority": 3,
+    "title": "Strukturelle Unterschiede bremsen die wirtschaftliche Erholung in Ostdeutschland",
+    "link": "https://www.ifo.de/prognosen/ifo-konjunkturprognose-ostdeutschland-und-sachsen",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.722Z",
+    "deliveredAt": "2026-12-16T14:55:51.722Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d6e17f2e8199510ec6bd0437",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "NIQ Expands Early Market Read with Daily Updates",
+    "link": "https://nielseniq.com/global/en/news-center/2026/niq-expands-early-market-read-with-daily-updates/",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.722Z",
+    "deliveredAt": "2026-12-16T14:55:51.722Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a46c9de54dc9ea15040a7e08",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "16.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2377265/BUNDESPR&Auml;SIDENT%20ALEXANDER%20VAN%20DER%20BELLEN%20ZU%20BESUCH%20IM%20PAKET-LOGISTIKZENTRUM%20WIEN",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.721Z",
+    "deliveredAt": "2026-12-16T14:55:51.721Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a9052b1bce10544a8085af0c",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "BUNDESPRÄSIDENT ALEXANDER VAN DER BELLEN ZU BESUCH IM PAKET-LOGISTIKZENTRUM WIEN",
+    "link": "https://news.post.at/presse/de/post/id/2377265/BUNDESPR%26Auml%3BSIDENT%20ALEXANDER%20VAN%20DER%20BELLEN%20ZU%20BESUCH%20IM%20PAKET-LOGISTIKZENTRUM%20WIEN",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.721Z",
+    "deliveredAt": "2026-12-16T14:55:51.721Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "58607e0d94127bd63164111d",
+    "source": "Wettbewerbszentrale",
+    "sourceKey": "src-24a9968f52923b9b",
+    "sourceLabel": "Wettbewerbszentrale",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Events",
+      "KI",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Umweltfreundlich trotz Gefahrenhinweis: Irreführende Werbung für Reinigungsmittel",
+    "link": "https://www.wettbewerbszentrale.de/umweltfreundlich-trotz-gefahrenhinweis-irrefuehrende-werbung-fuer-reinigungsmittel/",
+    "pageDate": "Wed, 16 Dec 2026 13:56:38 +0000",
+    "publishedAt": "2026-12-16T13:56:38.000Z",
+    "detectedAt": "2026-12-16T14:55:51.713Z",
+    "deliveredAt": "2026-12-16T14:55:51.713Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e4665bd51ad893311416b0f9",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Future banknotes",
+    "link": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.697Z",
+    "deliveredAt": "2026-12-16T14:55:51.697Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a34679b43e40bb6b10788438",
+    "source": "BEVH",
+    "sourceKey": "src-0a9ea9df2176887f",
+    "sourceLabel": "BEVH",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Circular Economy Act korrigiert Fehler der Vergangenheit",
+    "link": "https://bevh.org/detail/circular-economy-act-korrigiert-fehler-der-vergangenheit",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.695Z",
+    "deliveredAt": "2026-12-16T14:55:51.695Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2c9186f88c3ed58a712b8618",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Weihnachtsgeschenke: Regelungen für Gutscheine und Umtausch",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15475-weihnachtsgeschenke-regelungen-fuer-gutscheine-und-umtausch",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.694Z",
+    "deliveredAt": "2026-12-16T14:55:51.694Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "04c9b520aed56a378ee84ffd",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "HDE: Mit dem Quality Jobs Act droht neue Bürokratie aus Brüssel",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15477-hde-mit-dem-quality-jobs-act-droht-neue-buerokratie-aus-bruessel",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.694Z",
+    "deliveredAt": "2026-12-16T14:55:51.694Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4035882de26266518fff940b",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "HDE befürwortet Circular Economy Act – und fordert zugleich Schutz für funktionierende nationale Systeme",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15478-hde-befuerwortet-circular-economy-act-und-fordert-zugleich-schutz-fuer-funktionierende-nationale-systeme",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.694Z",
+    "deliveredAt": "2026-12-16T14:55:51.694Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f9ff3e824e9f30abb193a117",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Firmenbestattung: Geschäftsführer kann trotz Abberufung haften",
+    "link": "https://wortfilter.de/firmenbestattung-geschaeftsfuehrer-haftung/",
+    "pageDate": "Wed, 16 Dec 2026 09:21:43 +0000",
+    "publishedAt": "2026-12-16T09:21:43.000Z",
+    "detectedAt": "2026-12-16T14:55:51.693Z",
+    "deliveredAt": "2026-12-16T14:55:51.693Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "64e41aafb2a7a80b7b9878b7",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Ghost Pairing: So lesen Betrüger im WhatsApp-Chat mit",
+    "link": "https://wortfilter.de/ghost-pairing-whatsapp/",
+    "pageDate": "Wed, 16 Dec 2026 09:28:27 +0000",
+    "publishedAt": "2026-12-16T09:28:27.000Z",
+    "detectedAt": "2026-12-16T14:55:51.693Z",
+    "deliveredAt": "2026-12-16T14:55:51.693Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1b724f39b15ecef1e2f54d49",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Diffamierende Bewertungen: Per DSA bis zur Schlichtung – das musst du machen",
+    "link": "https://wortfilter.de/diffamierende-bewertungen-dsa/",
+    "pageDate": "Wed, 16 Dec 2026 09:49:20 +0000",
+    "publishedAt": "2026-12-16T09:49:20.000Z",
+    "detectedAt": "2026-12-16T14:55:51.693Z",
+    "deliveredAt": "2026-12-16T14:55:51.693Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6ccbbc0c6537fccdaf3911a6",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Roller Datenleck: Bestelldaten und Telefonnummern abgegriffen",
+    "link": "https://wortfilter.de/roller-datenleck/",
+    "pageDate": "Wed, 16 Dec 2026 09:50:33 +0000",
+    "publishedAt": "2026-12-16T09:50:33.000Z",
+    "detectedAt": "2026-12-16T14:55:51.693Z",
+    "deliveredAt": "2026-12-16T14:55:51.693Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8cca887d1cb7bb9defff27ea",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Direktimporte 2026: Zoll, Gebühren und EU-Lager bei Temu, Shein und AliExpress",
+    "link": "https://onlinemarktplatz.de/296993/direktimporte-2026/",
+    "pageDate": "Wed, 16 Dec 2026 06:57:27 +0000",
+    "publishedAt": "2026-12-16T06:57:27.000Z",
+    "detectedAt": "2026-12-16T14:55:51.692Z",
+    "deliveredAt": "2026-12-16T14:55:51.692Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6e4a3777a8bac4428bd2e89d",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Onlinehandel bis 2030: IFH rechnet mit 123 bis 148 Milliarden Euro",
+    "link": "https://onlinemarktplatz.de/297704/onlinehandel-bis-2030-ifh-szenarien/",
+    "pageDate": "Wed, 16 Dec 2026 07:32:24 +0000",
+    "publishedAt": "2026-12-16T07:32:24.000Z",
+    "detectedAt": "2026-12-16T14:55:51.692Z",
+    "deliveredAt": "2026-12-16T14:55:51.692Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8a4722ca83fc17be7631c86d",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "KI-Produktsuche testen: So prüfen Händler ihre Sichtbarkeit",
+    "link": "https://onlinemarktplatz.de/297733/ki-produktsuche-testen/",
+    "pageDate": "Wed, 16 Dec 2026 08:04:20 +0000",
+    "publishedAt": "2026-12-16T08:04:20.000Z",
+    "detectedAt": "2026-12-16T14:55:51.692Z",
+    "deliveredAt": "2026-12-16T14:55:51.692Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "21428e4dab5f3ab3b1045d84",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Galaxus sortiert Produktbilder mit KI: 100.000 am Tag",
+    "link": "https://onlinemarktplatz.de/297836/galaxus-produktbilder-mit-ki/",
+    "pageDate": "Wed, 16 Dec 2026 10:31:12 +0000",
+    "publishedAt": "2026-12-16T10:31:12.000Z",
+    "detectedAt": "2026-12-16T14:55:51.692Z",
+    "deliveredAt": "2026-12-16T14:55:51.692Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "957e8992b18c81512f396f14",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Datenlecks im Onlinehandel – was seit Ende November bekannt wurde",
+    "link": "https://onlinemarktplatz.de/297908/datenlecks-im-onlinehandel/",
+    "pageDate": "Wed, 16 Dec 2026 11:19:06 +0000",
+    "publishedAt": "2026-12-16T11:19:06.000Z",
+    "detectedAt": "2026-12-16T14:55:51.692Z",
+    "deliveredAt": "2026-12-16T14:55:51.692Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "38acaeb5f6593e29b98277ba",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Genug Betrug: Gute Vorbereitung und sorgfältige Prüfung: So wird die Notlage nicht zu einer Handwerker- Kostenfalle",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/genug-betrug-gute-vorbereitung-und-sorgfaeltige-pruefung-so-wird-die-notlage-nicht-zu-einer-handwerker-kostenfalle-128023",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.689Z",
+    "deliveredAt": "2026-12-16T14:55:51.689Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "217fd6d48fa3d4ebf0241b0b",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "15 Jahre Smart Surfer: Damit Menschen digital selbstbestimmt bleiben",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/15-jahre-smart-surfer-damit-menschen-digital-selbstbestimmt-bleiben-128026",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.689Z",
+    "deliveredAt": "2026-12-16T14:55:51.689Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3427c5b5536954366efcd4bf",
+    "source": "Verbraucherzentrale Hamburg Presse",
+    "sourceKey": "src-17979740ef54054e",
+    "sourceLabel": "Verbraucherzentrale Hamburg",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Kostenfreie Online-Vorträge zum Altersvorsorgedepot",
+    "link": "https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.689Z",
+    "deliveredAt": "2026-12-16T14:55:51.689Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6b3abd847367862442506e73",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-127997",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-16T14:55:51.687Z",
+    "deliveredAt": "2026-12-16T14:55:51.687Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Verbraucherzentrale RLP Presse"
+    ]
+  },
+  {
+    "guid": "b7acf6cfa2c62878a96c6c6a",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Premiere im Telekom-Netz: Notruf via Text",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/premiere-im-telekom-netz-freiburger-leitstelle-ermoeglicht-notruf-mit-sprache-und-text",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.684Z",
+    "deliveredAt": "2026-12-16T14:55:51.684Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2ce68c749bcadddbd1655a9f",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "MagentaTV: Packendes Serienfinale und eine kulinarische Premiere",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/magentatv-packendes-serienfinale-und-eine-kulinarische-premiere",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.684Z",
+    "deliveredAt": "2026-12-16T14:55:51.684Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9c3afe71dea72384e0992358",
+    "source": "OMT E-Commerce Events",
+    "sourceKey": "src-b0d6dce4f4e53f64",
+    "sourceLabel": "OMT E-Commerce",
+    "groups": [
+      "Events"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Connect2Scale",
+    "link": "https://www.omt.de/events/connect2scale/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.654Z",
+    "deliveredAt": "2026-12-16T14:55:51.654Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "efa4abff896a2c7b3d3b00a5",
+    "source": "OMT E-Commerce Events",
+    "sourceKey": "src-b0d6dce4f4e53f64",
+    "sourceLabel": "OMT E-Commerce",
+    "groups": [
+      "Events"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "ECD Munich",
+    "link": "https://www.omt.de/events/ecd-munich/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T14:55:51.654Z",
+    "deliveredAt": "2026-12-16T14:55:51.654Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "a2c6e38e60bc492c1c1f854a",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -244,32 +920,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "1e87e7458d9ab99287d1828b",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-128003",
-    "pageDate": "15.12.2026",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "detectedAt": "2026-12-16T08:38:29.674Z",
-    "deliveredAt": "2026-12-16T08:38:29.674Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h",
-    "duplicateSources": [
-      "Verbraucherzentrale BW Presse"
-    ]
-  },
-  {
     "guid": "9e95a6a7abb8b30394fb2837",
     "source": "Galaxus Medienmitteilungen",
     "sourceKey": "src-c4694153f4de0aba",
@@ -398,26 +1048,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "ed42f9a6894bfe82db091d84",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "14.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376722/MEHR%20ALS%202,6%20MILLIONEN%20MITGLIEDER:%20PRINT-KOMMUNIKATION%20VON%20&Ouml;AMTC%20UND%20POST%20NIMMT%20WEITER%20FAHRT%20AUF",
-    "pageDate": "14.12.2026",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "detectedAt": "2026-12-16T03:45:45.844Z",
-    "deliveredAt": "2026-12-16T03:45:45.844Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "222eb2f2bad3f683071de631",
@@ -10618,638 +11248,6 @@
     "publishedAt": "2026-12-02T10:25:49.000Z",
     "detectedAt": "2026-12-03T08:32:08.426Z",
     "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6c2e0348b542def152f01bbc",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "eBay Live Hosts zur Miete: rund 16 € pro Stunde in Japan",
-    "link": "https://wortfilter.de/ebay-live-hosts-japan/",
-    "pageDate": "Wed, 02 Dec 2026 13:31:56 +0000",
-    "publishedAt": "2026-12-02T13:31:56.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1a0d002bab00018f1d40ba00",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Altersverifikation per Google Wallet: Paketbote prüft weiter",
-    "link": "https://wortfilter.de/altersverifikation-google-wallet/",
-    "pageDate": "Wed, 02 Dec 2026 17:37:12 +0000",
-    "publishedAt": "2026-12-02T17:37:12.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cad292b943e75de3218f0055",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Händlerbund bestätigt Hacker-Angriff und informiert Händler",
-    "link": "https://wortfilter.de/haendlerbund-hacker-angriff/",
-    "pageDate": "Wed, 02 Dec 2026 18:47:54 +0000",
-    "publishedAt": "2026-12-02T18:47:54.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7b03b47cda800984c379454f",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Stellenabbau: Nächste Runde trifft Amazon Business",
-    "link": "https://wortfilter.de/amazon-stellenabbau-amazon-business/",
-    "pageDate": "Wed, 02 Dec 2026 22:28:50 +0000",
-    "publishedAt": "2026-12-02T22:28:50.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1c75b57b413a2a5f8f819160",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "KI-Label Facebook & Instagram: Ohne Hinweis kappt Meta die Reichweite",
-    "link": "https://wortfilter.de/ki-label-instagram/",
-    "pageDate": "Thu, 03 Dec 2026 07:10:34 +0000",
-    "publishedAt": "2026-12-03T07:10:34.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "77d0e322f4007e5ef0685fa3",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Diese Regeln musst du beachten, damit dich die KI sieht",
-    "link": "https://wortfilter.de/ki-suche-regeln/",
-    "pageDate": "Thu, 03 Dec 2026 07:58:46 +0000",
-    "publishedAt": "2026-12-03T07:58:46.000Z",
-    "detectedAt": "2026-12-03T08:32:08.426Z",
-    "deliveredAt": "2026-12-03T08:32:08.426Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0b5a2d84cdf09ff53b3df0e5",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Podcast: Kauflands Retail Media – Neue Markenflächen und Agenturzugang",
-    "link": "https://onlinemarktplatz.de/295933/kauflands-retail-media-marken-agenturen/",
-    "pageDate": "Wed, 02 Dec 2026 11:32:21 +0000",
-    "publishedAt": "2026-12-02T11:32:21.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8b62dfc4d94d08b086f99169",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "EPR-Bevollmächtigte für Verpackungen: EU einigt sich auf Ein-Tonnen-Grenze",
-    "link": "https://onlinemarktplatz.de/297168/epr-bevollmaechtigte-fuer-verpackungen/",
-    "pageDate": "Wed, 02 Dec 2026 13:10:48 +0000",
-    "publishedAt": "2026-12-02T13:10:48.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e075e9f219dc8f417e9a84a6",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Checkout prüfen: Square-Update für WooCommerce und Abholung bei Shopify",
-    "link": "https://onlinemarktplatz.de/297357/checkout-pruefen-woocommerce-shopify/",
-    "pageDate": "Thu, 03 Dec 2026 05:51:58 +0000",
-    "publishedAt": "2026-12-03T05:51:58.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6aaf21585a493d2e6d513a35",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Übernahme von DefShop: Secret Sales will mehr Marken anbinden",
-    "link": "https://onlinemarktplatz.de/297353/uebernahme-von-defshop/",
-    "pageDate": "Thu, 03 Dec 2026 06:34:21 +0000",
-    "publishedAt": "2026-12-03T06:34:21.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "278c27875a1c7a571a166f50",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "EZB Studie: Karten überholen Bargeld im Euroraum",
-    "link": "https://onlinemarktplatz.de/296438/space-2026-karten-bargeld-euroraum/",
-    "pageDate": "Thu, 03 Dec 2026 07:02:50 +0000",
-    "publishedAt": "2026-12-03T07:02:50.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d15b3876e5eb102a90719d94",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Meldebestand berechnen – wann Onlinehändler nachbestellen sollten",
-    "link": "https://onlinemarktplatz.de/296687/meldebestand-berechnen/",
-    "pageDate": "Thu, 03 Dec 2026 07:30:29 +0000",
-    "publishedAt": "2026-12-03T07:30:29.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "807bfc0dff156afb2fbd1dbb",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Payment Monitor 2026: Hohe Zufriedenheit, Lücken auf Märkten",
-    "link": "https://onlinemarktplatz.de/296285/payment-monitor-2026/",
-    "pageDate": "Thu, 03 Dec 2026 08:01:00 +0000",
-    "publishedAt": "2026-12-03T08:01:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.425Z",
-    "deliveredAt": "2026-12-03T08:32:08.425Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e5e35d9ba40eceec048a071d",
-    "source": "VZBV Pressemitteilungen",
-    "sourceKey": "src-89cdb65f3f059fb8",
-    "sourceLabel": "VZBV",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "03.12.2026EU Kids Act: Gute Ansätze für mehr Schutz von Kindern und Jugendlichen in der digitalen Welt",
-    "link": "https://www.vzbv.de/pressemitteilungen/eu-kids-act-gute-ansaetze-fuer-mehr-schutz-von-kindern-und-jugendlichen-der",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.420Z",
-    "deliveredAt": "2026-12-03T08:32:08.420Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e99010b31096aad7ba7fb90",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom und Herweck AG bauen Präsenz in GLOBUS Markthallen aus",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-und-herweck-ag-bauen-praesenz-in-globus-markthallen-aus",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-03T08:32:08.419Z",
-    "deliveredAt": "2026-12-03T08:32:08.419Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a476063f8ae2910ffc4f0d11",
-    "source": "Google Ads & Commerce Blog",
-    "sourceKey": "src-147cfee3d1361ebb",
-    "sourceLabel": "Google Ads & Commerce",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "6 tips to stay safe online and spot modern advertising scams",
-    "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
-    "pageDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-    "publishedAt": "2026-12-02T16:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.411Z",
-    "deliveredAt": "2026-12-03T08:32:08.411Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8e1b5aa8a503a1c8de3b6be8",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "eco zum EU Kids Act: Risikobasierter Ansatz statt pauschaler, hoher Altersgrenzen ist der richtige Weg",
-    "link": "https://www.eco.de/presse/eco-zum-eu-kids-act-risikobasierter-ansatz-statt-pauschaler-hoher-altersgrenzen-ist-der-richtige-weg/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-03T08:32:08.384Z",
-    "deliveredAt": "2026-12-03T08:32:08.384Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9f76ca712a8454dcaaf8e8c2",
-    "source": "Deloitte",
-    "sourceKey": "src-ee546a6472b48b72",
-    "sourceLabel": "Deloitte",
-    "groups": [
-      "Research"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Produktivität in der deutschen Industrie fällt gegenüber Polen, Tschechien und Schweiz stark zurück",
-    "link": "https://www.deloitte.com/de/de/about/press-room/produktivit-in-der-deutschen-industrie-faellt-gegenueber-polen,-tschechien-und-schweiz-stark-zurueck.html",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-02T10:54:31.727Z",
-    "deliveredAt": "2026-12-02T10:54:31.727Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2b2be2db277984a1f3dde6b2",
-    "source": "PayPal US",
-    "sourceKey": "src-036682c8cc9a64e1",
-    "sourceLabel": "PayPal US",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Unternehmensnews",
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "PayPal and Venmo Commit More Than $3.5 Million in Giving Tuesday Donation Matches",
-    "link": "https://newsroom.paypal-corp.com/2026-12-01-PayPal-and-Venmo-Commit-More-Than-3-5-Million-in-Giving-Tuesday-Donation-Matches",
-    "pageDate": "Tue, 01 Dec 2026 18:12:00 -0500",
-    "publishedAt": "2026-12-01T23:12:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.404Z",
-    "deliveredAt": "2026-12-02T10:14:12.404Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6094110a6cd6cf0b3a7f8707",
-    "source": "Wero",
-    "sourceKey": "src-b3076904e4e4545a",
-    "sourceLabel": "Wero",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Media & insights",
-    "link": "https://epicompany.eu/media-insights/wero-and-bnpparibas-join-forces-for-telethon",
-    "pageDate": "December 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.403Z",
-    "deliveredAt": "2026-12-02T10:14:12.403Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "aa103422df2464085b929dae",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch 'The Man with the Bag' on Prime Video, the holiday heist movie starring Arnold Schwarzenegger as Santa",
-    "link": "https://www.aboutamazon.com/news/entertainment/the-man-with-the-bag-arnold-schwarzenegger-christmas-movie-prime-video",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.386Z",
-    "deliveredAt": "2026-12-02T10:14:12.386Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "163ff468e89b901728f3c9c0",
-    "source": "Mittelstand Digital",
-    "sourceKey": "src-3fbff5b0f3b52fe1",
-    "sourceLabel": "Mittelstand Digital",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Comic zur Händlerlösung Elly Tille",
-    "link": "https://digitalzentrumhandel.de/author/josephine-seiffert/",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.380Z",
-    "deliveredAt": "2026-12-02T10:14:12.380Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "ab32f9ded52de6805b906426",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "42 % der 16- bis 74-Jährigen in Deutschland nutzen 2026 generative KI-Tools",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
-    "pageDate": "Wed, 2 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-02T07:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.371Z",
-    "deliveredAt": "2026-12-02T10:14:12.371Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bc1687c01ae5ab21deceeb16",
-    "source": "Wettbewerbszentrale",
-    "sourceKey": "src-24a9968f52923b9b",
-    "sourceLabel": "Wettbewerbszentrale",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Events",
-      "KI",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "BGH verhandelt über Pauschalpreise und freie Apothekenwahl in der Telemedizin",
-    "link": "https://www.wettbewerbszentrale.de/bgh-verhandelt-ueber-pauschalpreise-und-freie-apothekenwahl-in-der-telemedizin-2/",
-    "pageDate": "Wed, 02 Dec 2026 07:37:28 +0000",
-    "publishedAt": "2026-12-02T07:37:28.000Z",
-    "detectedAt": "2026-12-02T10:14:12.368Z",
-    "deliveredAt": "2026-12-02T10:14:12.368Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bb93f1b0445a0e38d297ba0f",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Progress on the digital euro project",
-    "link": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html",
-    "pageDate": "2 December 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.346Z",
-    "deliveredAt": "2026-12-02T10:14:12.346Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "369124ec6dba0f84827c0243",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": ", Bonn, 02.12.2026 Bescherung für Cyberkriminelle? BSI warnt vor Online-Betrug in der Vorweihnachtszeit Cyberkriminelle nutzen die erhöhte Kaufbereitschaft und den vorweihnachtlichen Trubel jedoch gezielt aus: Das Bundesamt für Sicherheit in der Informationstechnik (BSI) ruft daher zu besonderer Vorsicht auf.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261202_Online-Betrug-Weihnachtsgeschaeft.html",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.342Z",
-    "deliveredAt": "2026-12-02T10:14:12.342Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b5d3dd2dbb26ad76d36981bc",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Warren Buffett ist tot: Start als Händler mit knapp 17 % Marge",
-    "link": "https://wortfilter.de/warren-buffett-tot/",
-    "pageDate": "Wed, 02 Dec 2026 05:51:46 +0000",
-    "publishedAt": "2026-12-02T05:51:46.000Z",
-    "detectedAt": "2026-12-02T10:14:12.341Z",
-    "deliveredAt": "2026-12-02T10:14:12.341Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bbb43c814c3f4bebf7d53d99",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon-Lager Zweibrücken live: Roboter, Tempo, kein Stau",
-    "link": "https://wortfilter.de/amazon-zweibruecken-scn04/",
-    "pageDate": "Wed, 02 Dec 2026 09:00:53 +0000",
-    "publishedAt": "2026-12-02T09:00:53.000Z",
-    "detectedAt": "2026-12-02T10:14:12.341Z",
-    "deliveredAt": "2026-12-02T10:14:12.341Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
