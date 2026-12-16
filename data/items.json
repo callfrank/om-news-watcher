@@ -1,5 +1,315 @@
 [
   {
+    "guid": "a2c6e38e60bc492c1c1f854a",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon Autos is coming to the UK, an easier way to buy a car",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-autos-uk",
+    "pageDate": "Dec. 15, 2026",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.711Z",
+    "deliveredAt": "2026-12-16T08:38:29.711Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "11fcaec469f2fba4014b96e0",
+    "source": "Zew",
+    "sourceKey": "src-f3985f12770a41ec",
+    "sourceLabel": "Zew",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [
+      "Studien & Marktdaten",
+      "Recht & Regulierung",
+      "Events"
+    ],
+    "priority": 3,
+    "title": "EU-Indien-Abkommen: Berechenbarkeit als Standortvorteil // ZEW-Präsident Achim Wambach zu neuem Handelsabkommen",
+    "link": "https://www.zew.de/presse/pressearchiv/eu-indien-abkommen-berechenbarkeit-als-standortvorteil",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.709Z",
+    "deliveredAt": "2026-12-16T08:38:29.709Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e9fadc58ff86778da1ef47c5",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Soft November leaves hospitality hoping for festive flurry of spending",
+    "link": "https://nielseniq.com/global/en/news-center/2026/soft-november-leaves-hospitality-hoping-for-festive-flurry-of-spending/",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.708Z",
+    "deliveredAt": "2026-12-16T08:38:29.708Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "73e2fef68a9a93dfdc5e04ed",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "14.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2376518/28%20WEBSHOPS,%2015%20MARKTPL&Auml;TZE:%20ACL%20STELLT%20E-COMMERCE%20VON%20JACK%20WOLFSKIN%20NEU%20AUF",
+    "pageDate": "14.12.2026",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.705Z",
+    "deliveredAt": "2026-12-16T08:38:29.705Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "8f56ab0827484e7f2c54c11d",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Gemeinschaftsunternehmen der Dinkelacker Brauerei und Radeberger Gruppe freigegeben",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_15_2026_Stuttgarter_Brauereien.html?nn=52004",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.700Z",
+    "deliveredAt": "2026-12-16T08:38:29.700Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8d62fadd2eb8c97cbd5f7131",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "0,6 % mehr Pensionärinnen und Pensionäre im öffentlichen Dienst im Jahr 2026",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_439_742.html",
+    "pageDate": "Wed, 16 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-16T07:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.700Z",
+    "deliveredAt": "2026-12-16T08:38:29.700Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "713329cef1d5dcaf92d4bbdb",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Rund 12 Kilogramm weniger Haushaltsabfälle pro Kopf im Jahr 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
+    "pageDate": "Wed, 16 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-16T07:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.700Z",
+    "deliveredAt": "2026-12-16T08:38:29.700Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3bf92ccbe9393c2df6a5db06",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Gender Pay Gap 2026 leicht gesunken: Frauen verdienen 15 % weniger als Männer",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html",
+    "pageDate": "Wed, 16 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-16T07:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.699Z",
+    "deliveredAt": "2026-12-16T08:38:29.699Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "46a676bf1725cf8f4dff07c4",
+    "source": "BSI",
+    "sourceKey": "src-64a086442adaeeab",
+    "sourceLabel": "BSI",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": ", Bonn, 16.12.2026 BSI informiert Betroffene über Schadsoftware-Infektionen Derzeit informiert das BSI erstmals direkt auf betroffenen Geräten über Schadsoftware-Infektionen. Dabei wird unmittelbar auf dem Gerät ein Pop-up ausgespielt. Betroffene sollten sich unbedingt auf der Webseite des BSI über weitere Schritte informieren. Im konkreten Fall informiert das BSI über eine Infektion mit der Schadsoftware Keenadu.",
+    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html",
+    "pageDate": "16.12.2026",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.679Z",
+    "deliveredAt": "2026-12-16T08:38:29.679Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "dfb4ad07b0c9dfef8d2656dc",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon Leipzig: Vom Großwaren-Lager zum Bestseller-Hub",
+    "link": "https://wortfilter.de/amazon-leipzig-verteilzentrum/",
+    "pageDate": "Wed, 16 Dec 2026 05:30:00 +0000",
+    "publishedAt": "2026-12-16T05:30:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.678Z",
+    "deliveredAt": "2026-12-16T08:38:29.678Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6851511e446ff62d0952af7c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "TantumPay Datenleck: Unbekannte kopieren Ausweisdaten",
+    "link": "https://wortfilter.de/tantumpay-datenleck/",
+    "pageDate": "Wed, 16 Dec 2026 07:05:34 +0000",
+    "publishedAt": "2026-12-16T07:05:34.000Z",
+    "detectedAt": "2026-12-16T08:38:29.678Z",
+    "deliveredAt": "2026-12-16T08:38:29.678Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1e87e7458d9ab99287d1828b",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-128003",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-16T08:38:29.674Z",
+    "deliveredAt": "2026-12-16T08:38:29.674Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Verbraucherzentrale BW Presse"
+    ]
+  },
+  {
+    "guid": "9e95a6a7abb8b30394fb2837",
+    "source": "Galaxus Medienmitteilungen",
+    "sourceKey": "src-c4694153f4de0aba",
+    "sourceLabel": "Galaxus",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Diese Weihnachtsgeschenke sind gefragt, aber nicht alle sind noch erhältlich",
+    "link": "https://www.galaxus.de/de/page/diese-weihnachtsgeschenke-sind-gefragt-aber-nicht-alle-sind-noch-erhaeltlich-44685",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T08:38:29.648Z",
+    "deliveredAt": "2026-12-16T08:38:29.648Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c5ffdc7aaf5fd4ac2af5df5d",
+    "source": "Galaxus Medienmitteilungen",
+    "sourceKey": "src-c4694153f4de0aba",
+    "sourceLabel": "Galaxus",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Schweizer KI Apertus ist bei Galaxus fast so gut wie das chinesische Modell Qwen3.5",
+    "link": "https://www.galaxus.de/de/page/schweizer-ki-apertus-ist-bei-galaxus-fast-so-gut-wie-das-chinesische-modell-qwen35-44657",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-16T08:38:29.647Z",
+    "deliveredAt": "2026-12-16T08:38:29.647Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "6c819e4af09b096450ac7596",
     "source": "Walmart",
     "sourceKey": "src-58bea26b3e8930f9",
@@ -246,32 +556,6 @@
     "recoveryReason": null
   },
   {
-    "guid": "6b3abd847367862442506e73",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-127997",
-    "pageDate": "15.12.2026",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "detectedAt": "2026-12-16T03:45:45.804Z",
-    "deliveredAt": "2026-12-16T03:45:45.804Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h",
-    "duplicateSources": [
-      "Verbraucherzentrale RLP Presse"
-    ]
-  },
-  {
     "guid": "32d2f4d5194a62a45fa39562",
     "source": "VZBV Pressemitteilungen",
     "sourceKey": "src-89cdb65f3f059fb8",
@@ -403,26 +687,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "73e2fef68a9a93dfdc5e04ed",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "14.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2376518/28%20WEBSHOPS,%2015%20MARKTPL&Auml;TZE:%20ACL%20STELLT%20E-COMMERCE%20VON%20JACK%20WOLFSKIN%20NEU%20AUF",
-    "pageDate": "14.12.2026",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "detectedAt": "2026-12-15T12:41:08.756Z",
-    "deliveredAt": "2026-12-15T12:41:08.756Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   },
   {
     "guid": "c5b5904ef79a0f262616940f",
@@ -10986,283 +11250,6 @@
     "publishedAt": "2026-12-02T09:00:53.000Z",
     "detectedAt": "2026-12-02T10:14:12.341Z",
     "deliveredAt": "2026-12-02T10:14:12.341Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9a585c214b9d99988800d0c6",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Googles Werbemessung bekommt ab Februar ein zusätzliches Signal",
-    "link": "https://onlinemarktplatz.de/297031/googles-werbemessung/",
-    "pageDate": "Wed, 02 Dec 2026 06:30:35 +0000",
-    "publishedAt": "2026-12-02T06:30:35.000Z",
-    "detectedAt": "2026-12-02T10:14:12.339Z",
-    "deliveredAt": "2026-12-02T10:14:12.339Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6abeff02d4c517c858db7160",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "B2B-Shop planen – Checkliste vom Firmenkonto bis zur Wiederbestellung",
-    "link": "https://onlinemarktplatz.de/296618/b2b-shop-planen-checkliste/",
-    "pageDate": "Wed, 02 Dec 2026 07:01:33 +0000",
-    "publishedAt": "2026-12-02T07:01:33.000Z",
-    "detectedAt": "2026-12-02T10:14:12.339Z",
-    "deliveredAt": "2026-12-02T10:14:12.339Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "638cae4b749be7f6b9cd2fbf",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazon erweitert Autohandel nach Großbritannien",
-    "link": "https://onlinemarktplatz.de/296447/amazon-autos-uk-start-2027/",
-    "pageDate": "Wed, 02 Dec 2026 07:31:03 +0000",
-    "publishedAt": "2026-12-02T07:31:03.000Z",
-    "detectedAt": "2026-12-02T10:14:12.339Z",
-    "deliveredAt": "2026-12-02T10:14:12.339Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a39651154be2f00f17fc6fd0",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "DHL-Abholpunkte bei Shopify: Paketshops und Postfilialen im Checkout",
-    "link": "https://onlinemarktplatz.de/297169/dhl-abholpunkte-bei-shopify/",
-    "pageDate": "Wed, 02 Dec 2026 08:09:35 +0000",
-    "publishedAt": "2026-12-02T08:09:35.000Z",
-    "detectedAt": "2026-12-02T10:14:12.339Z",
-    "deliveredAt": "2026-12-02T10:14:12.339Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9aaf77b66f5a0693b33acc7e",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Genug Betrug: Gutes tun zur Weihnachtszeit",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/genug-betrug-gutes-tun-zur-weihnachtszeit-127685",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.335Z",
-    "deliveredAt": "2026-12-02T10:14:12.335Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5550e66574356b55a5013294",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Kostenfalle digitales Coaching: Regierung plant Senkung des Verbraucherschutzes",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/kostenfalle-digitales-coaching-regierung-plant-senkung-des-verbraucherschutzes-127714",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.333Z",
-    "deliveredAt": "2026-12-02T10:14:12.333Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8bd3387c84dba908400af81f",
-    "source": "VZBV Pressemitteilungen",
-    "sourceKey": "src-89cdb65f3f059fb8",
-    "sourceLabel": "VZBV",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "02.12.2026Kostenfalle digitales Coaching: Regierung plant Senkung des Verbraucherschutzes",
-    "link": "https://www.vzbv.de/pressemitteilungen/kostenfalle-digitales-coaching-regierung-plant-senkung-des-verbraucherschutzes",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.332Z",
-    "deliveredAt": "2026-12-02T10:14:12.332Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f368e4355588c9d213668024",
-    "source": "Momox Presse",
-    "sourceKey": "src-347c1a155304dbda",
-    "sourceLabel": "Momox",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "E-Commerce",
-      "Studien & Marktdaten"
-    ],
-    "priority": 2,
-    "title": "Second Hand Jahresrückblick 2026: Vom „Café am Rande der Welt“ über „Inception“ bis zur Barrel-Jeans",
-    "link": "https://momox.biz/presse/8-pressemeldungen/261-2026/1304-momox-second-hand-bestseller-2026",
-    "pageDate": "02.12.2026",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.317Z",
-    "deliveredAt": "2026-12-02T10:14:12.317Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b90949cb301e3757c64cd769",
-    "source": "Tencent News",
-    "sourceKey": "src-185f9a8b3d183058",
-    "sourceLabel": "Tencent News",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Events"
-    ],
-    "priority": 2,
-    "title": "Stories of Games, From Our Community",
-    "link": "https://www.tencent.com/stories-of-games-from-our-community/",
-    "pageDate": "December 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-02T10:14:12.310Z",
-    "deliveredAt": "2026-12-02T10:14:12.310Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8177266179f90a6f2d0917d9",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Walmart Opens Next Generation of Bodega Aurrera, Sam’s Club and Walmart Locations in Mexico as Part of Global Growth Strategy",
-    "link": "https://corporate.walmart.com/news/2026/12/walmart-mexico-growth-strategy",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-02T04:02:07.953Z",
-    "deliveredAt": "2026-12-02T04:02:07.953Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3886519b1587803871581965",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to buy a car with Amazon Autos",
-    "link": "https://www.aboutamazon.com/news/retail/how-to-buy-a-car-with-amazon-autos",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "03746e5d4b043bacf20775a0",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "New cost controls and smart routing in Amazon Bedrock give companies even more confidence to scale AI in production",
-    "link": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
-    "pageDate": "Dec. 1, 2026",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "detectedAt": "2026-12-02T04:02:07.947Z",
-    "deliveredAt": "2026-12-02T04:02:07.947Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
