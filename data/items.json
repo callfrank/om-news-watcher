@@ -1,5 +1,31 @@
 [
   {
+    "guid": "6b3abd847367862442506e73",
+    "source": "Verbraucherzentrale BW Presse",
+    "sourceKey": "src-1b0ed24ce78ff6f3",
+    "sourceLabel": "Verbraucherzentrale BW",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
+    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-127997",
+    "pageDate": "15.12.2026",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "detectedAt": "2026-12-17T02:51:44.630Z",
+    "deliveredAt": "2026-12-17T02:51:44.630Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Verbraucherzentrale RLP Presse"
+    ]
+  },
+  {
     "guid": "2b74ae987105dc5ddae991d6",
     "source": "Walmart",
     "sourceKey": "src-58bea26b3e8930f9",
@@ -53,8 +79,7 @@
     "sourceKey": "src-58bea26b3e8930f9",
     "sourceLabel": "Walmart",
     "groups": [
-      "Firmen",
-      "Quartalszahlen"
+      "Firmen"
     ],
     "tags": [
       "Quartalszahlen",
@@ -369,32 +394,6 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "1e87e7458d9ab99287d1828b",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-128003",
-    "pageDate": "15.12.2026",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "detectedAt": "2026-12-16T22:39:50.106Z",
-    "deliveredAt": "2026-12-16T22:39:50.106Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h",
-    "duplicateSources": [
-      "Verbraucherzentrale BW Presse"
-    ]
   },
   {
     "guid": "3f047fbfba8735ce1f7c5cfe",
