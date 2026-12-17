@@ -1,5 +1,218 @@
 [
   {
+    "guid": "7668fb4e948b3c4f140e84b5",
+    "source": "EcommerceNews",
+    "sourceKey": "src-bd7434d76405faf6",
+    "sourceLabel": "EcommerceNews",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "EU eases packaging rules for smaller cross-border online retailers",
+    "link": "https://ecommercenews.eu/eu-eases-packaging-rules-for-smaller-cross-border-online-retailers/",
+    "pageDate": "Thu, 17 Dec 2026 17:37:25 +0000",
+    "publishedAt": "2026-12-17T17:37:25.000Z",
+    "detectedAt": "2026-12-17T20:35:30.730Z",
+    "deliveredAt": "2026-12-17T20:35:30.730Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1bf16a6514541cca1d765e1a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Update: Afterbuy Ausfall wegen eines Hackerangriffs. System startet wieder.",
+    "link": "https://wortfilter.de/afterbuy-ausfall-update/",
+    "pageDate": "Thu, 17 Dec 2026 17:33:18 +0000",
+    "publishedAt": "2026-12-17T17:33:18.000Z",
+    "detectedAt": "2026-12-17T20:35:30.697Z",
+    "deliveredAt": "2026-12-17T20:35:30.697Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ca8c700cf7dae9a013d3e5c2",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "AliExpress-Aktionsplan: EU billigt strengere Produktkontrollen",
+    "link": "https://onlinemarktplatz.de/297961/aliexpress-aktionsplan/",
+    "pageDate": "Thu, 17 Dec 2026 06:29:37 +0000",
+    "publishedAt": "2026-12-17T06:29:37.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "83f70fc63cc57825f3090f64",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Speicherknappheit 2027: Was auf Elektronikhändler zukommt",
+    "link": "https://onlinemarktplatz.de/297711/speicherknappheit-2027-elektronikhandel/",
+    "pageDate": "Thu, 17 Dec 2026 06:59:13 +0000",
+    "publishedAt": "2026-12-17T06:59:13.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a647a1bdba284c322af20455",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Recommerce in Europa: Refurbed führt das Ranking 2026 an",
+    "link": "https://onlinemarktplatz.de/297968/recommerce-in-europa-ranking/",
+    "pageDate": "Thu, 17 Dec 2026 07:14:33 +0000",
+    "publishedAt": "2026-12-17T07:14:33.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b7d346dba8bf13313d291371",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "KI für Retourenanfragen: So messen Händler die Zeitersparnis",
+    "link": "https://onlinemarktplatz.de/297723/ki-fuer-retourenanfragen/",
+    "pageDate": "Thu, 17 Dec 2026 07:30:19 +0000",
+    "publishedAt": "2026-12-17T07:30:19.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b81438250ddfc33f116f8dec",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Widerruf ohne Originalkarton: Wann Händler erstatten müssen",
+    "link": "https://onlinemarktplatz.de/297756/widerruf-ohne-originalkarton/",
+    "pageDate": "Thu, 17 Dec 2026 08:04:19 +0000",
+    "publishedAt": "2026-12-17T08:04:19.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f940a3ccd35972506d431560",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Globale Amazon-Storefront erreicht neun weitere Länder",
+    "link": "https://onlinemarktplatz.de/297860/globale-amazon-storefront/",
+    "pageDate": "Thu, 17 Dec 2026 11:04:52 +0000",
+    "publishedAt": "2026-12-17T11:04:52.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "046b01e231fa57232943c983",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Milliardenstrafe gegen TikTok: EU verlangt Umbau der App",
+    "link": "https://onlinemarktplatz.de/297983/milliardenstrafe-gegen-tiktok/",
+    "pageDate": "Thu, 17 Dec 2026 11:21:47 +0000",
+    "publishedAt": "2026-12-17T11:21:47.000Z",
+    "detectedAt": "2026-12-17T20:35:30.696Z",
+    "deliveredAt": "2026-12-17T20:35:30.696Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "7253d53fe02f187411aadd85",
     "source": "UPS QZ",
     "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
@@ -11055,211 +11268,6 @@
     "publishedAt": "2026-12-04T06:30:04.000Z",
     "detectedAt": "2026-12-04T08:25:07.972Z",
     "deliveredAt": "2026-12-04T08:25:07.972Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b34e15297eac120435ba71e5",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "DeepTech Startup Monitor 2026: Milliarden treffen auf Transferhürden",
-    "link": "https://onlinemarktplatz.de/296280/deeptech-startup-monitor-2026/",
-    "pageDate": "Fri, 04 Dec 2026 07:01:37 +0000",
-    "publishedAt": "2026-12-04T07:01:37.000Z",
-    "detectedAt": "2026-12-04T08:25:07.972Z",
-    "deliveredAt": "2026-12-04T08:25:07.972Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a20c4936a5d6805067f11e23",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Digitale Zahlungsklage: Neuer Zugang für Kanzleien",
-    "link": "https://onlinemarktplatz.de/296947/digitale-zahlungsklage-moeglich/",
-    "pageDate": "Fri, 04 Dec 2026 07:33:49 +0000",
-    "publishedAt": "2026-12-04T07:33:49.000Z",
-    "detectedAt": "2026-12-04T08:25:07.972Z",
-    "deliveredAt": "2026-12-04T08:25:07.972Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3b3a9292f893416380e9580a",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Paketdienstrechnung prüfen: Woher kommen die Zuschläge?",
-    "link": "https://onlinemarktplatz.de/296865/paketdienstrechnung-pruefen-zuschlaege/",
-    "pageDate": "Fri, 04 Dec 2026 08:00:17 +0000",
-    "publishedAt": "2026-12-04T08:00:17.000Z",
-    "detectedAt": "2026-12-04T08:25:07.972Z",
-    "deliveredAt": "2026-12-04T08:25:07.972Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bbbe6ddfae63f2e30835fc9c",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom mit Herz dabei",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-mitarbeitende-mit-herz-im-einsatz-fuer-kinder-in-not",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-04T08:25:07.964Z",
-    "deliveredAt": "2026-12-04T08:25:07.964Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e0a681fb3cf67464531b22f2",
-    "source": "SHEIN Newsroom",
-    "sourceKey": "src-7d01254fcbc3e629",
-    "sourceLabel": "SHEIN",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "New SHEIN User Survey in the U.S. and Europe Highlights SHEIN's Appeal for Fashionable Styles, Product Variety and Quality",
-    "link": "https://www.sheingroup.com/newsroom/beyond-affordable-prices-new-shein-user-survey-in-the-u-s-and-europe-highlights-shein-s-appeal",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-04T08:25:07.962Z",
-    "deliveredAt": "2026-12-04T08:25:07.962Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "98e88c02c7bc9a52107c6689",
-    "source": "Meta QZ",
-    "sourceKey": "e570b06e-f24a-45ea-a7b2-12f32fa2ed1d",
-    "sourceLabel": "Meta QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Meta Announces Quarterly Cash Dividend",
-    "link": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
-    "pageDate": "December 03, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "detectedAt": "2026-12-04T02:23:29.514Z",
-    "deliveredAt": "2026-12-04T02:23:29.514Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a6473b8afd1a1f14143c337a",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Rohit Bhagat Named Executive Chair and CEO of Flipkart Group",
-    "link": "https://corporate.walmart.com/news/2026/12/rohit-bhagat-named-ceo-of-flipkart-group",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-04T02:23:29.504Z",
-    "deliveredAt": "2026-12-04T02:23:29.504Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "988f1b21de4d9f041fda14df",
-    "source": "Kaufland",
-    "sourceKey": "src-824d896356b1a926",
-    "sourceLabel": "Kaufland",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Vom Neustart zur Jahrgangsbesten: Zwei Eisenacher Kaufland-Auszubildende für Spitzenleistungen geehrt",
-    "link": "https://unternehmen.kaufland.de/presse/newsroom/2026/dezember/vom-neustart-zur-jahrgangsbesten-zwei-eisenacher-kaufland-auszubildende-fuer-spitzenleistungen-geehrt",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-04T02:23:29.500Z",
-    "deliveredAt": "2026-12-04T02:23:29.500Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null,
-    "duplicateSources": [
-      "Kaufland Newsroom"
-    ]
-  },
-  {
-    "guid": "1c13fa6ec8aaefe6049d9ef5",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
-    "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-    "pageDate": "Dec. 3, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "detectedAt": "2026-12-04T02:23:29.497Z",
-    "deliveredAt": "2026-12-04T02:23:29.497Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
