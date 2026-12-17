@@ -1,5 +1,114 @@
 [
   {
+    "guid": "38d9a856b9c7cda81d006b2f",
+    "source": "UPS QZ",
+    "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
+    "sourceLabel": "UPS QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "3Q 2026 Historical Financial Info",
+    "link": "https://investors.ups.com/_assets/_17ed76af14bbed5a691b85b32ec77204/ups/db/1111/11043/file/2026+Q3+Historical+Info+for+Website.xlsx",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T23:54:54.643Z",
+    "deliveredAt": "2026-12-17T23:54:54.643Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null,
+    "duplicateSources": []
+  },
+  {
+    "guid": "d1c9bd5cfb6370e578847f42",
+    "source": "UPS QZ",
+    "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
+    "sourceLabel": "UPS QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "3Q 2026 Financial Statements",
+    "link": "https://investors.ups.com/_assets/_17ed76af14bbed5a691b85b32ec77204/ups/db/1111/11042/file/2026+Q3+Financial+Info+for+Website.xlsx",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T23:54:54.643Z",
+    "deliveredAt": "2026-12-17T23:54:54.643Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null,
+    "duplicateSources": []
+  },
+  {
+    "guid": "6db538980d7a3f0cdd254a9b",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon Echo buying guide: Find out which smart display is right for you",
+    "link": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide",
+    "pageDate": "Dec. 17, 2026",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "detectedAt": "2026-12-17T23:54:54.622Z",
+    "deliveredAt": "2026-12-17T23:54:54.622Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e913eed82eb8257fcdbab205",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to watch the ‘Harry Potter’ TV show and films on Prime Video",
+    "link": "https://www.aboutamazon.com/news/entertainment/harry-potter-tv-series-films-audiobooks-prime-video",
+    "pageDate": "Dec. 17, 2026",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "detectedAt": "2026-12-17T23:54:54.621Z",
+    "deliveredAt": "2026-12-17T23:54:54.621Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "44def398556169182b4beeec",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "IT-Sicherheit an Feiertagen: Unis sperren Zugänge zu Netzen",
+    "link": "https://wortfilter.de/it-sicherheit-feiertage-vpn/",
+    "pageDate": "Thu, 17 Dec 2026 21:02:24 +0000",
+    "publishedAt": "2026-12-17T21:02:24.000Z",
+    "detectedAt": "2026-12-17T23:54:54.590Z",
+    "deliveredAt": "2026-12-17T23:54:54.590Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "7668fb4e948b3c4f140e84b5",
     "source": "EcommerceNews",
     "sourceKey": "src-bd7434d76405faf6",
@@ -208,46 +317,6 @@
     "publishedAt": "2026-12-17T11:21:47.000Z",
     "detectedAt": "2026-12-17T20:35:30.696Z",
     "deliveredAt": "2026-12-17T20:35:30.696Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7253d53fe02f187411aadd85",
-    "source": "UPS QZ",
-    "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
-    "sourceLabel": "UPS QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "3Q 2026 Historical Financial Info",
-    "link": "https://investors.ups.com/_assets/_c0eefdc4eaa8552d34ce4ff62925749b/ups/db/1111/11043/file/2026+Q3+Historical+Info+for+Website.xlsx",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-17T16:07:56.975Z",
-    "deliveredAt": "2026-12-17T16:07:56.975Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e12e3a89d61e4bed766224df",
-    "source": "UPS QZ",
-    "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
-    "sourceLabel": "UPS QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "3Q 2026 Financial Statements",
-    "link": "https://investors.ups.com/_assets/_c0eefdc4eaa8552d34ce4ff62925749b/ups/db/1111/11042/file/2026+Q3+Financial+Info+for+Website.xlsx",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-17T16:07:56.975Z",
-    "deliveredAt": "2026-12-17T16:07:56.975Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
@@ -11197,77 +11266,6 @@
     "publishedAt": "2026-12-04T05:00:00.000Z",
     "detectedAt": "2026-12-04T08:25:07.974Z",
     "deliveredAt": "2026-12-04T08:25:07.974Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b184f8685019199706030709",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Vape Handel GmbH insolvent: Komisches Konstrukt",
-    "link": "https://wortfilter.de/vape-handel-liquidation/",
-    "pageDate": "Fri, 04 Dec 2026 05:30:00 +0000",
-    "publishedAt": "2026-12-04T05:30:00.000Z",
-    "detectedAt": "2026-12-04T08:25:07.974Z",
-    "deliveredAt": "2026-12-04T08:25:07.974Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dd1d0f3465135b91b2cb02f0",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Amazon-Verkäufergebühren 2027: Was sich in Europa ändert",
-    "link": "https://onlinemarktplatz.de/297429/amazon-verkaeufergebuehren-2027/",
-    "pageDate": "Fri, 04 Dec 2026 06:01:10 +0000",
-    "publishedAt": "2026-12-04T06:01:10.000Z",
-    "detectedAt": "2026-12-04T08:25:07.972Z",
-    "deliveredAt": "2026-12-04T08:25:07.972Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1219fdac592d483dde2baee5",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "eKomi-Bewertungen prüfen: Wie viel ist das Siegel wert?",
-    "link": "https://onlinemarktplatz.de/297455/ekomi-bewertungen-pruefen/",
-    "pageDate": "Fri, 04 Dec 2026 06:30:04 +0000",
-    "publishedAt": "2026-12-04T06:30:04.000Z",
-    "detectedAt": "2026-12-04T08:25:07.972Z",
-    "deliveredAt": "2026-12-04T08:25:07.972Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
