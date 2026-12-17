@@ -1,9 +1,275 @@
 [
   {
-    "guid": "6b3abd847367862442506e73",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
+    "guid": "67d49cc3ea96b17a2b7ba22a",
+    "source": "Mittelstand Digital",
+    "sourceKey": "src-3fbff5b0f3b52fe1",
+    "sourceLabel": "Mittelstand Digital",
+    "groups": [
+      "Institute"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Infoblatt: KI-gestützte Datenanalyse im Backstore",
+    "link": "https://digitalzentrumhandel.de/author/florian-daiber/",
+    "pageDate": "17.12.2026",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.685Z",
+    "deliveredAt": "2026-12-17T09:48:41.685Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d8335a20033f368e88a3d58e",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Auftragsbestand im Verarbeitenden Gewerbe im Oktober 2026: +0,4 % zum Vormonat",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html",
+    "pageDate": "Thu, 17 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.681Z",
+    "deliveredAt": "2026-12-17T09:48:41.681Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ea627e45852f7bc48a88ef83",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Schweinebestand und Zahl der Betriebe sinkt im Jahr 2026 weiter",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_443_413.html",
+    "pageDate": "Thu, 17 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.681Z",
+    "deliveredAt": "2026-12-17T09:48:41.681Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ea4ee3015bba6259b84ccc6b",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "6,4 Millionen Pflegebedürftige zum Jahresende 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html",
+    "pageDate": "Thu, 17 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.681Z",
+    "deliveredAt": "2026-12-17T09:48:41.681Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "554b6f1c1ca3e66761b2e477",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "30 % Frauenanteil in der Professorenschaft 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_442_213.html",
+    "pageDate": "Thu, 17 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.681Z",
+    "deliveredAt": "2026-12-17T09:48:41.681Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "947fa12e60fd50a9901ed0d8",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Besuche von Orchesterkonzerten, Theatern und Museen erneut gestiegen",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_445_216.html",
+    "pageDate": "Thu, 17 Dec 2026 10:00:00 +0100",
+    "publishedAt": "2026-12-17T09:00:00.000Z",
+    "detectedAt": "2026-12-17T09:48:41.681Z",
+    "deliveredAt": "2026-12-17T09:48:41.681Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f2600c47b9bf9d5a8fb0924b",
+    "source": "Wettbewerbszentrale",
+    "sourceKey": "src-24a9968f52923b9b",
+    "sourceLabel": "Wettbewerbszentrale",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Events",
+      "KI",
+      "Nachhaltigkeit"
+    ],
+    "priority": 2,
+    "title": "170 statt 415 Euro Prämie: Anmeldung von Fahrzeugen für THG-Quoten ohne Kundenauftrag",
+    "link": "https://www.wettbewerbszentrale.de/170-statt-415-euro-praemie-anmeldung-von-fahrzeugen-fuer-thg-quoten-ohne-kundenauftrag/",
+    "pageDate": "Thu, 17 Dec 2026 06:44:02 +0000",
+    "publishedAt": "2026-12-17T06:44:02.000Z",
+    "detectedAt": "2026-12-17T09:48:41.678Z",
+    "deliveredAt": "2026-12-17T09:48:41.678Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f43a39d370ad85776e85793f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Kein Markenschutz für TASTY: Lobwort fällt beim BPatG durch",
+    "link": "https://wortfilter.de/markenschutz-tasty-bpatg/",
+    "pageDate": "Thu, 17 Dec 2026 06:33:36 +0000",
+    "publishedAt": "2026-12-17T06:33:36.000Z",
+    "detectedAt": "2026-12-17T09:48:41.659Z",
+    "deliveredAt": "2026-12-17T09:48:41.659Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0acac990ff8872d8615fb24c",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon Buy Shipping: 125.134 Dollar Nachbelastung für Händler",
+    "link": "https://wortfilter.de/amazon-buy-shipping-nachbelastungen/",
+    "pageDate": "Thu, 17 Dec 2026 07:36:04 +0000",
+    "publishedAt": "2026-12-17T07:36:04.000Z",
+    "detectedAt": "2026-12-17T09:48:41.659Z",
+    "deliveredAt": "2026-12-17T09:48:41.659Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "112bc147057d89d316bc2d4a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "HikaShop Sicherheitslücke: Bestellung ohne Geld als bezahlt",
+    "link": "https://wortfilter.de/hikashop-sicherheitsluecke/",
+    "pageDate": "Thu, 17 Dec 2026 08:21:27 +0000",
+    "publishedAt": "2026-12-17T08:21:27.000Z",
+    "detectedAt": "2026-12-17T09:48:41.659Z",
+    "deliveredAt": "2026-12-17T09:48:41.659Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1c671073fc3f48fc5b40fc5e",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Deutschlands größte E-Zustellflotte bekommt ein neues Design",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutschlands-groesste-e-zustellflotte-bekommt-ein-neues-design.html",
+    "pageDate": "17.12.2026, 10:00 MEZ POST & PAKET DEUTSCHLAND",
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T09:48:41.659Z",
+    "deliveredAt": "2026-12-17T09:48:41.659Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6e08996642287a6fb68f3a25",
+    "source": "Deloitte",
+    "sourceKey": "src-ee546a6472b48b72",
+    "sourceLabel": "Deloitte",
+    "groups": [
+      "Research"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Trotz hoher Investitionen nur Mittelmaß bei KI",
+    "link": "https://www.deloitte.com/de/de/about/press-room/trotz-hoher-investitionen-nur-mittelmass-bei-ki-.html",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T09:48:41.658Z",
+    "deliveredAt": "2026-12-17T09:48:41.658Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1e87e7458d9ab99287d1828b",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
     "groups": [
       "Sonstiges"
     ],
@@ -13,17 +279,59 @@
     ],
     "priority": 2,
     "title": "Verbraucherzentralen setzen kostenfreie Online-Vorträge zum Altersvorsorgedepot 2027 fort",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-127997",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/verbraucherzentralen-setzen-kostenfreie-onlinevortraege-zum-altersvorsorgedepot-2027-fort-128003",
     "pageDate": "15.12.2026",
     "publishedAt": "2026-12-15T12:00:00.000Z",
-    "detectedAt": "2026-12-17T02:51:44.630Z",
-    "deliveredAt": "2026-12-17T02:51:44.630Z",
+    "detectedAt": "2026-12-17T09:48:41.655Z",
+    "deliveredAt": "2026-12-17T09:48:41.655Z",
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h",
     "duplicateSources": [
-      "Verbraucherzentrale RLP Presse"
+      "Verbraucherzentrale BW Presse"
     ]
+  },
+  {
+    "guid": "721e46ccd0294cb68415a926",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom startet MagentaTV KIDS",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/grosse-unterhaltung-fuer-kleine-zuschauer-telekom-startet-magentatv-kids",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T09:48:41.651Z",
+    "deliveredAt": "2026-12-17T09:48:41.651Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fb0df49fd5ddd198560b9baf",
+    "source": "eco Presse",
+    "sourceKey": "src-b784bc4111de43c5",
+    "sourceLabel": "eco",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "IP-Adressspeicherung: Koalition riskiert Fehlinvestitionen und erneutes juristisches Scheitern",
+    "link": "https://www.eco.de/presse/eco-zur-ip-adressspeicherung-koalition-riskiert-fehlinvestitionen-und-erneutes-juristisches-scheitern/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-17T09:48:41.620Z",
+    "deliveredAt": "2026-12-17T09:48:41.620Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
   },
   {
     "guid": "2b74ae987105dc5ddae991d6",
@@ -10961,317 +11269,6 @@
     "publishedAt": "2026-12-03T08:35:53.000Z",
     "detectedAt": "2026-12-03T11:26:29.654Z",
     "deliveredAt": "2026-12-03T11:26:29.654Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e8574345c966e5c6c31c6af4",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Barrierefreies Wohnen ist Voraussetzung für selbstbestimmte Teilhabe",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/barrierefreies-wohnen-ist-voraussetzung-fuer-selbstbestimmte-teilhabe-127709",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.650Z",
-    "deliveredAt": "2026-12-03T11:26:29.650Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "75b84fda9be1740533a6f82b",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "„d-you“ – Mainzer Diskussionsveranstaltung am 7. Dezember jetzt auch im Livestream",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/dyou-mainzer-diskussionsveranstaltung-am-7-dezember-jetzt-auch-im-livestream-127711",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.650Z",
-    "deliveredAt": "2026-12-03T11:26:29.650Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c4faa432b84c88b4b161bd94",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Neue Multiband-Antenne richtet sich selbst aus",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/stabil-bei-wind-und-waerme-neue-multiband-antenne-richtet-sich-selbst-aus",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-03T11:26:29.644Z",
-    "deliveredAt": "2026-12-03T11:26:29.644Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a6d9ace446255f6f19ca9651",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom kooperiert mit Vanea Defence",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-und-vanea-defence-blenden-ki-unterstuetzt-drohnen",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-03T11:26:29.644Z",
-    "deliveredAt": "2026-12-03T11:26:29.644Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c6264c42737101e41eb4f4af",
-    "source": "GMX Newsroom",
-    "sourceKey": "src-3347cf90b11a7aaa",
-    "sourceLabel": "GMX",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsshopping: Fast jeder Zweite hat online schon schlechte Erfahrungen gemacht",
-    "link": "https://newsroom.gmx.net/2026/12/03/Sicheres-Weihnachtsshopping/",
-    "pageDate": "03.12.2026",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "detectedAt": "2026-12-03T11:26:29.624Z",
-    "deliveredAt": "2026-12-03T11:26:29.624Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2eb21afa90154222f9104fb8",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Wero-Rückblick: November 26",
-    "link": "https://demoshops.de/wero-26-11/",
-    "pageDate": "Wed, 02 Dec 2026 20:00:52 +0000",
-    "publishedAt": "2026-12-02T20:00:52.000Z",
-    "detectedAt": "2026-12-03T08:32:08.466Z",
-    "deliveredAt": "2026-12-03T08:32:08.466Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "26378123298f6cffec68b26e",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Bei Edeka an der Kasse mit Wero bezahlen",
-    "link": "https://demoshops.de/edeka-kasse-wero-bezahlen/",
-    "pageDate": "Wed, 02 Dec 2026 20:53:56 +0000",
-    "publishedAt": "2026-12-02T20:53:56.000Z",
-    "detectedAt": "2026-12-03T08:32:08.466Z",
-    "deliveredAt": "2026-12-03T08:32:08.466Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d9903235376bdc60fa131c8d",
-    "source": "Uber",
-    "sourceKey": "src-9ca710b31d1e337a",
-    "sourceLabel": "Uber",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Events",
-      "Quartalszahlen",
-      "Logistik",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
-    "link": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx",
-    "pageDate": "December 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.464Z",
-    "deliveredAt": "2026-12-03T08:32:08.464Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c9c8b9cee5c068dd14920c45",
-    "source": "Kaufland",
-    "sourceKey": "src-824d896356b1a926",
-    "sourceLabel": "Kaufland",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Zur Pressemitteilung",
-    "link": "https://unternehmen.kaufland.de/presse/newsroom/2026/dezember/proveg-preisstudie-2026-kaufland-ist-spitzenreiter-bei-preisverhaeltnis-und-eigenmarken-auswahl-pflanzlicher-lebensmittel",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-03T08:32:08.458Z",
-    "deliveredAt": "2026-12-03T08:32:08.458Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null,
-    "duplicateSources": [
-      "Kaufland Newsroom"
-    ]
-  },
-  {
-    "guid": "9c18ee2e47a15cec154227a3",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "‘Campus Drivers’ renewed for Season 2: Everything to know and how to watch Season 1 on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/campus-drivers-prime-video",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.457Z",
-    "deliveredAt": "2026-12-03T08:32:08.457Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "7cee189a68ae8740f60c6cec",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon's water conservation and replenishment efforts around the world",
-    "link": "https://www.aboutamazon.com/news/sustainability/amazon-water-conservation-replenishment-sustainability",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.457Z",
-    "deliveredAt": "2026-12-03T08:32:08.457Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "bdc477f09c2c4f2d827ffe0c",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon's Thank My Driver feature: How it works and how you can show appreciation all year long",
-    "link": "https://www.aboutamazon.com/news/transportation/thank-my-driver-amazon-delivery",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.457Z",
-    "deliveredAt": "2026-12-03T08:32:08.457Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c3e5e20959fcc7680028d5e1",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
-    "link": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.457Z",
-    "deliveredAt": "2026-12-03T08:32:08.457Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a9fec97ac2ea461c53601514",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
-    "link": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-    "pageDate": "Dec. 2, 2026",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "detectedAt": "2026-12-03T08:32:08.457Z",
-    "deliveredAt": "2026-12-03T08:32:08.457Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
