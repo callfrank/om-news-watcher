@@ -1,5 +1,15 @@
 {
   "sentGuids": [
+    "39d88e87d3fcf9304d87dde9",
+    "931fba95c0577daa1428dab0",
+    "c837a146c3fc145080e2ef27",
+    "50ea4ca6b16dc41fd73bad59",
+    "ac78557f9a30369a714e17ca",
+    "ee337179b9c9c9f860f64390",
+    "548d4bc5657c7f0868313e56",
+    "5a98fa394bf4a82e9f72d93a",
+    "f007e39663791c2afdf3f013",
+    "f4827c4b119a5c27760bb138",
     "3cac2471c26e65eaff8f3fdb",
     "9307361b6b29f4c849e7e3cc",
     "8adb286793347d650426cf6f",
@@ -3332,9 +3342,26 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastSlot": "2026-12-18-12",
-  "lastSentAt": "2026-12-18T09:33:40.672Z",
+  "lastSlot": "2026-12-18-17",
+  "lastSentAt": "2026-12-18T16:58:17.444Z",
   "handledGuids": [
+    "39d88e87d3fcf9304d87dde9",
+    "931fba95c0577daa1428dab0",
+    "c837a146c3fc145080e2ef27",
+    "50ea4ca6b16dc41fd73bad59",
+    "ac78557f9a30369a714e17ca",
+    "ee337179b9c9c9f860f64390",
+    "548d4bc5657c7f0868313e56",
+    "5a98fa394bf4a82e9f72d93a",
+    "f007e39663791c2afdf3f013",
+    "f4827c4b119a5c27760bb138",
+    "2d85dec98a3f59760347b06d",
+    "8f2198eb2d8759468fbc5089",
+    "80d0752df5d09c07a7632f86",
+    "10cfe02dd94d6b4986491e20",
+    "c2a48d4fb5c49e89135dfcbe",
+    "be4680b045a31aa6162fd3e3",
+    "2d3058ee520fbded1559348c",
     "3cac2471c26e65eaff8f3fdb",
     "9307361b6b29f4c849e7e3cc",
     "8adb286793347d650426cf6f",
@@ -8186,12 +8213,12 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastEvaluatedAt": "2026-12-18T11:08:37.685Z",
+  "lastEvaluatedAt": "2026-12-18T16:58:17.444Z",
   "lastFilterSummary": {
-    "readerSeen": 0,
+    "readerSeen": 7,
     "historical": 0,
     "lowPriority": 0,
     "quality": 0
   },
-  "lastSentCount": 13
+  "lastSentCount": 10
 }
