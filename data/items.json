@@ -1,5 +1,72 @@
 [
   {
+    "guid": "935b9be5fe0f17b15d0207b0",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to get Amazon gifts delivered through Christmas Eve",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-holiday-delivery",
+    "pageDate": "Dec. 17, 2026",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "detectedAt": "2026-12-18T05:21:17.102Z",
+    "deliveredAt": "2026-12-18T05:21:17.102Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "eb5d4861dfa233288dd87eaa",
+    "source": "Nielseniq",
+    "sourceKey": "src-3b4d077cfd190cbb",
+    "sourceLabel": "Nielseniq",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "​​​Consumer confidence unchanged at -22 in December",
+    "link": "https://nielseniq.com/global/en/news-center/2026/consumer-confidence-unchanged-at-22-in-december/",
+    "pageDate": "18.12.2026",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "detectedAt": "2026-12-18T05:21:17.097Z",
+    "deliveredAt": "2026-12-18T05:21:17.097Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c3d61ae34fc104ef285c55b4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Inflation Euroraum sinkt auf 3,7 % – Energie bleibt Treiber",
+    "link": "https://wortfilter.de/inflation-euroraum-november-2026/",
+    "pageDate": "Fri, 18 Dec 2026 05:00:00 +0000",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "detectedAt": "2026-12-18T05:21:17.060Z",
+    "deliveredAt": "2026-12-18T05:21:17.060Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "38d9a856b9c7cda81d006b2f",
     "source": "UPS QZ",
     "sourceKey": "74ead7ab-7531-43f4-8820-4b1a67a6fe3f",
@@ -11200,72 +11267,6 @@
     "publishedAt": "2026-12-04T08:00:00.000Z",
     "detectedAt": "2026-12-04T08:25:07.997Z",
     "deliveredAt": "2026-12-04T08:25:07.997Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e5e46a416ef5c3abcfffbf8",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "The AI opportunity for Europe",
-    "link": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-    "pageDate": "4 December 2026",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "detectedAt": "2026-12-04T08:25:07.978Z",
-    "deliveredAt": "2026-12-04T08:25:07.978Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "ed011567a08eaa8fd5b99b46",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Realitätscheck: eBay Praktiken 2026",
-    "link": "https://wortfilter.de/ebay-praktiken-2026-realitaetscheck/",
-    "pageDate": "Fri, 04 Dec 2026 04:30:00 +0000",
-    "publishedAt": "2026-12-04T04:30:00.000Z",
-    "detectedAt": "2026-12-04T08:25:07.974Z",
-    "deliveredAt": "2026-12-04T08:25:07.974Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3de8d3f94d64d176b553555e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Fake-Daten für Hacker: 600 Millionen Köder gegen Datenklau",
-    "link": "https://wortfilter.de/fake-daten-fuer-hacker/",
-    "pageDate": "Fri, 04 Dec 2026 05:00:00 +0000",
-    "publishedAt": "2026-12-04T05:00:00.000Z",
-    "detectedAt": "2026-12-04T08:25:07.974Z",
-    "deliveredAt": "2026-12-04T08:25:07.974Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
