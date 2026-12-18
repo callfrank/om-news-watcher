@@ -1,5 +1,167 @@
 [
   {
+    "guid": "2d85dec98a3f59760347b06d",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "ARD, ZDF und Deutschlandradio dürfen gemeinsames Technikunternehmen für den Streamingbereich gründen",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_18_2026_StreamingOS.html?nn=52004",
+    "pageDate": "18.12.2026",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "detectedAt": "2026-12-18T11:40:21.162Z",
+    "deliveredAt": "2026-12-18T11:40:21.162Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8f2198eb2d8759468fbc5089",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Afterbuy-Ausfall unterbricht Bestellimport und Bestandsabgleich",
+    "link": "https://onlinemarktplatz.de/298040/afterbuy-ausfall-2026/",
+    "pageDate": "Fri, 18 Dec 2026 06:57:24 +0000",
+    "publishedAt": "2026-12-18T06:57:24.000Z",
+    "detectedAt": "2026-12-18T11:40:21.128Z",
+    "deliveredAt": "2026-12-18T11:40:21.128Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "80d0752df5d09c07a7632f86",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Shoprecht 2026: Was sich für Onlinehändler geändert hat",
+    "link": "https://onlinemarktplatz.de/297005/shoprecht-2026/",
+    "pageDate": "Fri, 18 Dec 2026 07:31:29 +0000",
+    "publishedAt": "2026-12-18T07:31:29.000Z",
+    "detectedAt": "2026-12-18T11:40:21.128Z",
+    "deliveredAt": "2026-12-18T11:40:21.128Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "10cfe02dd94d6b4986491e20",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "ZUGFeRD bei Amazon: Händler-Upload für eigene E-Rechnungen",
+    "link": "https://onlinemarktplatz.de/297883/zugferd-bei-amazon-haendler-upload/",
+    "pageDate": "Fri, 18 Dec 2026 08:03:15 +0000",
+    "publishedAt": "2026-12-18T08:03:15.000Z",
+    "detectedAt": "2026-12-18T11:40:21.128Z",
+    "deliveredAt": "2026-12-18T11:40:21.128Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c2a48d4fb5c49e89135dfcbe",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "KI sucht Weihnachtsgeschenke: Drei Wunschzettel, je 35 Euro",
+    "link": "https://onlinemarktplatz.de/296763/ki-sucht-weihnachtsgeschenke/",
+    "pageDate": "Fri, 18 Dec 2026 08:35:52 +0000",
+    "publishedAt": "2026-12-18T08:35:52.000Z",
+    "detectedAt": "2026-12-18T11:40:21.128Z",
+    "deliveredAt": "2026-12-18T11:40:21.128Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "be4680b045a31aa6162fd3e3",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Podcast: Produktsuche 2027 – Was eBay-Händler für KI prüfen sollten",
+    "link": "https://onlinemarktplatz.de/297917/produktsuche-2027-ebay-podcast/",
+    "pageDate": "Fri, 18 Dec 2026 11:05:00 +0000",
+    "publishedAt": "2026-12-18T11:05:00.000Z",
+    "detectedAt": "2026-12-18T11:40:21.128Z",
+    "deliveredAt": "2026-12-18T11:40:21.128Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2d3058ee520fbded1559348c",
+    "source": "eco Presse",
+    "sourceKey": "src-b784bc4111de43c5",
+    "sourceLabel": "eco",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Jahresrückblick 2026: Deutschland braucht bessere Bedingungen für digitale Wertschöpfung",
+    "link": "https://www.eco.de/presse/eco-jahresrueckblick-2026-deutschland-braucht-bessere-bedingungen-fuer-digitale-wertschoepfung/",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-18T11:40:21.061Z",
+    "deliveredAt": "2026-12-18T11:40:21.061Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "3cac2471c26e65eaff8f3fdb",
     "source": "Nielseniq",
     "sourceKey": "src-3b4d077cfd190cbb",
@@ -11120,160 +11282,5 @@
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "14baba765f99989e052f4279",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How Amazon cools data centers without water 90% of the year",
-    "link": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water",
-    "pageDate": "Dec. 4, 2026",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.415Z",
-    "deliveredAt": "2026-12-04T17:28:15.415Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "034cf7b836cb3d29999fda9a",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
-    "link": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency",
-    "pageDate": "Dec. 4, 2026",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.415Z",
-    "deliveredAt": "2026-12-04T17:28:15.415Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0efc11e1187115f2c9fc9a1f",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Europe’s quiet tech champions",
-    "link": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
-    "pageDate": "4 December 2026",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.389Z",
-    "deliveredAt": "2026-12-04T17:28:15.389Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b868a7a0e5d850598caa724b",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": ", Bonn, 04.12.2026 Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland Am 6. Dezember 2025 ist das Gesetz zur Umsetzung der europäischen NIS-2-Richtlinie in Kraft getreten. Das BSI nimmt seither als Aufsichtsbehörde für NIS-2-betroffene Einrichtungen sowie als CISO für die Bundesverwaltung eine Schlüsselposition ein.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
-    "pageDate": "04.12.2026",
-    "publishedAt": "2026-12-04T12:00:00.000Z",
-    "detectedAt": "2026-12-04T17:28:15.387Z",
-    "deliveredAt": "2026-12-04T17:28:15.387Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7111e8aeaf89cbcd3b411333",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Safety Gate KW48: 6 gefährliche Produkte weiter im Handel",
-    "link": "https://wortfilter.de/safety-gate-kw-48-2026/",
-    "pageDate": "Fri, 04 Dec 2026 09:05:24 +0000",
-    "publishedAt": "2026-12-04T09:05:24.000Z",
-    "detectedAt": "2026-12-04T17:28:15.386Z",
-    "deliveredAt": "2026-12-04T17:28:15.386Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d4dfdb9099096d90aeb470ef",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Heimlicher Mitschnitt: Zu genaues Protokoll kostet den Job",
-    "link": "https://wortfilter.de/heimlicher-mitschnitt-kuendigung/",
-    "pageDate": "Fri, 04 Dec 2026 11:23:07 +0000",
-    "publishedAt": "2026-12-04T11:23:07.000Z",
-    "detectedAt": "2026-12-04T17:28:15.386Z",
-    "deliveredAt": "2026-12-04T17:28:15.386Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "62008742ef6e28ba71b01da9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "AUPROTEC Insolvenz: eBay-Riese mit 772.850 Bewertungen",
-    "link": "https://wortfilter.de/auprotec-insolvenz/",
-    "pageDate": "Fri, 04 Dec 2026 11:58:04 +0000",
-    "publishedAt": "2026-12-04T11:58:04.000Z",
-    "detectedAt": "2026-12-04T17:28:15.386Z",
-    "deliveredAt": "2026-12-04T17:28:15.386Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
   }
 ]
