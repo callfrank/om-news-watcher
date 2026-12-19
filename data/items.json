@@ -1,5 +1,51 @@
 [
   {
+    "guid": "3e50cabcf9375f85af274705",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "eBay hat eBay AutoPay eingeführt",
+    "link": "https://wortfilter.de/ebay-autopay/",
+    "pageDate": "Sat, 19 Dec 2026 11:48:41 +0000",
+    "publishedAt": "2026-12-19T11:48:41.000Z",
+    "detectedAt": "2026-12-19T15:55:26.449Z",
+    "deliveredAt": "2026-12-19T15:55:26.449Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "09656b96afd54b48a45f2717",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Händlerbund Datenleck wird aktiv mit CleverReach-Phishing-Mail ausgenutzt",
+    "link": "https://wortfilter.de/haendlerbund-datenleck-phishing/",
+    "pageDate": "Sat, 19 Dec 2026 13:41:33 +0000",
+    "publishedAt": "2026-12-19T13:41:33.000Z",
+    "detectedAt": "2026-12-19T15:55:26.449Z",
+    "deliveredAt": "2026-12-19T15:55:26.449Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "be59a68b11a52d6583a16d67",
     "source": "ECB",
     "sourceKey": "src-f132ccda6cdbce0d",
@@ -11229,52 +11275,6 @@
     "link": "https://wortfilter.de/qr-code-betrug-vinted/",
     "pageDate": "Sun, 06 Dec 2026 16:24:16 +0000",
     "publishedAt": "2026-12-06T16:24:16.000Z",
-    "detectedAt": "2026-12-06T21:31:51.419Z",
-    "deliveredAt": "2026-12-06T21:31:51.419Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0570ab4f8f1fc429b5a2dd18",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "KI-Spielzeug eBay: Verbot weltweit, auch auf ebay.de",
-    "link": "https://wortfilter.de/ki-spielzeug-ebay/",
-    "pageDate": "Sun, 06 Dec 2026 17:17:11 +0000",
-    "publishedAt": "2026-12-06T17:17:11.000Z",
-    "detectedAt": "2026-12-06T21:31:51.419Z",
-    "deliveredAt": "2026-12-06T21:31:51.419Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5b8d044f6711cac4f80648f9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Google KI-Modus: Live-Lesen von JSON-LD ist ein Mythos",
-    "link": "https://wortfilter.de/google-ki-modus-json-ld/",
-    "pageDate": "Sun, 06 Dec 2026 17:22:28 +0000",
-    "publishedAt": "2026-12-06T17:22:28.000Z",
     "detectedAt": "2026-12-06T21:31:51.419Z",
     "deliveredAt": "2026-12-06T21:31:51.419Z",
     "recovered": false,
