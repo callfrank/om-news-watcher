@@ -1,5 +1,28 @@
 [
   {
+    "guid": "627095fc867828a8a6d84984",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "mydealz Hack: Angreifer zwölf Tage unbemerkt in den Systemen",
+    "link": "https://wortfilter.de/mydealz-hack/",
+    "pageDate": "Sat, 19 Dec 2026 00:45:46 +0000",
+    "publishedAt": "2026-12-19T00:45:46.000Z",
+    "detectedAt": "2026-12-19T05:46:03.279Z",
+    "deliveredAt": "2026-12-19T05:46:03.279Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "02539824fa5fbf26ade942d1",
     "source": "Ebayinc",
     "sourceKey": "src-15b135037542f2c3",
@@ -11256,28 +11279,6 @@
     "publishedAt": "2026-12-05T21:17:09.000Z",
     "detectedAt": "2026-12-05T22:52:40.219Z",
     "deliveredAt": "2026-12-05T22:52:40.219Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "026f587a36971c2c6ac59290",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Icecat sues OpenAI over use of ecommerce product data",
-    "link": "https://ecommercenews.eu/icecat-sues-openai-over-use-of-ecommerce-product-data/",
-    "pageDate": "Sat, 05 Dec 2026 14:34:27 +0000",
-    "publishedAt": "2026-12-05T14:34:27.000Z",
-    "detectedAt": "2026-12-05T16:38:29.404Z",
-    "deliveredAt": "2026-12-05T16:38:29.404Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
