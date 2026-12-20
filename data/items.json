@@ -1,5 +1,140 @@
 [
   {
+    "guid": "7bfc6f4caea7f407eeae37e5",
+    "source": "WERO News",
+    "sourceKey": "src-2a68fce167742775",
+    "sourceLabel": "WERO News",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Wero in kleinen Shops: Beispiel GlobenShop",
+    "link": "https://demoshops.de/wero-globenshop/",
+    "pageDate": "Sun, 20 Dec 2026 08:42:51 +0000",
+    "publishedAt": "2026-12-20T08:42:51.000Z",
+    "detectedAt": "2026-12-20T14:33:50.272Z",
+    "deliveredAt": "2026-12-20T14:33:50.272Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "431f198e0e5b2b1da18477ca",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Aktuelle HDE-Unternehmensumfrage vor viertem Advent: Weihnachtsgeschäft bleibt schwach – Mehr als 70 Prozent der Händler unzufrieden",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15484-aktuelle-hde-unternehmensumfrage-vor-viertem-advent-weihnachtsgeschaeft-bleibt-schwach-mehr-als-70-prozent-der-haendler-unzufrieden",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-20T14:33:50.237Z",
+    "deliveredAt": "2026-12-20T14:33:50.237Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "16698793171ecbde1ee5218b",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Temu Maßnahmenplan: China zahlt, Amazon und eBay nicht",
+    "link": "https://wortfilter.de/temu-massnahmenplan/",
+    "pageDate": "Sun, 20 Dec 2026 10:28:38 +0000",
+    "publishedAt": "2026-12-20T10:28:38.000Z",
+    "detectedAt": "2026-12-20T14:33:50.236Z",
+    "deliveredAt": "2026-12-20T14:33:50.236Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "aae6a46ea5247700dedff4fe",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "WordPress-Plugin prüfen: 10 Tests, die Wordfence empfiehlt",
+    "link": "https://wortfilter.de/wordpress-plugin-pruefen/",
+    "pageDate": "Sun, 20 Dec 2026 11:39:00 +0000",
+    "publishedAt": "2026-12-20T11:39:00.000Z",
+    "detectedAt": "2026-12-20T14:33:50.236Z",
+    "deliveredAt": "2026-12-20T14:33:50.236Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4f21b59ecbdc3ec13cd82e53",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Hugendubel Cyberangriff: Zweiter Angriff binnen eines Monats",
+    "link": "https://wortfilter.de/hugendubel-cyberangriff/",
+    "pageDate": "Sun, 20 Dec 2026 13:55:07 +0000",
+    "publishedAt": "2026-12-20T13:55:07.000Z",
+    "detectedAt": "2026-12-20T14:33:50.236Z",
+    "deliveredAt": "2026-12-20T14:33:50.236Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8aca08dc4b6c760b314bbad1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Händler unzufrieden: Weihnachtsgeschäft 2026 bleibt schwach",
+    "link": "https://wortfilter.de/weihnachtsgeschaeft-2026-haendler-unzufrieden/",
+    "pageDate": "Sun, 20 Dec 2026 14:07:27 +0000",
+    "publishedAt": "2026-12-20T14:07:27.000Z",
+    "detectedAt": "2026-12-20T14:33:50.236Z",
+    "deliveredAt": "2026-12-20T14:33:50.236Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "a89470ea1d69ae09c1d7501f",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11146,138 +11281,6 @@
     "publishedAt": "2026-12-07T12:00:00.000Z",
     "detectedAt": "2026-12-07T13:22:59.202Z",
     "deliveredAt": "2026-12-07T13:22:59.202Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a367e334c27e5de7d833639e",
-    "source": "Verbraucherzentrale Hamburg Presse",
-    "sourceKey": "src-17979740ef54054e",
-    "sourceLabel": "Verbraucherzentrale Hamburg",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Gefährliche Dämpfe aus dem Raclette-Pfännchen",
-    "link": "https://www.vzhh.de/presse/gefaehrliche-daempfe-aus-dem-raclette-pfaennchen",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-07T13:22:59.201Z",
-    "deliveredAt": "2026-12-07T13:22:59.201Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bc814457c5925a375239163e",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Netzetag 2026: Mehr Netz, mehr KI, mehr Zukunft",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-stemmt-zwei-drittel-des-glasfaserausbaus-in-deutschland",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-07T13:22:59.195Z",
-    "deliveredAt": "2026-12-07T13:22:59.195Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "24ce4f658f34958d7cefc1b5",
-    "source": "JD Corporate News",
-    "sourceKey": "src-9261fd3fa3c1f896",
-    "sourceLabel": "JD",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "JD.com Launches JoyAI Beta: A Personal AI Agent That Turns Everyday Requests into Action",
-    "link": "https://jdcorporateblog.com/jd-com-launches-joyai-beta-a-personal-ai-agent-that-turns-everyday-requests-into-action/",
-    "pageDate": "Dec 7, 2026",
-    "publishedAt": "2026-12-07T00:00:00.000Z",
-    "detectedAt": "2026-12-07T13:22:59.170Z",
-    "deliveredAt": "2026-12-07T13:22:59.170Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "08d9bfb7964ce8cf3692687a",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "CSAM: eco fordert Kinderschutz ohne Pflicht zur Überwachung privater Kommunikation",
-    "link": "https://www.eco.de/presse/vor-grosser-eu-entscheidung-zur-csam-verordnung-eco-fordert-kinderschutz-ohne-pflicht-zur-ueberwachung-privater-kommunikation/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-07T13:22:59.138Z",
-    "deliveredAt": "2026-12-07T13:22:59.138Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "abf32d1786e5e863c701fbf9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Digitaler Euro Annahmepflicht: EU erwägt Schonfrist für Händler",
-    "link": "https://wortfilter.de/digitaler-euro-annahmepflicht-haendler/",
-    "pageDate": "Sun, 06 Dec 2026 22:13:24 +0000",
-    "publishedAt": "2026-12-06T22:13:24.000Z",
-    "detectedAt": "2026-12-07T02:55:01.775Z",
-    "deliveredAt": "2026-12-07T02:55:01.775Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "75250b9f401ae4bcd418764d",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgeschäft 2026: Nur jeder sechste Händler zufrieden",
-    "link": "https://wortfilter.de/haendler-im-weihnachtsgeschaeft-2026/",
-    "pageDate": "Sun, 06 Dec 2026 22:19:02 +0000",
-    "publishedAt": "2026-12-06T22:19:02.000Z",
-    "detectedAt": "2026-12-07T02:55:01.775Z",
-    "deliveredAt": "2026-12-07T02:55:01.775Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
