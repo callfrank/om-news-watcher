@@ -1,5 +1,28 @@
 [
   {
+    "guid": "3814acea30c30dab25643e3f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Quelle Onlineshop schließt: Am 21. Dezember geht das Licht aus",
+    "link": "https://wortfilter.de/quelle-onlineshop-schliessung/",
+    "pageDate": "Sun, 20 Dec 2026 17:48:10 +0000",
+    "publishedAt": "2026-12-20T17:48:10.000Z",
+    "detectedAt": "2026-12-20T18:53:25.056Z",
+    "deliveredAt": "2026-12-20T18:53:25.056Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "7bfc6f4caea7f407eeae37e5",
     "source": "WERO News",
     "sourceKey": "src-2a68fce167742775",
@@ -11259,28 +11282,6 @@
     "publishedAt": "2026-12-07T10:24:56.000Z",
     "detectedAt": "2026-12-07T13:22:59.206Z",
     "deliveredAt": "2026-12-07T13:22:59.206Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d21f30363c76188d31d96ee6",
-    "source": "Verbraucherzentrale RLP Presse",
-    "sourceKey": "src-60410208ae6b15b3",
-    "sourceLabel": "Verbraucherzentrale RLP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Vorräte richtig lagern – gut vorbereitet für alle Fälle",
-    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/vorraete-richtig-lagern-gut-vorbereitet-fuer-alle-faelle-127778",
-    "pageDate": "07.12.2026",
-    "publishedAt": "2026-12-07T12:00:00.000Z",
-    "detectedAt": "2026-12-07T13:22:59.202Z",
-    "deliveredAt": "2026-12-07T13:22:59.202Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
