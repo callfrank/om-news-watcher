@@ -1,5 +1,8 @@
 {
   "sentGuids": [
+    "6c64e33307abdc7cf18e6876",
+    "6691682803b3753629cad415",
+    "a89470ea1d69ae09c1d7501f",
     "09656b96afd54b48a45f2717",
     "3e50cabcf9375f85af274705",
     "1e3c39182d78a54cf94c0a25",
@@ -3360,9 +3363,12 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastSlot": "2026-12-20-07",
-  "lastSentAt": "2026-12-19T15:56:10.679Z",
+  "lastSlot": "2026-12-20-09",
+  "lastSentAt": "2026-12-20T08:10:20.957Z",
   "handledGuids": [
+    "6c64e33307abdc7cf18e6876",
+    "6691682803b3753629cad415",
+    "a89470ea1d69ae09c1d7501f",
     "09656b96afd54b48a45f2717",
     "3e50cabcf9375f85af274705",
     "1e3c39182d78a54cf94c0a25",
@@ -8249,12 +8255,12 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastEvaluatedAt": "2026-12-20T06:03:39.886Z",
+  "lastEvaluatedAt": "2026-12-20T08:10:20.957Z",
   "lastFilterSummary": {
     "readerSeen": 0,
     "historical": 0,
     "lowPriority": 0,
     "quality": 0
   },
-  "lastSentCount": 2
+  "lastSentCount": 3
 }
