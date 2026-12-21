@@ -1,5 +1,25 @@
 [
   {
+    "guid": "51031cb5ce42ce986b03bb25",
+    "source": "Amazon Seller Events",
+    "sourceKey": "src-4a1336d19ad6bee0",
+    "sourceLabel": "Amazon Seller",
+    "groups": [
+      "Events"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Vilnius, Lithuania Dec 22, 2026 Seller Fest Lietuva 2026",
+    "link": "https://amzsummits.com/events/seller-fest-lietuva-2026/",
+    "pageDate": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "detectedAt": "2026-12-21T01:35:26.847Z",
+    "deliveredAt": "2026-12-21T01:35:26.847Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
     "guid": "843d89263314a546bca49591",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11256,30 +11276,6 @@
     "publishedAt": "2026-12-07T10:25:18.000Z",
     "detectedAt": "2026-12-07T13:22:59.208Z",
     "deliveredAt": "2026-12-07T13:22:59.208Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8b199a50dd1b604605761e4f",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Zahlungsauthentifizierung in Europa: Ravelin zeigt Checkout-Hürden",
-    "link": "https://onlinemarktplatz.de/296365/zahlungsauthentifizierung-in-europa/",
-    "pageDate": "Mon, 07 Dec 2026 07:01:39 +0000",
-    "publishedAt": "2026-12-07T07:01:39.000Z",
-    "detectedAt": "2026-12-07T13:22:59.206Z",
-    "deliveredAt": "2026-12-07T13:22:59.206Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
