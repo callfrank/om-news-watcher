@@ -1,5 +1,138 @@
 [
   {
+    "guid": "7f3ac3f5a567c24fc890a078",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Wreaths Across America",
+    "link": "https://corporate.walmart.com/news/2026/12/wreaths-across-america",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-21T17:55:41.499Z",
+    "deliveredAt": "2026-12-21T17:55:41.499Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c0b22c5eabc064557d20a567",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon and Instinct partner to make agentic shopping easier",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+    "pageDate": "Dec. 21, 2026",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "detectedAt": "2026-12-21T17:55:41.493Z",
+    "deliveredAt": "2026-12-21T17:55:41.493Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "1cebd8e8748e95a90dc79b51",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+    "link": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai",
+    "pageDate": "Dec. 21, 2026",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "detectedAt": "2026-12-21T17:55:41.493Z",
+    "deliveredAt": "2026-12-21T17:55:41.493Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5fb30785a33b89698382e360",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "ECB updates macroprudential policy strategy",
+    "link": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "pageDate": "21 December 2026",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "detectedAt": "2026-12-21T17:55:41.467Z",
+    "deliveredAt": "2026-12-21T17:55:41.467Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "6032c9431923e7841ba023b3",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI-Nutzung in Unternehmen: Kleine EU-Betriebe im Rückstand",
+    "link": "https://wortfilter.de/ki-nutzung-in-unternehmen-eu-kmu/",
+    "pageDate": "Mon, 21 Dec 2026 12:05:50 +0000",
+    "publishedAt": "2026-12-21T12:05:50.000Z",
+    "detectedAt": "2026-12-21T17:55:41.464Z",
+    "deliveredAt": "2026-12-21T17:55:41.464Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0fec56bcc2e75144d0b3fa5c",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Gigabit Region Stuttgart: Telekom ist Motor für den Glasfaserausbau",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/gigabit-region-stuttgart-telekom-ist-motor-fuer-den-glasfaserausbau",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-21T17:55:41.455Z",
+    "deliveredAt": "2026-12-21T17:55:41.455Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "7b19ef848aab7883696ff01e",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11146,139 +11279,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-08T14:25:13.507Z",
     "deliveredAt": "2026-12-08T14:25:13.507Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9ee07c386b74a9c1d9848439",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Volle Flexibilität mit der Tarifinnovation MagentaTV Smart+",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/volle-flexibilitaet-mit-der-tarifinnovation-magentatv-smart",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T14:25:13.507Z",
-    "deliveredAt": "2026-12-08T14:25:13.507Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5e29ccfc5416adfb8a19ceae",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "eco zu AfD-Plänen in Sachsen-Anhalt",
-    "link": "https://www.eco.de/presse/eco-zu-afd-plaenen-in-sachsen-anhalt-das-internet-endet-nicht-an-der-landesgrenze/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T14:25:13.474Z",
-    "deliveredAt": "2026-12-08T14:25:13.474Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "33a232a6281c8e554412bf83",
-    "source": "Handelskraft",
-    "sourceKey": "src-6c1c923af06aedde",
-    "sourceLabel": "Handelskraft",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Das kann euer Content-Management-System: Beispiele und Use-Cases aus der Praxis",
-    "link": "https://www.handelskraft.de/content-management-system-beispiele/",
-    "pageDate": "Mon, 07 Dec 2026 08:07:47 +0000",
-    "publishedAt": "2026-12-07T08:07:47.000Z",
-    "detectedAt": "2026-12-08T03:13:16.413Z",
-    "deliveredAt": "2026-12-08T03:13:16.413Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "800489c69caa5c847f993af5",
-    "source": "Uber",
-    "sourceKey": "src-9ca710b31d1e337a",
-    "sourceLabel": "Uber",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Events",
-      "Quartalszahlen",
-      "Logistik",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Uber Eats and Leap Partner to Bring Exclusive Access to More than 20 Premium Fashion, Accessories, and Lifestyle Brands to On-Demand Delivery",
-    "link": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Eats-and-Leap-Partner-to-Bring-Exclusive-Access-to-More-than-20-Premium-Fashion-Accessories-and-Lifestyle-Brands-to-On-Demand-Delivery/default.aspx",
-    "pageDate": "December 7, 2026",
-    "publishedAt": "2026-12-07T00:00:00.000Z",
-    "detectedAt": "2026-12-08T03:13:16.411Z",
-    "deliveredAt": "2026-12-08T03:13:16.411Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a955c155c34ecbb94f29c1c3",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "The Holiday Toy Trends Walmart’s Merchants Love",
-    "link": "https://corporate.walmart.com/news/2026/12/Holiday-Top-Toys",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T03:13:16.408Z",
-    "deliveredAt": "2026-12-08T03:13:16.408Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "33816cf102d39ccb26020457",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch the teaser trailer for 'Road House 2' starring Jake Gyllenhaal, coming to Prime Video March 31, 2027",
-    "link": "https://www.aboutamazon.com/news/entertainment/road-house-jake-gyllenhaal-prime-video",
-    "pageDate": "Dec. 7, 2026",
-    "publishedAt": "2026-12-07T00:00:00.000Z",
-    "detectedAt": "2026-12-08T03:13:16.403Z",
-    "deliveredAt": "2026-12-08T03:13:16.403Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
