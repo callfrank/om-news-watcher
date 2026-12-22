@@ -1,5 +1,186 @@
 [
   {
+    "guid": "4c4aafd110bbfb089d298635",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "1 459 Babys werden im Schnitt an Heiligabend geboren",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_52_p002.html",
+    "pageDate": "Tue, 22 Dec 2026 00:00:00 +0100",
+    "publishedAt": "2026-12-21T23:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.181Z",
+    "deliveredAt": "2026-12-22T07:04:41.181Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "be2fefe299f110794b45bf29",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
+    "pageDate": "Tue, 22 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.181Z",
+    "deliveredAt": "2026-12-22T07:04:41.181Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a38a6a3fac5a678cc59cdb34",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Öffentliche Schulden im 3. Quartal 2026 um 1,9 % höher als im Vorquartal",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html",
+    "pageDate": "Tue, 22 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.180Z",
+    "deliveredAt": "2026-12-22T07:04:41.180Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7ef23f4e589c374ffd23c488",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+    "pageDate": "Tue, 22 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.180Z",
+    "deliveredAt": "2026-12-22T07:04:41.180Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "13808c93d0fb1fb7bc9e1d28",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "BIKE24 Refinanzierung: Nur 38 Cent EBIT pro Bestellung",
+    "link": "https://wortfilter.de/bike24-refinanzierung-shopcheck/",
+    "pageDate": "Tue, 22 Dec 2026 06:00:00 +0000",
+    "publishedAt": "2026-12-22T06:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.152Z",
+    "deliveredAt": "2026-12-22T07:04:41.152Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9f88ab3e34366951bb05bd0e",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Reederei Hamburg Süd muss 17,6 Mio US$ Schadenersatz an Onlinehändler bezahlen",
+    "link": "https://wortfilter.de/reederei-hamburg-sued-schadenersatz-onlinehaendler/",
+    "pageDate": "Tue, 22 Dec 2026 06:30:00 +0000",
+    "publishedAt": "2026-12-22T06:30:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.152Z",
+    "deliveredAt": "2026-12-22T07:04:41.152Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "217a452bc30b98313d7c5dd9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Muster-Widerrufsformular fehlt: 1 Jahr mehr Widerruf droht",
+    "link": "https://wortfilter.de/muster-widerrufsformular-fehlt-widerrufsfrist/",
+    "pageDate": "Tue, 22 Dec 2026 07:00:00 +0000",
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "detectedAt": "2026-12-22T07:04:41.152Z",
+    "deliveredAt": "2026-12-22T07:04:41.152Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "743f943897634efac36e7c1c",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "European Business Wallet: Was sich für Onlinehändler ändern könnte",
+    "link": "https://onlinemarktplatz.de/297763/european-business-wallet-onlinehaendler/",
+    "pageDate": "Tue, 22 Dec 2026 07:02:31 +0000",
+    "publishedAt": "2026-12-22T07:02:31.000Z",
+    "detectedAt": "2026-12-22T07:04:41.151Z",
+    "deliveredAt": "2026-12-22T07:04:41.151Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "2fad8b6864c6d5b3aa24e2d2",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11091,192 +11272,6 @@
     "publishedAt": "2026-12-08T06:44:52.000Z",
     "detectedAt": "2026-12-08T14:25:13.515Z",
     "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "533a18238c05899901e75439",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Abmahnung auf Deutsch: Wer hier verkauft, muss übersetzen",
-    "link": "https://wortfilter.de/abmahnung-auf-deutsch-auslaendische-shops/",
-    "pageDate": "Tue, 08 Dec 2026 08:18:02 +0000",
-    "publishedAt": "2026-12-08T08:18:02.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8406e379fc8632d9131db115",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Kommentar: Sollen die Paketzusteller jetzt alle Pussys sein?",
-    "link": "https://wortfilter.de/paketzusteller-20-kilo-kommentar/",
-    "pageDate": "Tue, 08 Dec 2026 10:00:10 +0000",
-    "publishedAt": "2026-12-08T10:00:10.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3c61ae8c4ca72cee9e709ed3",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Insolvenzen 2026: Handelspleiten im 2. Halbjahr +18,6 %",
-    "link": "https://wortfilter.de/insolvenzen-2026-handel-prognose-2027/",
-    "pageDate": "Tue, 08 Dec 2026 10:21:02 +0000",
-    "publishedAt": "2026-12-08T10:21:02.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "84c2e49f54cdcc5ff8584de1",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Betriebsferien im Onlineshop: Diese Fristen laufen weiter",
-    "link": "https://wortfilter.de/betriebsferien-onlineshop/",
-    "pageDate": "Tue, 08 Dec 2026 11:08:15 +0000",
-    "publishedAt": "2026-12-08T11:08:15.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a2398b6e1ab3d58f4f162f5e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Betrüger Schoenberger: Erst Büroware, jetzt Weinhändler",
-    "link": "https://wortfilter.de/betrueger-schoenberger-wein-gastro/",
-    "pageDate": "Tue, 08 Dec 2026 12:50:56 +0000",
-    "publishedAt": "2026-12-08T12:50:56.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c4d9fce0e098d81035270c5e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "PayPal Muse: Käufer- und Verkäuferschutz für KI-Einkäufe",
-    "link": "https://wortfilter.de/paypal-muse/",
-    "pageDate": "Tue, 08 Dec 2026 13:10:30 +0000",
-    "publishedAt": "2026-12-08T13:10:30.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9d46666c870960496f6d3bfe",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Accenture Life Trends 2027: Wo Kunden KI im Handel akzeptieren",
-    "link": "https://onlinemarktplatz.de/296487/accenture-life-trends-2027-ki-handel/",
-    "pageDate": "Tue, 08 Dec 2026 06:56:42 +0000",
-    "publishedAt": "2026-12-08T06:56:42.000Z",
-    "detectedAt": "2026-12-08T14:25:13.514Z",
-    "deliveredAt": "2026-12-08T14:25:13.514Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6a761061ae073f056a9269f9",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Shop-Relaunch prüfen – Abnahmeplan für SEO, Checkout und Produktfeeds",
-    "link": "https://onlinemarktplatz.de/296686/shop-relaunch-pruefen/",
-    "pageDate": "Tue, 08 Dec 2026 07:32:54 +0000",
-    "publishedAt": "2026-12-08T07:32:54.000Z",
-    "detectedAt": "2026-12-08T14:25:13.514Z",
-    "deliveredAt": "2026-12-08T14:25:13.514Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
