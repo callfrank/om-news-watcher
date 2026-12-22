@@ -1,5 +1,9 @@
 {
   "sentGuids": [
+    "575ea817093e65d1639faf14",
+    "a67c7cd3dc664aff0fa3d014",
+    "1dea0c15ddb0b58db9e80cca",
+    "2fad8b6864c6d5b3aa24e2d2",
     "62917363abeee041e74e6c8f",
     "9f6a65a9431fbb213db70c89",
     "4a5d3014e8a60c8c12fd7838",
@@ -3380,9 +3384,20 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastSlot": "2026-12-21-18",
-  "lastSentAt": "2026-12-21T10:56:31.589Z",
+  "lastSlot": "2026-12-22-07",
+  "lastSentAt": "2026-12-22T06:00:16.205Z",
   "handledGuids": [
+    "575ea817093e65d1639faf14",
+    "a67c7cd3dc664aff0fa3d014",
+    "1dea0c15ddb0b58db9e80cca",
+    "2fad8b6864c6d5b3aa24e2d2",
+    "ef75cba6c73af1dc21006ad2",
+    "7f3ac3f5a567c24fc890a078",
+    "c0b22c5eabc064557d20a567",
+    "1cebd8e8748e95a90dc79b51",
+    "5fb30785a33b89698382e360",
+    "6032c9431923e7841ba023b3",
+    "0fec56bcc2e75144d0b3fa5c",
     "62917363abeee041e74e6c8f",
     "9f6a65a9431fbb213db70c89",
     "4a5d3014e8a60c8c12fd7838",
@@ -8306,12 +8321,12 @@
     "9a23f2adf580a3d6f7870a30",
     "315c0bc58771845aa135d8bc"
   ],
-  "lastEvaluatedAt": "2026-12-21T17:49:44.941Z",
+  "lastEvaluatedAt": "2026-12-22T06:00:16.205Z",
   "lastFilterSummary": {
-    "readerSeen": 0,
+    "readerSeen": 7,
     "historical": 0,
     "lowPriority": 0,
     "quality": 0
   },
-  "lastSentCount": 11
+  "lastSentCount": 4
 }
