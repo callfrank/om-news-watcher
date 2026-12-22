@@ -1,5 +1,47 @@
 [
   {
+    "guid": "ef75cba6c73af1dc21006ad2",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+    "link": "https://www.aboutamazon.com/news/workplace/nlrb-complaint-teamsters-blocking-amazon-facilities",
+    "pageDate": "Dec. 21, 2026",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "detectedAt": "2026-12-22T00:34:27.544Z",
+    "deliveredAt": "2026-12-22T00:34:27.544Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "54ae26348841177ce3709ff9",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Interest rates",
+    "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+    "pageDate": "23 December 2026",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "detectedAt": "2026-12-22T00:34:27.494Z",
+    "deliveredAt": "2026-12-22T00:34:27.494Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
     "guid": "7f3ac3f5a567c24fc890a078",
     "source": "Walmart",
     "sourceKey": "src-58bea26b3e8930f9",
@@ -11235,50 +11277,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-08T14:25:13.510Z",
     "deliveredAt": "2026-12-08T14:25:13.510Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d03e1fc3e70f5326f31e2032",
-    "source": "Visa Newsroom DE",
-    "sourceKey": "src-7defdf77aa356e20",
-    "sourceLabel": "Visa",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "KI beim Weihnachtsshopping gefragt – doch jeder Dritte verrät es lieber nicht",
-    "link": "https://www.visa.de/uber-visa/newsroom/press-releases.3486187.html",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T14:25:13.509Z",
-    "deliveredAt": "2026-12-08T14:25:13.509Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "87605f0856f2c531c3e448df",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom bringt Glasfaserausbau im Landkreis Böblingen voran",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-bringt-glasfaserausbau-im-landkreis-boeblingen-voran",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T14:25:13.507Z",
-    "deliveredAt": "2026-12-08T14:25:13.507Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
