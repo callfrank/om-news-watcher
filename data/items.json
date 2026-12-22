@@ -1,5 +1,139 @@
 [
   {
+    "guid": "cdc0061e0cbacad6cbb5d463",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "‘Love Me Love Me 2,’ the romantic sequel, is coming to Prime Video in April 2027",
+    "link": "https://www.aboutamazon.com/news/entertainment/love-me-love-me-2-sequel-prime-video",
+    "pageDate": "Dec. 22, 2026",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "detectedAt": "2026-12-22T15:00:43.872Z",
+    "deliveredAt": "2026-12-22T15:00:43.872Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "2b1bbcb5a2a79cd6cb41f1e8",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Exchange rates",
+    "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+    "pageDate": "22 December 2026",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "detectedAt": "2026-12-22T15:00:43.829Z",
+    "deliveredAt": "2026-12-22T15:00:43.829Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "8c757f99e9cfc8e6075b4f8f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Afterbuy Ausfall: Schadenersatz für Händler – alle Antworten",
+    "link": "https://wortfilter.de/afterbuy-ausfall-schadenersatz/",
+    "pageDate": "Tue, 22 Dec 2026 09:51:13 +0000",
+    "publishedAt": "2026-12-22T09:51:13.000Z",
+    "detectedAt": "2026-12-22T15:00:43.823Z",
+    "deliveredAt": "2026-12-22T15:00:43.823Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "285f612e76c759260fe52c9d",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Yoast Preiserhöhung 2027: Abos werden rund 20 % teurer",
+    "link": "https://wortfilter.de/yoast-preiserhoehung-2027/",
+    "pageDate": "Tue, 22 Dec 2026 09:53:24 +0000",
+    "publishedAt": "2026-12-22T09:53:24.000Z",
+    "detectedAt": "2026-12-22T15:00:43.823Z",
+    "deliveredAt": "2026-12-22T15:00:43.823Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2f452a38e14c4e546b37c259",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "DHL Express verdoppelt SAF-Abnahmevereinbarung mit SAF One auf 500.000 Tonnen aus Indien",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/dhl-express-verdoppelt-saf-abnahmevereinbarung-mit-saf-one-auf-500000-tonnen-aus-indien.html",
+    "pageDate": "22.12.2026, 13:00 MEZ DHL EXPRESS",
+    "publishedAt": null,
+    "detectedAt": "2026-12-22T15:00:43.822Z",
+    "deliveredAt": "2026-12-22T15:00:43.822Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a67d28ff396c471eda4f773f",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Afterbuy: ManoMano-Anbindung ausgefallen, OTTO-Bestellimport weiter in Arbeit",
+    "link": "https://onlinemarktplatz.de/298213/afterbuy-manomano-otto-bestellimport/",
+    "pageDate": "Tue, 22 Dec 2026 14:18:44 +0000",
+    "publishedAt": "2026-12-22T14:18:44.000Z",
+    "detectedAt": "2026-12-22T15:00:43.821Z",
+    "deliveredAt": "2026-12-22T15:00:43.821Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "b118249b396af7ce22d9f2db",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11147,138 +11281,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-08T14:25:13.544Z",
     "deliveredAt": "2026-12-08T14:25:13.544Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3e6ea1cd7a7a7c7e7a1d88a0",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "​​​Christmas favourites saved a muted November as Black Friday stole attention",
-    "link": "https://nielseniq.com/global/en/news-center/2026/christmas-favourites-saved-a-muted-november-as-black-friday-stole-attention/",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.543Z",
-    "deliveredAt": "2026-12-08T14:25:13.543Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "18b9df4c982f0a05aedc0e5c",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "NIQ Expands U.S. Consumer Tech Measurement with Best Buy",
-    "link": "https://nielseniq.com/global/en/news-center/2026/niq-expands-u-s-consumer-tech-measurement-with-best-buy/",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.543Z",
-    "deliveredAt": "2026-12-08T14:25:13.543Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "88b38b05221bb8b6fcfccd88",
-    "source": "EcommerceNews",
-    "sourceKey": "src-bd7434d76405faf6",
-    "sourceLabel": "EcommerceNews",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Kamera Express acquires FOTO/C",
-    "link": "https://ecommercenews.eu/kamera-express-acquires-foto-c/",
-    "pageDate": "Tue, 08 Dec 2026 10:53:11 +0000",
-    "publishedAt": "2026-12-08T10:53:11.000Z",
-    "detectedAt": "2026-12-08T14:25:13.537Z",
-    "deliveredAt": "2026-12-08T14:25:13.537Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "902801a10e08d270e7d2c6e0",
-    "source": "Bundeskartellamt",
-    "sourceKey": "src-65453440d7dc3b0e",
-    "sourceLabel": "Bundeskartellamt",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "KI-Agenten und Wettbewerb",
-    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_07_2026_KI-Agentenpapier.html?nn=52004",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.537Z",
-    "deliveredAt": "2026-12-08T14:25:13.537Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d8a76ce72220d67c64851d10",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
-    "pageDate": "Tue, 8 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-08T07:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.536Z",
-    "deliveredAt": "2026-12-08T14:25:13.536Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "01b6f143cdfe5bc43a3e4b15",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N086_51_61.html",
-    "pageDate": "Tue, 8 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-08T07:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.536Z",
-    "deliveredAt": "2026-12-08T14:25:13.536Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
