@@ -1,5 +1,51 @@
 [
   {
+    "guid": "b118249b396af7ce22d9f2db",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Wildberries: EU-Sanktionen wirken kaum bei deutschen Marken",
+    "link": "https://wortfilter.de/wildberries-eu-sanktionen-deutsche-marken/",
+    "pageDate": "Tue, 22 Dec 2026 08:52:02 +0000",
+    "publishedAt": "2026-12-22T08:52:02.000Z",
+    "detectedAt": "2026-12-22T09:45:38.329Z",
+    "deliveredAt": "2026-12-22T09:45:38.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7189e37b94ad642cb0b03120",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "KI-Sichtbarkeit: 58 % der Schweizer KMU ohne Prüfung",
+    "link": "https://wortfilter.de/ki-sichtbarkeit-kmu/",
+    "pageDate": "Tue, 22 Dec 2026 09:00:00 +0000",
+    "publishedAt": "2026-12-22T09:00:00.000Z",
+    "detectedAt": "2026-12-22T09:45:38.329Z",
+    "deliveredAt": "2026-12-22T09:45:38.329Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "733cfbc69dad12147622c5d1",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11233,48 +11279,6 @@
     "publishedAt": "2026-12-08T07:00:00.000Z",
     "detectedAt": "2026-12-08T14:25:13.536Z",
     "deliveredAt": "2026-12-08T14:25:13.536Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2b1bbcb5a2a79cd6cb41f1e8",
-    "source": "ECB",
-    "sourceKey": "src-f132ccda6cdbce0d",
-    "sourceLabel": "ECB",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Exchange rates",
-    "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-    "pageDate": "7 December 2026",
-    "publishedAt": "2026-12-07T00:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.519Z",
-    "deliveredAt": "2026-12-08T14:25:13.519Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "e03f851f2d5f881d001ec66a",
-    "source": "BEVH",
-    "sourceKey": "src-0a9ea9df2176887f",
-    "sourceLabel": "BEVH",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgeschäft vorläufig ohne große Kaufimpulse – bevh revidiert Jahresprognose",
-    "link": "https://bevh.org/detail/weihnachtsgeschaeft-vorlaeufig-ohne-grosse-kaufimpulse-bevh-revidiert-jahresprognose",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.517Z",
-    "deliveredAt": "2026-12-08T14:25:13.517Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
