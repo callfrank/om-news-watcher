@@ -1,5 +1,144 @@
 [
   {
+    "guid": "c8dc865d232823eabdcbc80d",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Santa’s Sleigh Has Wheels: One Family’s Idea Brings Nearly 23,000 LEGO® Sets to Children’s Hospitals",
+    "link": "https://corporate.walmart.com/news/2026/12/santas-sleigh-has-wheels",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-22T20:53:07.982Z",
+    "deliveredAt": "2026-12-22T20:53:07.982Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "04a411aaa81ae05ea45b3506",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "‘American Gladiators’ Season 2 premieres January 27 on Prime Video",
+    "link": "https://www.aboutamazon.com/news/entertainment/american-gladiators-prime-video-watch",
+    "pageDate": "Dec. 22, 2026",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "detectedAt": "2026-12-22T20:53:07.977Z",
+    "deliveredAt": "2026-12-22T20:53:07.977Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5e0f80b8a5a76372f089d943",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "SugarBabies Datenleck: Rund 2,2 Mio. Dateien offen im Netz",
+    "link": "https://wortfilter.de/sugarbabies-datenleck/",
+    "pageDate": "Tue, 22 Dec 2026 16:00:38 +0000",
+    "publishedAt": "2026-12-22T16:00:38.000Z",
+    "detectedAt": "2026-12-22T20:53:07.945Z",
+    "deliveredAt": "2026-12-22T20:53:07.945Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "8ebf775e8ad7b8b23d1ada1f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Nestlé Datenleck: Über 1 Mio. Mailadressen stehen im Netz",
+    "link": "https://wortfilter.de/nestle-datenleck/",
+    "pageDate": "Tue, 22 Dec 2026 16:19:23 +0000",
+    "publishedAt": "2026-12-22T16:19:23.000Z",
+    "detectedAt": "2026-12-22T20:53:07.945Z",
+    "deliveredAt": "2026-12-22T20:53:07.945Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "440144b98e47de21dc7da9e9",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "toom Datenleck: Namen und Vorteilskartennummern abgeflossen",
+    "link": "https://wortfilter.de/toom-datenleck/",
+    "pageDate": "Tue, 22 Dec 2026 20:14:56 +0000",
+    "publishedAt": "2026-12-22T20:14:56.000Z",
+    "detectedAt": "2026-12-22T20:53:07.945Z",
+    "deliveredAt": "2026-12-22T20:53:07.945Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "91264ad225e7c6aa5ff0e846",
+    "source": "ECDB Reports",
+    "sourceKey": "src-93bc6c77c8e0092a",
+    "sourceLabel": "ECDB",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "E-Commerce",
+      "Studien & Marktdaten",
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Online Grocery Retail and E-Commerce in Germany Report",
+    "link": "https://ecdb.com/reports/online-grocery-in-germany/1048",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-22T20:53:07.899Z",
+    "deliveredAt": "2026-12-22T20:53:07.899Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "cdc0061e0cbacad6cbb5d463",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11148,139 +11287,6 @@
     "publishedAt": "2026-12-08T20:27:31.000Z",
     "detectedAt": "2026-12-09T01:00:48.920Z",
     "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "722e6fb48e9f3a51bac5c03c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "SchlundTech Sicherheitsvorfall: Alle Auth-Codes ungültig",
-    "link": "https://wortfilter.de/schlundtech-sicherheitsvorfall/",
-    "pageDate": "Tue, 08 Dec 2026 21:13:48 +0000",
-    "publishedAt": "2026-12-08T21:13:48.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fc8605f4d6ef7c2406c45e7d",
-    "source": "Startup-Verband Presse",
-    "sourceKey": "src-515b92a6da1e3698",
-    "sourceLabel": "Startup-Verband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Logistik",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Startup-Verband begrüßt Verschärfungen der Cloud-Regulierung durch die EU-Kommission",
-    "link": "https://startupverband.de/presse/pressemitteilungen/startup-verband-begruesst-verschaerfungen-der-cloud-regulierung-durch-die-eu-kommission-08-12-2026/",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-09T01:00:48.911Z",
-    "deliveredAt": "2026-12-09T01:00:48.911Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "51e842675981d08ba8c33fbb",
-    "source": "Amazon Seller Events",
-    "sourceKey": "src-4a1336d19ad6bee0",
-    "sourceLabel": "Amazon Seller",
-    "groups": [
-      "Events"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "New Delhi, India Dec 10, 2026 Amazon Smbhav 2026",
-    "link": "https://amzsummits.com/events/amazon-smbhav-2026/",
-    "pageDate": "Dec 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-09T01:00:48.882Z",
-    "deliveredAt": "2026-12-09T01:00:48.882Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "0c4705106b8e4a07ce2f48a5",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "10 games to play now on Amazon Luna",
-    "link": "https://www.aboutamazon.com/news/entertainment/amazon-luna-games",
-    "pageDate": "Dec. 8, 2026",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.546Z",
-    "deliveredAt": "2026-12-08T14:25:13.546Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "ac382765a10f7cc9caa9c716",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon Same-Day fresh grocery delivery now reaches 3,000+ cities and towns, adds new shopping and delivery features",
-    "link": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
-    "pageDate": "Dec. 8, 2026",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.546Z",
-    "deliveredAt": "2026-12-08T14:25:13.546Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "55208f60cb74cd597f01dbd2",
-    "source": "Iwh-halle",
-    "sourceKey": "src-029efb425dd21a52",
-    "sourceLabel": "Iwh-halle",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Studien & Marktdaten"
-    ],
-    "priority": 3,
-    "title": "IWH-Insolvenztrend: Firmenpleiten gehen im November zurück, bleiben aber auf hohem Niveau",
-    "link": "https://www.iwh-halle.de/presse/pressemitteilungen/detail/iwh-insolvenztrend-firmenpleiten-gehen-im-november-zurueck-bleiben-aber-auf-hohem-niveau",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-08T14:25:13.544Z",
-    "deliveredAt": "2026-12-08T14:25:13.544Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null

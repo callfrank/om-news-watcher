@@ -3,7 +3,7 @@
     "group": "Events",
     "slug": "events",
     "file": "feeds/events.xml",
-    "count": 8
+    "count": 7
   },
   {
     "group": "Finanzen",
@@ -21,7 +21,7 @@
     "group": "Institute",
     "slug": "institute",
     "file": "feeds/institute.xml",
-    "count": 11
+    "count": 10
   },
   {
     "group": "Logistik",
@@ -39,13 +39,13 @@
     "group": "Research",
     "slug": "research",
     "file": "feeds/research.xml",
-    "count": 46
+    "count": 47
   },
   {
     "group": "Sonstiges",
     "slug": "sonstiges",
     "file": "feeds/sonstiges.xml",
-    "count": 268
+    "count": 270
   },
   {
     "group": "Staat",
@@ -57,6 +57,6 @@
     "group": "Verbände",
     "slug": "verbande",
     "file": "feeds/verbande.xml",
-    "count": 23
+    "count": 22
   }
 ]
