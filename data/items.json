@@ -1,5 +1,144 @@
 [
   {
+    "guid": "733cfbc69dad12147622c5d1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon CBAM: Diese Händler zahlen jetzt für CO2 beim Import",
+    "link": "https://wortfilter.de/amazon-cbam-kosten/",
+    "pageDate": "Tue, 22 Dec 2026 07:41:26 +0000",
+    "publishedAt": "2026-12-22T07:41:26.000Z",
+    "detectedAt": "2026-12-22T08:42:10.664Z",
+    "deliveredAt": "2026-12-22T08:42:10.664Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b8e182898969acbea7178216",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Shopify Shell: KI-Agenten bauen Apps. Das Aus für Shopify-Agenturen.",
+    "link": "https://wortfilter.de/shopify-shell/",
+    "pageDate": "Tue, 22 Dec 2026 08:00:00 +0000",
+    "publishedAt": "2026-12-22T08:00:00.000Z",
+    "detectedAt": "2026-12-22T08:42:10.664Z",
+    "deliveredAt": "2026-12-22T08:42:10.664Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a0f68e0b0d89bc1702efb0a1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Pflicht zum Datenschutzbeauftragten: 74 % begrüßen das Ende",
+    "link": "https://wortfilter.de/pflicht-datenschutzbeauftragten/",
+    "pageDate": "Tue, 22 Dec 2026 08:30:00 +0000",
+    "publishedAt": "2026-12-22T08:30:00.000Z",
+    "detectedAt": "2026-12-22T08:42:10.664Z",
+    "deliveredAt": "2026-12-22T08:42:10.664Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "a511bf5a9410983af525446e",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Lieferanten in China prüfen: Wer produziert die Ware?",
+    "link": "https://onlinemarktplatz.de/298136/lieferanten-in-china-pruefen/",
+    "pageDate": "Tue, 22 Dec 2026 07:31:42 +0000",
+    "publishedAt": "2026-12-22T07:31:42.000Z",
+    "detectedAt": "2026-12-22T08:42:10.662Z",
+    "deliveredAt": "2026-12-22T08:42:10.662Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "94a62db833d9759cf457f9f9",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Retouren bei OTTO: Wann lohnt sich ein Preisnachlass?",
+    "link": "https://onlinemarktplatz.de/298141/retouren-bei-otto-preisnachlass/",
+    "pageDate": "Tue, 22 Dec 2026 08:03:22 +0000",
+    "publishedAt": "2026-12-22T08:03:22.000Z",
+    "detectedAt": "2026-12-22T08:42:10.662Z",
+    "deliveredAt": "2026-12-22T08:42:10.662Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e667c205c7bb75d863a8318c",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Gemeinsam am Ball",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/gemeinsam-am-ball-telekom-und-bayer-04-digitalisieren-die-bayarena",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-22T08:42:10.651Z",
+    "deliveredAt": "2026-12-22T08:42:10.651Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "4c4aafd110bbfb089d298635",
     "source": "DeStatis",
     "sourceKey": "src-7523dc532642ad9d",
@@ -11136,142 +11275,6 @@
     "publishedAt": "2026-12-08T12:00:00.000Z",
     "detectedAt": "2026-12-08T14:25:13.517Z",
     "deliveredAt": "2026-12-08T14:25:13.517Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c4d4e133dc6896defbb97b55",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Meldung:, 08.12.2026 Cybersichere Produkte und Dienste: IT-Sicherheitskennzeichen feiert fünfjähriges Bestehen Seit fünf Jahren steht das IT-Sicherheitskennzeichen des Bundesamts für Sicherheit in der Informationstechnik (BSI) für mehr Transparenz bei der Cybersicherheit von Produkten und digitalen Diensten.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/5-Jahre-IT-Sicherheitskennzeichen_261208.html",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.517Z",
-    "deliveredAt": "2026-12-08T14:25:13.517Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7bffe8905b36d5e83aed93a7",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": ", Bonn, 08.12.2026 Cybersicherheit in Bund und Ländern: BSI und Freistaat Thüringen schließen Kooperation Das BSI und der Freistaat Thüringen haben sich auf gemeinsame Kooperationsmaßnahmen im Bereich Cyber- und Informationssicherheit verständigt.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261208_BSI_Thueringen_Kooperation.html",
-    "pageDate": "08.12.2026",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "detectedAt": "2026-12-08T14:25:13.516Z",
-    "deliveredAt": "2026-12-08T14:25:13.516Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c0b4c607a711b5596f3496ec",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Weihnachtsgrüße per Mail: Habt keine Angst vor einer Abmahnung",
-    "link": "https://wortfilter.de/weihnachtsgruesse-per-mail-abmahnung/",
-    "pageDate": "Tue, 08 Dec 2026 04:28:23 +0000",
-    "publishedAt": "2026-12-08T04:28:23.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "99ccf8397bead4735cd12a18",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "TeamViewer Sicherheitslücke: Schadcode ohne Login, CVSS 10",
-    "link": "https://wortfilter.de/teamviewer-sicherheitsluecke/",
-    "pageDate": "Tue, 08 Dec 2026 04:34:28 +0000",
-    "publishedAt": "2026-12-08T04:34:28.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b37501233e6e4573a8ec5e0e",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Refurbished PCs: IDC sagt PC-Tiefstand seit 2005 voraus",
-    "link": "https://wortfilter.de/refurbished-pcs-speicherkrise/",
-    "pageDate": "Tue, 08 Dec 2026 05:35:26 +0000",
-    "publishedAt": "2026-12-08T05:35:26.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5cdddf7b457489ca2d6bf1ef",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "eBay Mentoren verspotten Verkäufer – Meldungen ohne Folgen",
-    "link": "https://wortfilter.de/ebay-mentoren-community/",
-    "pageDate": "Tue, 08 Dec 2026 06:44:52 +0000",
-    "publishedAt": "2026-12-08T06:44:52.000Z",
-    "detectedAt": "2026-12-08T14:25:13.515Z",
-    "deliveredAt": "2026-12-08T14:25:13.515Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
