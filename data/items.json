@@ -1,5 +1,165 @@
 [
   {
+    "guid": "efa3fa0ff9ac71086b2854a7",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Preise für Wohnimmobilien im 3. Quartal 2026: -0,3 % zum Vorjahresquartal",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html",
+    "pageDate": "Wed, 23 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-23T07:00:00.000Z",
+    "detectedAt": "2026-12-23T07:53:06.589Z",
+    "deliveredAt": "2026-12-23T07:53:06.589Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "448c7d9d23aa01662cc56eba",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
+    "pageDate": "Wed, 23 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-23T07:00:00.000Z",
+    "detectedAt": "2026-12-23T07:53:06.588Z",
+    "deliveredAt": "2026-12-23T07:53:06.588Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "065f01ec59df0abe289c4e5d",
+    "source": "DeStatis",
+    "sourceKey": "src-7523dc532642ad9d",
+    "sourceLabel": "DeStatis",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
+    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
+    "pageDate": "Wed, 23 Dec 2026 08:00:00 +0100",
+    "publishedAt": "2026-12-23T07:00:00.000Z",
+    "detectedAt": "2026-12-23T07:53:06.588Z",
+    "deliveredAt": "2026-12-23T07:53:06.588Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ada1b42b391304eb08eb9778",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "NANDOO Insolvenz: B2C-Shop online, B2B-Shop ist offline",
+    "link": "https://wortfilter.de/nandoo-insolvenz/",
+    "pageDate": "Wed, 23 Dec 2026 05:00:00 +0000",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "detectedAt": "2026-12-23T07:53:06.558Z",
+    "deliveredAt": "2026-12-23T07:53:06.558Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ee4958e958d24abc18621d10",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Glaskoch Insolvenz trifft Betreiberin des Leonardo-Shops",
+    "link": "https://wortfilter.de/glaskoch-insolvenz/",
+    "pageDate": "Wed, 23 Dec 2026 05:30:00 +0000",
+    "publishedAt": "2026-12-23T05:30:00.000Z",
+    "detectedAt": "2026-12-23T07:53:06.558Z",
+    "deliveredAt": "2026-12-23T07:53:06.558Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f2e967e78f6da56796311c72",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Heiligabend um 11 Uhr: Ein Geschenk fehlt",
+    "link": "https://onlinemarktplatz.de/296764/heiligabend-um-11-uhr-geschenk/",
+    "pageDate": "Wed, 23 Dec 2026 07:00:21 +0000",
+    "publishedAt": "2026-12-23T07:00:21.000Z",
+    "detectedAt": "2026-12-23T07:53:06.557Z",
+    "deliveredAt": "2026-12-23T07:53:06.557Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c69b626c68472061687d99ca",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Stripe testet Provisionen für Betreiber von KI-Einkaufsassistenten",
+    "link": "https://onlinemarktplatz.de/298180/stripe-testet-provisionen-ki-einkaeufe/",
+    "pageDate": "Wed, 23 Dec 2026 07:36:31 +0000",
+    "publishedAt": "2026-12-23T07:36:31.000Z",
+    "detectedAt": "2026-12-23T07:53:06.556Z",
+    "deliveredAt": "2026-12-23T07:53:06.556Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "c8dc865d232823eabdcbc80d",
     "source": "Walmart",
     "sourceKey": "src-58bea26b3e8930f9",
@@ -11128,165 +11288,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-09T12:47:24.314Z",
     "deliveredAt": "2026-12-09T12:47:24.314Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "24039a5098dd486e0da979a3",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch the trailer for 'Fallout Shelter: The Experiment,' coming to Prime Video January 13",
-    "link": "https://www.aboutamazon.com/news/entertainment/fallout-shelter-competition-series-prime-video",
-    "pageDate": "Dec. 8, 2026",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "detectedAt": "2026-12-09T01:00:48.958Z",
-    "deliveredAt": "2026-12-09T01:00:48.958Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "0b5ac6c2213247542a0ee7a9",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
-    "link": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
-    "pageDate": "Dec. 8, 2026",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "detectedAt": "2026-12-09T01:00:48.958Z",
-    "deliveredAt": "2026-12-09T01:00:48.958Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3685987fab3d5f769b023140",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Qoo10 Flagship-Store: eBay plant nach Ex-IKEA weitere Läden",
-    "link": "https://wortfilter.de/qoo10-flagship-store/",
-    "pageDate": "Tue, 08 Dec 2026 15:00:59 +0000",
-    "publishedAt": "2026-12-08T15:00:59.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fc02b566ace03ca12342c6b7",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Temu Webinare: 3-Jahres-Pakt mit KMU-Netzwerk ohne Termine",
-    "link": "https://wortfilter.de/temu-webinare-insme/",
-    "pageDate": "Tue, 08 Dec 2026 15:35:03 +0000",
-    "publishedAt": "2026-12-08T15:35:03.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a99385eebcda877ac89abca7",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "KI-Reputation: IKEA und Co. liefern nur 22 % der Quellen",
-    "link": "https://wortfilter.de/ki-reputation-studie/",
-    "pageDate": "Tue, 08 Dec 2026 17:16:16 +0000",
-    "publishedAt": "2026-12-08T17:16:16.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "8faad59ccde6bf0a71c086a8",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Nano Banana 3: Googles Bild-KI stellt Produktfotos frei",
-    "link": "https://wortfilter.de/nano-banana-3/",
-    "pageDate": "Tue, 08 Dec 2026 18:00:58 +0000",
-    "publishedAt": "2026-12-08T18:00:58.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a06b42ef16cc2efbf94561c3",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "FBA Rücksendungen: Händler bestimmen jetzt, was als neu gilt",
-    "link": "https://wortfilter.de/fba-ruecksendungen-individuelle-einstufung/",
-    "pageDate": "Tue, 08 Dec 2026 20:27:31 +0000",
-    "publishedAt": "2026-12-08T20:27:31.000Z",
-    "detectedAt": "2026-12-09T01:00:48.920Z",
-    "deliveredAt": "2026-12-09T01:00:48.920Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
