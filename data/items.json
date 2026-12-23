@@ -1,5 +1,338 @@
 [
   {
+    "guid": "1a50ca71c92d5d7e36b510c5",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-influencer-platform/d3a0ea6a-48a2-4825-8913-e1b9933bd109?disposition=inline",
+    "pageDate": "Dec 23, 2026",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.115Z",
+    "deliveredAt": "2026-12-23T15:48:30.115Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "ed719097183daf94e4180ad1",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "23.12.2026",
+    "link": "https://news.post.at/presse/de/post/id/2380244/IM%20CHRISTKIND-EINSATZ:%20K&Auml;RNTENS%20LANDESHAUPTMANN%20PACKT%20MIT%20AN",
+    "pageDate": "23.12.2026",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.095Z",
+    "deliveredAt": "2026-12-23T15:48:30.095Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "873cd93e9ca5f6922c5b25bf",
+    "source": "Post AT",
+    "sourceKey": "src-7233e5eef034b3db",
+    "sourceLabel": "Post AT",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "IM CHRISTKIND-EINSATZ: KÄRNTENS LANDESHAUPTMANN PACKT MIT AN",
+    "link": "https://news.post.at/presse/de/post/id/2380244/IM%20CHRISTKIND-EINSATZ%3A%20K%26Auml%3BRNTENS%20LANDESHAUPTMANN%20PACKT%20MIT%20AN",
+    "pageDate": "23.12.2026",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.095Z",
+    "deliveredAt": "2026-12-23T15:48:30.095Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3b5781e428ca38469ba667f3",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "GWB-Novelle tritt am 24.12.2026 Kraft",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/AktuelleMeldungen/2026/12_23_2026_12_GWB.html?nn=52004",
+    "pageDate": "24.12.2026",
+    "publishedAt": "2026-12-24T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.090Z",
+    "deliveredAt": "2026-12-23T15:48:30.090Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d72f914d25252cb26bf5db8c",
+    "source": "Bundeskartellamt",
+    "sourceKey": "src-65453440d7dc3b0e",
+    "sourceLabel": "Bundeskartellamt",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Tesla darf Teile der EMAG-Gruppe erwerben",
+    "link": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html?nn=52004",
+    "pageDate": "23.12.2026",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.090Z",
+    "deliveredAt": "2026-12-23T15:48:30.090Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4ab44edfa3cb557509cf5da0",
+    "source": "BSI",
+    "sourceKey": "src-64a086442adaeeab",
+    "sourceLabel": "BSI",
+    "groups": [
+      "Staat"
+    ],
+    "tags": [
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": ", Bonn, 23.12.2026 BSI veröffentlicht Prüfsystematik für KI-Systeme Mit der AI Audit and Assurance Assessment Architecture (A5) veröffentlicht das BSI eine Prüfsystematik, die es ermöglicht, die Vertrauenswürdigkeit von KI-Systemen zu bewerten. Sie richtet sich an Anbieter sowie Betreiber bis hin zu den mit Entwicklung, Betrieb und Aufsicht betrauten Personen von KI-Systemen in Geschäftsprozessen.",
+    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html",
+    "pageDate": "23.12.2026",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.069Z",
+    "deliveredAt": "2026-12-23T15:48:30.069Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "af95ec081aef705f9e7eabf2",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Füllmenge in Google Ads: Ein Klick zum Shop genügt dem OLG",
+    "link": "https://wortfilter.de/fuellmenge-google-ads/",
+    "pageDate": "Wed, 23 Dec 2026 09:34:55 +0000",
+    "publishedAt": "2026-12-23T09:34:55.000Z",
+    "detectedAt": "2026-12-23T15:48:30.068Z",
+    "deliveredAt": "2026-12-23T15:48:30.068Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f801d9d650643db4ac00afe7",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "IT-Sicherheit für Onlinehändler: 7 Schritte vor Weihnachten",
+    "link": "https://wortfilter.de/it-sicherheit-onlinehaendler/",
+    "pageDate": "Wed, 23 Dec 2026 09:47:39 +0000",
+    "publishedAt": "2026-12-23T09:47:39.000Z",
+    "detectedAt": "2026-12-23T15:48:30.068Z",
+    "deliveredAt": "2026-12-23T15:48:30.068Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "06520e7c0f7a6683ae42d8a8",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "OnlyFans Datenleck: Existiert das Datenleck wirklich?",
+    "link": "https://wortfilter.de/onlyfans-datenleck/",
+    "pageDate": "Wed, 23 Dec 2026 12:03:39 +0000",
+    "publishedAt": "2026-12-23T12:03:39.000Z",
+    "detectedAt": "2026-12-23T15:48:30.068Z",
+    "deliveredAt": "2026-12-23T15:48:30.068Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b6d0f5d845ac989a707aefa1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Hugendubel Ausfall kann einen ganzen Jahresgewinn kosten",
+    "link": "https://wortfilter.de/hugendubel-ausfall-jahresgewinn/",
+    "pageDate": "Wed, 23 Dec 2026 12:42:26 +0000",
+    "publishedAt": "2026-12-23T12:42:26.000Z",
+    "detectedAt": "2026-12-23T15:48:30.068Z",
+    "deliveredAt": "2026-12-23T15:48:30.068Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "62620fed3cc260988a50e728",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Intersport Datenleck: CLUB gesperrt, Geburtsdaten kopiert",
+    "link": "https://wortfilter.de/intersport-datenleck/",
+    "pageDate": "Wed, 23 Dec 2026 12:56:33 +0000",
+    "publishedAt": "2026-12-23T12:56:33.000Z",
+    "detectedAt": "2026-12-23T15:48:30.068Z",
+    "deliveredAt": "2026-12-23T15:48:30.068Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b6947389e1a884da8856b8e8",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Onlineverkäufe aus Zolllagern: EU präzisiert, wann Abgaben fällig werden",
+    "link": "https://onlinemarktplatz.de/298207/onlineverkaeufe-aus-zolllagern/",
+    "pageDate": "Wed, 23 Dec 2026 08:03:27 +0000",
+    "publishedAt": "2026-12-23T08:03:27.000Z",
+    "detectedAt": "2026-12-23T15:48:30.067Z",
+    "deliveredAt": "2026-12-23T15:48:30.067Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e220ba3f7d9d2cb6951de6b2",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Konjunktur zum Jahresende 2026: Onlinehandel wächst, Kauflaune bleibt schwach",
+    "link": "https://onlinemarktplatz.de/298133/konjunktur-zum-jahresende-2026/",
+    "pageDate": "Wed, 23 Dec 2026 08:34:09 +0000",
+    "publishedAt": "2026-12-23T08:34:09.000Z",
+    "detectedAt": "2026-12-23T15:48:30.067Z",
+    "deliveredAt": "2026-12-23T15:48:30.067Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0fad13fcc5df7fd795cd167b",
+    "source": "VZBV Pressemitteilungen",
+    "sourceKey": "src-89cdb65f3f059fb8",
+    "sourceLabel": "VZBV",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "23.12.2026Weiterhin Millionen Angebote für unsichere Produkte auf Amazon, Temu & Co.",
+    "link": "https://www.vzbv.de/pressemitteilungen/weiterhin-millionen-angebote-fuer-unsichere-produkte-auf-amazon-temu-co",
+    "pageDate": "23.12.2026",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "detectedAt": "2026-12-23T15:48:30.061Z",
+    "deliveredAt": "2026-12-23T15:48:30.061Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b44f7a1d631f41e2392372a3",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Telekom schützt E-Mail-Postfächer vor Angriffen",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-schuetzt-e-mail-postfaecher-vor-angriffen",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-23T15:48:30.058Z",
+    "deliveredAt": "2026-12-23T15:48:30.058Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "efa3fa0ff9ac71086b2854a7",
     "source": "DeStatis",
     "sourceKey": "src-7523dc532642ad9d",
@@ -10939,355 +11272,6 @@
     "publishedAt": "2026-12-09T07:00:00.000Z",
     "detectedAt": "2026-12-09T12:47:24.346Z",
     "deliveredAt": "2026-12-09T12:47:24.346Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c698d0e8b3666c98eed70f24",
-    "source": "Wettbewerbszentrale",
-    "sourceKey": "src-24a9968f52923b9b",
-    "sourceLabel": "Wettbewerbszentrale",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Events",
-      "KI",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "LG Dresden: Irreführende Werbung mit „nachhaltigen Klassenfahrten“",
-    "link": "https://www.wettbewerbszentrale.de/lg-dresden-irrefuehrende-werbung-mit-nachhaltigen-klassenfahrten/",
-    "pageDate": "Wed, 09 Dec 2026 10:02:17 +0000",
-    "publishedAt": "2026-12-09T10:02:17.000Z",
-    "detectedAt": "2026-12-09T12:47:24.344Z",
-    "deliveredAt": "2026-12-09T12:47:24.344Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6659e6456f0d4c6d3dbe0800",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "bevh Jahresprognose: 3,4 statt 3,8 Prozent Wachstum für 2026",
-    "link": "https://wortfilter.de/bevh-jahresprognose-2026/",
-    "pageDate": "Wed, 09 Dec 2026 05:26:14 +0000",
-    "publishedAt": "2026-12-09T05:26:14.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3cd1ff371854faab4a777d7f",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Green Cola Insolvenz: Im April 3 Mio. € Umsatz, jetzt Antrag",
-    "link": "https://wortfilter.de/green-cola-insolvenz/",
-    "pageDate": "Wed, 09 Dec 2026 05:27:31 +0000",
-    "publishedAt": "2026-12-09T05:27:31.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "40f8e1e3f994f3a7cfc114d9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Personenfotos in KI-Tools: Schon der Upload ist DSGVO-relevant",
-    "link": "https://wortfilter.de/personenfotos-ki-tools/",
-    "pageDate": "Wed, 09 Dec 2026 09:03:25 +0000",
-    "publishedAt": "2026-12-09T09:03:25.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e77869d5a79fddb149ebd7f9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "GPSR verantwortliche Person: Amazon vermittelt zum Stichtag",
-    "link": "https://wortfilter.de/gpsr-verantwortliche-person-amazon/",
-    "pageDate": "Wed, 09 Dec 2026 09:08:22 +0000",
-    "publishedAt": "2026-12-09T09:08:22.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f0557d0493539101693901de",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Marken-Freischaltung: Neue Markenhürde?",
-    "link": "https://wortfilter.de/amazon-freischaltung-markenebene/",
-    "pageDate": "Wed, 09 Dec 2026 10:18:43 +0000",
-    "publishedAt": "2026-12-09T10:18:43.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "69944eb2708988fbd34b3223",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Social-Media-Verbot: Ein Gesetz gegen Erziehungsversagen",
-    "link": "https://wortfilter.de/social-media-verbot-kommentar/",
-    "pageDate": "Wed, 09 Dec 2026 10:26:40 +0000",
-    "publishedAt": "2026-12-09T10:26:40.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "069cf6d04e0b23c4f44e4f11",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Yoast SEO Update: Lücke mit CVSS 8,8 auf über 7 Mio. Seiten",
-    "link": "https://wortfilter.de/yoast-seo-update-csrf/",
-    "pageDate": "Wed, 09 Dec 2026 11:13:12 +0000",
-    "publishedAt": "2026-12-09T11:13:12.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6afa4aa20e53c5e11af2c16d",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Bestofwheels Insolvenz: Rabattaktion endete einen Tag vorher",
-    "link": "https://wortfilter.de/bestofwheels-insolvenz/",
-    "pageDate": "Wed, 09 Dec 2026 11:19:12 +0000",
-    "publishedAt": "2026-12-09T11:19:12.000Z",
-    "detectedAt": "2026-12-09T12:47:24.324Z",
-    "deliveredAt": "2026-12-09T12:47:24.324Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e10b31fdfd7d704f130260a0",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Deckungsbeitrag berechnen im Onlinehandel – Formel, Rabatt und Retoure",
-    "link": "https://onlinemarktplatz.de/296616/deckungsbeitrag-berechnen-onlinehandel/",
-    "pageDate": "Wed, 09 Dec 2026 07:02:18 +0000",
-    "publishedAt": "2026-12-09T07:02:18.000Z",
-    "detectedAt": "2026-12-09T12:47:24.322Z",
-    "deliveredAt": "2026-12-09T12:47:24.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e2f65a374a9388b3136833b4",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Verkaufen in Polen: Was Händler bei Allegro und Kaufland.pl pro Auftrag zahlen",
-    "link": "https://onlinemarktplatz.de/297038/verkaufen-in-polen-allegro-kaufland/",
-    "pageDate": "Wed, 09 Dec 2026 07:31:29 +0000",
-    "publishedAt": "2026-12-09T07:31:29.000Z",
-    "detectedAt": "2026-12-09T12:47:24.322Z",
-    "deliveredAt": "2026-12-09T12:47:24.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "707f87123368f8fc3c94a8f2",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Risiken bei BNPL: Wenn sich kleine Raten stapeln",
-    "link": "https://onlinemarktplatz.de/297389/risiken-bei-bnpl-kleine-raten/",
-    "pageDate": "Wed, 09 Dec 2026 08:04:56 +0000",
-    "publishedAt": "2026-12-09T08:04:56.000Z",
-    "detectedAt": "2026-12-09T12:47:24.322Z",
-    "deliveredAt": "2026-12-09T12:47:24.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "388f668f95b2839ab5f89b48",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Lieferfrist verstrichen, Rückmeldung fehlt: Was Händler Vertrauen kostet",
-    "link": "https://onlinemarktplatz.de/296303/lieferangaben-im-onlinehandel/",
-    "pageDate": "Wed, 09 Dec 2026 08:31:42 +0000",
-    "publishedAt": "2026-12-09T08:31:42.000Z",
-    "detectedAt": "2026-12-09T12:47:24.322Z",
-    "deliveredAt": "2026-12-09T12:47:24.322Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "da0478faefcc0c7ddc56140f",
-    "source": "Visa Newsroom DE",
-    "sourceKey": "src-7defdf77aa356e20",
-    "sourceLabel": "Visa",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [
-      "Payment"
-    ],
-    "priority": 2,
-    "title": "Der „AI Builder“-Boom: Wie über 1,2 Millionen Gründerinnen und Gründer mit Künstlicher Intelligenz Ideen in Unternehmen verwandeln",
-    "link": "https://www.visa.de/uber-visa/newsroom/press-releases.3486522.html",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-09T12:47:24.316Z",
-    "deliveredAt": "2026-12-09T12:47:24.316Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e3e340e246e77af9fde8682f",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Popp, Kerner, Kemme, Fuss: MagentaTV setzt für die Frauen-WM auf Weltklasse",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/popp-kerner-kemme-fuss-magentatv-setzt-fuer-die-frauen-wm-auf-weltklasse",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-09T12:47:24.314Z",
-    "deliveredAt": "2026-12-09T12:47:24.314Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
