@@ -1,5 +1,145 @@
 [
   {
+    "guid": "72118d6f19cd90d66337d796",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Frohe Festtage und ein paar Worte in eigener Sache",
+    "link": "https://wortfilter.de/frohe-festtage-in-eigener-sache/",
+    "pageDate": "Thu, 24 Dec 2026 08:10:40 +0000",
+    "publishedAt": "2026-12-24T08:10:40.000Z",
+    "detectedAt": "2026-12-24T15:43:37.547Z",
+    "deliveredAt": "2026-12-24T15:43:37.547Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e72f8ce77384c3a4ae80b87d",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Web Scraping: Konkurrenz auslesen, eigenen Shop schützen",
+    "link": "https://wortfilter.de/web-scraping-anleitung-schutz/",
+    "pageDate": "Thu, 24 Dec 2026 09:36:31 +0000",
+    "publishedAt": "2026-12-24T09:36:31.000Z",
+    "detectedAt": "2026-12-24T15:43:37.547Z",
+    "deliveredAt": "2026-12-24T15:43:37.547Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bde8f076e0c8c95447dad096",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Cloudflare Fehler 522: Frankfurt 36 Minuten lang gestört",
+    "link": "https://wortfilter.de/cloudflare-fehler-522-frankfurt/",
+    "pageDate": "Thu, 24 Dec 2026 10:52:37 +0000",
+    "publishedAt": "2026-12-24T10:52:37.000Z",
+    "detectedAt": "2026-12-24T15:43:37.547Z",
+    "deliveredAt": "2026-12-24T15:43:37.547Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4b14e328bc549a23d455de22",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Spotify Störung an Heiligabend: Hackerangriff?",
+    "link": "https://wortfilter.de/spotify-stoerung-heiligabend/",
+    "pageDate": "Thu, 24 Dec 2026 12:39:17 +0000",
+    "publishedAt": "2026-12-24T12:39:17.000Z",
+    "detectedAt": "2026-12-24T15:43:37.547Z",
+    "deliveredAt": "2026-12-24T15:43:37.547Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e0da5e1aaf38de0a81cd87dc",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Die Weihnachtsgurke: Warum in Amerika eine Gurke am Christbaum hängt",
+    "link": "https://onlinemarktplatz.de/297943/die-weihnachtsgurke/",
+    "pageDate": "Thu, 24 Dec 2026 08:39:34 +0000",
+    "publishedAt": "2026-12-24T08:39:34.000Z",
+    "detectedAt": "2026-12-24T15:43:37.545Z",
+    "deliveredAt": "2026-12-24T15:43:37.545Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4ee8cef71ff772c425f071f8",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Kleinanzeigen USA – die wichtigsten Portale im Vergleich",
+    "link": "https://onlinemarktplatz.de/298539/kleinanzeigen-usa/",
+    "pageDate": "Thu, 24 Dec 2026 11:34:18 +0000",
+    "publishedAt": "2026-12-24T11:34:18.000Z",
+    "detectedAt": "2026-12-24T15:43:37.545Z",
+    "deliveredAt": "2026-12-24T15:43:37.545Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "60371db20ac4123eb46c4ef7",
     "source": "ECB",
     "sourceKey": "src-f132ccda6cdbce0d",
@@ -11154,137 +11294,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-10T03:44:51.266Z",
     "deliveredAt": "2026-12-10T03:44:51.266Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b8b812f071abe9944a8b757c",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Samsung bietet Wero an",
-    "link": "https://demoshops.de/samsung-bietet-wero-an/",
-    "pageDate": "Wed, 09 Dec 2026 11:00:28 +0000",
-    "publishedAt": "2026-12-09T11:00:28.000Z",
-    "detectedAt": "2026-12-09T12:47:24.373Z",
-    "deliveredAt": "2026-12-09T12:47:24.373Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6c0b2e46f9627b3982ea5799",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Consorsbank mit Wero P2P gestartet",
-    "link": "https://demoshops.de/consorsbank-mit-wero-p2p-gestartet/",
-    "pageDate": "Wed, 09 Dec 2026 11:40:40 +0000",
-    "publishedAt": "2026-12-09T11:40:40.000Z",
-    "detectedAt": "2026-12-09T12:47:24.373Z",
-    "deliveredAt": "2026-12-09T12:47:24.373Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a4565a7618bb2c2e4fb4dc61",
-    "source": "Ebayinc",
-    "sourceKey": "src-15b135037542f2c3",
-    "sourceLabel": "Ebayinc",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "E-Commerce",
-      "Studien & Marktdaten",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "eBay and Bread Financial unveil new eBay World Elite Mastercard credit card designed to bring more rewards to enthusiasts",
-    "link": "https://www.ebayinc.com/stories/news/ebay-and-bread-financial-unveil-new-ebay-world-elite-mastercard-credit-card-designed-to-bring-more-rewards-to-enthusiasts/",
-    "pageDate": "Dec 9, 2026 eBayLive",
-    "publishedAt": null,
-    "detectedAt": "2026-12-09T12:47:24.363Z",
-    "deliveredAt": "2026-12-09T12:47:24.363Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6d799d4d974d89b12cf6dd87",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How to watch ‘Maxton Hall’ Season 3, the final chapter, streaming now on Prime Video",
-    "link": "https://www.aboutamazon.com/news/entertainment/maxton-hall-prime-video",
-    "pageDate": "Dec. 9, 2026",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.358Z",
-    "deliveredAt": "2026-12-09T12:47:24.358Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "88897a7f8d67022ffafc0f54",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "EZB-Ratsmitglieder tendieren zu strafferer Geldpolitik // EZB-Transparenz-Monitor des ZEW hält Zinserhöhung im Dezember für sehr wahrscheinlich",
-    "link": "https://www.zew.de/presse/pressearchiv/ezb-ratsmitglieder-tendieren-zu-strafferer-geldpolitik",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.357Z",
-    "deliveredAt": "2026-12-09T12:47:24.357Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "db70de0ce1b3de785484fcc5",
-    "source": "Ifhkoeln",
-    "sourceKey": "src-ce9e70954500f828",
-    "sourceLabel": "Ifhkoeln",
-    "groups": [
-      "Research"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Onlinehandel 2026: Bis zu sechs Prozent Wachstum erwartet, Plattformwettbewerb in Bewegung",
-    "link": "https://www.ifhkoeln.de/onlinehandel-2026-bis-zu-sechs-prozent-wachstum-erwartet-plattformwettbewerb-in-bewegung/",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.356Z",
-    "deliveredAt": "2026-12-09T12:47:24.356Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
