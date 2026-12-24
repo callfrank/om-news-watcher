@@ -1,5 +1,96 @@
 [
   {
+    "guid": "60371db20ac4123eb46c4ef7",
+    "source": "ECB",
+    "sourceKey": "src-f132ccda6cdbce0d",
+    "sourceLabel": "ECB",
+    "groups": [
+      "Finanzen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Looking back and looking ahead",
+    "link": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "pageDate": "24 December 2026",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "detectedAt": "2026-12-24T07:54:54.839Z",
+    "deliveredAt": "2026-12-24T07:54:54.839Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "b111b798b5b344dc23281b3f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon Versandautomatisierung: Händler meldet 60 % Minus",
+    "link": "https://wortfilter.de/amazon-versandautomatisierung-weihnachten/",
+    "pageDate": "Thu, 24 Dec 2026 07:47:28 +0000",
+    "publishedAt": "2026-12-24T07:47:28.000Z",
+    "detectedAt": "2026-12-24T07:54:54.833Z",
+    "deliveredAt": "2026-12-24T07:54:54.833Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "f12e01f025acf5b3579abd96",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Alter Weihnachtsschmuck: Was ist Omas Kiste wert?",
+    "link": "https://onlinemarktplatz.de/296742/alter-weihnachtsschmuck-preisquiz/",
+    "pageDate": "Thu, 24 Dec 2026 07:00:39 +0000",
+    "publishedAt": "2026-12-24T07:00:39.000Z",
+    "detectedAt": "2026-12-24T07:54:54.831Z",
+    "deliveredAt": "2026-12-24T07:54:54.831Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "93c4f0cdb6e51afa8ae056bd",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Digitaler Gutschein per E-Mail: Was tun, wenn das Geschenk nicht ankommt?",
+    "link": "https://onlinemarktplatz.de/297785/digitaler-gutschein-per-e-mail/",
+    "pageDate": "Thu, 24 Dec 2026 07:31:37 +0000",
+    "publishedAt": "2026-12-24T07:31:37.000Z",
+    "detectedAt": "2026-12-24T07:54:54.831Z",
+    "deliveredAt": "2026-12-24T07:54:54.831Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "8afcd636707bbfd6bd8beb45",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11194,90 +11285,6 @@
     "publishedAt": "2026-12-09T12:00:00.000Z",
     "detectedAt": "2026-12-09T12:47:24.356Z",
     "deliveredAt": "2026-12-09T12:47:24.356Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2d2f62c3707c61d244739b73",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Black Friday remains important, but November is becoming increasingly critical for Belgian retailers",
-    "link": "https://nielseniq.com/global/en/news-center/2026/black-friday-remains-important-but-november-is-becoming-increasingly-critical-for-belgian-retailers/",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.355Z",
-    "deliveredAt": "2026-12-09T12:47:24.355Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "668c4422ce5fedd0f15107a6",
-    "source": "Nielseniq",
-    "sourceKey": "src-3b4d077cfd190cbb",
-    "sourceLabel": "Nielseniq",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Black Friday blijft groot, maar november wordt steeds belangrijker voor Nederlandse retailers",
-    "link": "https://nielseniq.com/global/en/news-center/2026/black-friday-blijft-groot-maar-november-wordt-steeds-belangrijker-voor-retailers/",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.355Z",
-    "deliveredAt": "2026-12-09T12:47:24.355Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "62646860d2fb39b9d21fc98e",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "09.12.2026",
-    "link": "https://news.post.at/presse/de/post/id/2374220/WEIHNACHTS-VERSANDFRISTEN%20DER%20&Ouml;STERREICHISCHEN%20POST",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.353Z",
-    "deliveredAt": "2026-12-09T12:47:24.353Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bb740ab0536e8344c72c6637",
-    "source": "Post AT",
-    "sourceKey": "src-7233e5eef034b3db",
-    "sourceLabel": "Post AT",
-    "groups": [
-      "Logistik"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "WEIHNACHTS-VERSANDFRISTEN DER ÖSTERREICHISCHEN POST",
-    "link": "https://news.post.at/presse/de/post/id/2374220/WEIHNACHTS-VERSANDFRISTEN%20DER%20%26Ouml%3BSTERREICHISCHEN%20POST",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-09T12:47:24.353Z",
-    "deliveredAt": "2026-12-09T12:47:24.353Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
