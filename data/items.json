@@ -1,5 +1,75 @@
 [
   {
+    "guid": "f5f4b6cb1954c65370cc421a",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Safety Gate KW51: Rückruf-Gasregler weiter im Warenkorb",
+    "link": "https://wortfilter.de/safety-gate-kw-51-2026/",
+    "pageDate": "Fri, 25 Dec 2026 19:07:32 +0000",
+    "publishedAt": "2026-12-25T19:07:32.000Z",
+    "detectedAt": "2026-12-25T20:54:55.646Z",
+    "deliveredAt": "2026-12-25T20:54:55.646Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3965932116020663fefca8df",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Muse Windows-App: Meta gibt Download in Deutschland frei",
+    "link": "https://wortfilter.de/muse-windows-app/",
+    "pageDate": "Fri, 25 Dec 2026 19:13:30 +0000",
+    "publishedAt": "2026-12-25T19:13:30.000Z",
+    "detectedAt": "2026-12-25T20:54:55.646Z",
+    "deliveredAt": "2026-12-25T20:54:55.646Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c9812d7e8cbbd350b95c6258",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Neue Euro-Banknoten: Wie Flüsse und Vögel auf die Scheine kommen",
+    "link": "https://onlinemarktplatz.de/297871/neue-euro-banknoten/",
+    "pageDate": "Fri, 25 Dec 2026 08:09:00 +0000",
+    "publishedAt": "2026-12-25T08:09:00.000Z",
+    "detectedAt": "2026-12-25T20:54:55.644Z",
+    "deliveredAt": "2026-12-25T20:54:55.644Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "cfd9655c963fe1aa06288f77",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11225,75 +11295,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-10T03:44:51.330Z",
     "deliveredAt": "2026-12-10T03:44:51.330Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "42f2805fc50d7b74fdd2193e",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Schwere Pakete: HDE gegen starre Gewichtsgrenze",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15467-schwere-pakete-hde-gegen-starre-gewichtsgrenze",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T03:44:51.330Z",
-    "deliveredAt": "2026-12-10T03:44:51.330Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cbde311b840b2c2147338757",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "HDE: Einheitlicher Vollzug des Datenschutzrechts positiv für den Handel",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15465-hde-einheitlicher-vollzug-des-datenschutzrechts-positiv-fuer-den-handel",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T03:44:51.330Z",
-    "deliveredAt": "2026-12-10T03:44:51.330Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bd9be602844917b1379434a2",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Marktplaats Muse: Nach Kleinanzeigen dockt die Schwester an",
-    "link": "https://wortfilter.de/marktplaats-muse/",
-    "pageDate": "Wed, 09 Dec 2026 20:13:06 +0000",
-    "publishedAt": "2026-12-09T20:13:06.000Z",
-    "detectedAt": "2026-12-10T03:44:51.329Z",
-    "deliveredAt": "2026-12-10T03:44:51.329Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
