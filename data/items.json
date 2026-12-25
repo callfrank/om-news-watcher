@@ -1,5 +1,75 @@
 [
   {
+    "guid": "6623486b1fee55932d127606",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Doppelte Geschenke: Wohin mit dem zweiten Kochbuch?",
+    "link": "https://onlinemarktplatz.de/296741/doppelte-geschenke-rueckgabe/",
+    "pageDate": "Fri, 25 Dec 2026 07:02:25 +0000",
+    "publishedAt": "2026-12-25T07:02:25.000Z",
+    "detectedAt": "2026-12-25T08:08:22.464Z",
+    "deliveredAt": "2026-12-25T08:08:22.464Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "012d55512e1c869ee2badef2",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Geplante EU Inc.: Was sie Onlinehändlern bringen könnte",
+    "link": "https://onlinemarktplatz.de/297865/geplante-eu-inc/",
+    "pageDate": "Fri, 25 Dec 2026 07:57:30 +0000",
+    "publishedAt": "2026-12-25T07:57:30.000Z",
+    "detectedAt": "2026-12-25T08:08:22.464Z",
+    "deliveredAt": "2026-12-25T08:08:22.464Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fbb2fa9552b6d8cb342c8809",
+    "source": "EY Newsroom",
+    "sourceKey": "src-8fc60553640bf464",
+    "sourceLabel": "EY",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "EY-Analyse Top-100-Unternehmen",
+    "link": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-top-100-unternehmen-deutschland-2026",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-25T08:08:22.403Z",
+    "deliveredAt": "2026-12-25T08:08:22.403Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "72118d6f19cd90d66337d796",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11224,76 +11294,6 @@
     "publishedAt": "2026-12-09T20:19:02.000Z",
     "detectedAt": "2026-12-10T03:44:51.329Z",
     "deliveredAt": "2026-12-10T03:44:51.329Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d3d58c8ea00ed4cae8681b33",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Dunekacke & Wilms Insolvenz: Sardinen-Engpass nach 122 Jahren",
-    "link": "https://wortfilter.de/dunekacke-wilms-insolvenz/",
-    "pageDate": "Wed, 09 Dec 2026 20:33:11 +0000",
-    "publishedAt": "2026-12-09T20:33:11.000Z",
-    "detectedAt": "2026-12-10T03:44:51.329Z",
-    "deliveredAt": "2026-12-10T03:44:51.329Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9b3a98b8fa2445c4654d89aa",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "TeamViewer Update: Warnmail an Nutzer – Lücke mit CVSS 10",
-    "link": "https://wortfilter.de/teamviewer-update-warnmail/",
-    "pageDate": "Wed, 09 Dec 2026 22:52:42 +0000",
-    "publishedAt": "2026-12-09T22:52:42.000Z",
-    "detectedAt": "2026-12-10T03:44:51.329Z",
-    "deliveredAt": "2026-12-10T03:44:51.329Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "645a9ccff0b889116f5036d3",
-    "source": "Forrester Press Newsroom",
-    "sourceKey": "src-b4a8f14e403e1f2f",
-    "sourceLabel": "Forrester",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Studien & Marktdaten",
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Forrester’s The State Of Business Buying, 2027: AI Is Now Integral To B2B Buying, But Human Judgment And Trust Remain Critical",
-    "link": "https://www.forrester.com/press-newsroom/forresters-the-state-of-business-buying-2027/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T03:44:51.266Z",
-    "deliveredAt": "2026-12-10T03:44:51.266Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
