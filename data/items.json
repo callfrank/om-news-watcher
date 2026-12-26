@@ -1,5 +1,28 @@
 [
   {
+    "guid": "8c1f8df20c8413fd1439a494",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Angriffe auf KI-Systeme: AWS misst rund 800 Prozent mehr",
+    "link": "https://wortfilter.de/angriffe-auf-ki-systeme/",
+    "pageDate": "Sat, 26 Dec 2026 07:00:00 +0000",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "detectedAt": "2026-12-26T07:17:48.856Z",
+    "deliveredAt": "2026-12-26T07:17:48.856Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "6e5a074002834fabaf4402ea",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11274,28 +11297,6 @@
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "detectedAt": "2026-12-10T03:44:51.336Z",
     "deliveredAt": "2026-12-10T03:44:51.336Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "dab3f2c92eb0a6eea93ec449",
-    "source": "BEVH",
-    "sourceKey": "src-0a9ea9df2176887f",
-    "sourceLabel": "BEVH",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Onlinehandel braucht Offenheit, Zuversicht und Innovation statt Abschottung",
-    "link": "https://bevh.org/detail/onlinehandel-fordert-antworten-auf-den-rechtsruck",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-10T03:44:51.332Z",
-    "deliveredAt": "2026-12-10T03:44:51.332Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
