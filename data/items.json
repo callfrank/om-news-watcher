@@ -1,5 +1,51 @@
 [
   {
+    "guid": "6e5a074002834fabaf4402ea",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "UpWhisky Insolvenz: Shop für Investment-Whisky gesperrt",
+    "link": "https://wortfilter.de/upwhisky-insolvenz/",
+    "pageDate": "Fri, 25 Dec 2026 21:28:53 +0000",
+    "publishedAt": "2026-12-25T21:28:53.000Z",
+    "detectedAt": "2026-12-26T01:11:45.869Z",
+    "deliveredAt": "2026-12-26T01:11:45.869Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4b1e7d5997e699e1fc20d81f",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Nexi Datenleck: Rund 42.000 Kartenzahlungen betroffen",
+    "link": "https://wortfilter.de/nexi-datenleck/",
+    "pageDate": "Fri, 25 Dec 2026 21:58:42 +0000",
+    "publishedAt": "2026-12-25T21:58:42.000Z",
+    "detectedAt": "2026-12-26T01:11:45.869Z",
+    "deliveredAt": "2026-12-26T01:11:45.869Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "f5f4b6cb1954c65370cc421a",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11250,51 +11296,6 @@
     "publishedAt": "2026-12-09T12:00:00.000Z",
     "detectedAt": "2026-12-10T03:44:51.332Z",
     "deliveredAt": "2026-12-10T03:44:51.332Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "bf8d33306a254ba151aa4271",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": ", Düsseldorf, 09.12.2026 Cybersicherheit in Bund und Ländern: BSI und Nordrhein-Westfalen vereinbaren Kooperation Das BSI und das Land Nordrhein-Westfalen vertiefen ihre Zusammenarbeit in der Cyber- und Informationssicherheit. Dazu wurde eine gemeinsame Kooperationsvereinbarung unterzeichnet.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261209_BSI_NRW_Kooperation.html",
-    "pageDate": "09.12.2026",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "detectedAt": "2026-12-10T03:44:51.331Z",
-    "deliveredAt": "2026-12-10T03:44:51.331Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "c1b8a90ce403af6947c41c71",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Geplante EU-Abgabe auf Elektro-Altgeräte: HDE wendet sich an Bundeskanzler",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15466-geplante-eu-abgabe-auf-elektro-altgeraete-hde-wendet-sich-an-bundeskanzler",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T03:44:51.330Z",
-    "deliveredAt": "2026-12-10T03:44:51.330Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
