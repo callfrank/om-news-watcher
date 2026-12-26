@@ -1,5 +1,28 @@
 [
   {
+    "guid": "b8b56447b4a1bbb7d8d3d1c1",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Marktplätze für Onlinehändler: 312 Kanäle zum",
+    "link": "https://wortfilter.de/marktplaetze-onlinehaendler-liste/",
+    "pageDate": "Sat, 26 Dec 2026 14:21:19 +0000",
+    "publishedAt": "2026-12-26T14:21:19.000Z",
+    "detectedAt": "2026-12-26T18:54:16.044Z",
+    "deliveredAt": "2026-12-26T18:54:16.044Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "cfd8b1801cab17fd5289e192",
     "source": "BEVH",
     "sourceKey": "src-0a9ea9df2176887f",
@@ -11284,28 +11307,6 @@
     "priority": 2,
     "title": "Souveräne Arbeitsplätze in der deutschen Verwaltung",
     "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-und-ekom21-sorgen-fuer-souveraene-arbeitsplaetze-in-der-deutschen-verwaltung",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.098Z",
-    "deliveredAt": "2026-12-10T18:59:18.098Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "cd384ee4aba4b99383dcb90d",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Telekom treibt Glasfaserausbau im Landkreis Göppingen voran",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-treibt-glasfaserausbau-im-landkreis-goeppingen-voran",
     "pageDate": null,
     "publishedAt": null,
     "detectedAt": "2026-12-10T18:59:18.098Z",
