@@ -1,5 +1,27 @@
 [
   {
+    "guid": "faf222d4b98466d4dcf162a2",
+    "source": "EY Newsroom",
+    "sourceKey": "src-8fc60553640bf464",
+    "sourceLabel": "EY",
+    "groups": [
+      "Research"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "EY-Studie Verbraucherinnen und Verbraucher 2026/27",
+    "link": "https://www.ey.com/de_de/newsroom/2026/12/ey-studie-verbraucherumfrage-2026-2027",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-27T08:50:13.230Z",
+    "deliveredAt": "2026-12-27T08:50:13.230Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "b8b56447b4a1bbb7d8d3d1c1",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11285,28 +11307,6 @@
     "priority": 2,
     "title": "Tim Höttges setzt Telekom-Jahr 2026 in Szene",
     "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/tim-hoettges-setzt-telekom-jahr-2026-in-szene",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.098Z",
-    "deliveredAt": "2026-12-10T18:59:18.098Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fb986573526a939927aba221",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Souveräne Arbeitsplätze in der deutschen Verwaltung",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/telekom-und-ekom21-sorgen-fuer-souveraene-arbeitsplaetze-in-der-deutschen-verwaltung",
     "pageDate": null,
     "publishedAt": null,
     "detectedAt": "2026-12-10T18:59:18.098Z",
