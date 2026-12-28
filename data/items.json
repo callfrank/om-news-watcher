@@ -1,5 +1,237 @@
 [
   {
+    "guid": "d1550d2b77a110d908c2310b",
+    "source": "Walmart",
+    "sourceKey": "src-58bea26b3e8930f9",
+    "sourceLabel": "Walmart",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "Quartalszahlen",
+      "Events",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Sloth Week, Your Way",
+    "link": "https://corporate.walmart.com/news/2026/12/sloth-week-your-way",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-28T17:48:08.624Z",
+    "deliveredAt": "2026-12-28T17:48:08.624Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "586752d314042b2b3464168d",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "How to watch 'One Night in Idaho: Catching a Killer,' streaming now on Prime Video",
+    "link": "https://www.aboutamazon.com/news/entertainment/one-night-in-idaho-documentary-amazon-prime-video",
+    "pageDate": "Dec. 28, 2026",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "detectedAt": "2026-12-28T17:48:08.614Z",
+    "deliveredAt": "2026-12-28T17:48:08.614Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "2562f77dd9325202278b33d6",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Feuerwerksverkauf ab 29. Dezember 2026",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15476-feuerwerksverkauf-ab-29-dezember-2026",
+    "pageDate": "29.12.2026",
+    "publishedAt": "2026-12-29T12:00:00.000Z",
+    "detectedAt": "2026-12-28T17:48:08.563Z",
+    "deliveredAt": "2026-12-28T17:48:08.563Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h"
+  },
+  {
+    "guid": "3d108038e922bce08b56f0b6",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "25 Jahre Euro-Bargeld: HDE fordert fairen digitalen Euro ohne überhöhte Gebühren",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15488-25-jahre-euro-bargeld-hde-fordert-fairen-digitalen-euro-ohne-ueberhoehte-gebuehren",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-28T17:48:08.563Z",
+    "deliveredAt": "2026-12-28T17:48:08.563Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2d96a51603c225eae9e47ee8",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "USA Angriff auf Kuba: Was das für den Onlinehandel bedeutet",
+    "link": "https://wortfilter.de/usa-angriff-kuba-onlinehandel/",
+    "pageDate": "Mon, 28 Dec 2026 08:35:26 +0000",
+    "publishedAt": "2026-12-28T08:35:26.000Z",
+    "detectedAt": "2026-12-28T17:48:08.562Z",
+    "deliveredAt": "2026-12-28T17:48:08.562Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "51ecf82139cb00339da6b869",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Schadensersatz nach AGG: BAG lehnt rund 236.000 Euro ab",
+    "link": "https://wortfilter.de/schadensersatz-agg-bewerber/",
+    "pageDate": "Mon, 28 Dec 2026 15:38:09 +0000",
+    "publishedAt": "2026-12-28T15:38:09.000Z",
+    "detectedAt": "2026-12-28T17:48:08.562Z",
+    "deliveredAt": "2026-12-28T17:48:08.562Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "89b6859d6101d23ad8676fce",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Ersatzdeckel für Trinkflaschen: Muss die ganze Flasche neu?",
+    "link": "https://onlinemarktplatz.de/296798/ersatzdeckel-fuer-trinkflaschen/",
+    "pageDate": "Mon, 28 Dec 2026 07:01:19 +0000",
+    "publishedAt": "2026-12-28T07:01:19.000Z",
+    "detectedAt": "2026-12-28T17:48:08.559Z",
+    "deliveredAt": "2026-12-28T17:48:08.559Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "86a3082f222c4d67b433a88d",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Marktplätze 2027: Wo Händler um Sichtbarkeit und Marge kämpfen",
+    "link": "https://onlinemarktplatz.de/297015/marktplaetze-2027-sichtbarkeit-marge/",
+    "pageDate": "Mon, 28 Dec 2026 07:29:49 +0000",
+    "publishedAt": "2026-12-28T07:29:49.000Z",
+    "detectedAt": "2026-12-28T17:48:08.559Z",
+    "deliveredAt": "2026-12-28T17:48:08.559Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "5309953ef293666fd06ebe51",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Telekom plant KI-Rechenzentrum bei Schweinfurt – erste Stufe soll 2027 starten",
+    "link": "https://onlinemarktplatz.de/298167/ki-rechenzentrum-bei-schweinfurt/",
+    "pageDate": "Mon, 28 Dec 2026 08:04:04 +0000",
+    "publishedAt": "2026-12-28T08:04:04.000Z",
+    "detectedAt": "2026-12-28T17:48:08.559Z",
+    "deliveredAt": "2026-12-28T17:48:08.559Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "2a1e0b755d55e55d2a31cc5b",
+    "source": "Verbraucherzentrale RLP Presse",
+    "sourceKey": "src-60410208ae6b15b3",
+    "sourceLabel": "Verbraucherzentrale RLP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Fenster energetisch sanieren – Energie sparen",
+    "link": "https://www.verbraucherzentrale-rlp.de/pressemitteilungen/fenster-energetisch-sanieren-energie-sparen-128273",
+    "pageDate": "28.12.2026",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "detectedAt": "2026-12-28T17:48:08.553Z",
+    "deliveredAt": "2026-12-28T17:48:08.553Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "8625ff1e7e138bf14a92294a",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11087,235 +11319,6 @@
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "detectedAt": "2026-12-10T18:59:18.111Z",
     "deliveredAt": "2026-12-10T18:59:18.111Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "69f69bbe157b19f5cd8b6e60",
-    "source": "BSI",
-    "sourceKey": "src-64a086442adaeeab",
-    "sourceLabel": "BSI",
-    "groups": [
-      "Staat"
-    ],
-    "tags": [
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Meldung:, 10.12.2026 BSI-Magazin 02/2026 erschienen: Cybersicherheit für Bund und Länder Das BSI hat die Ausgabe 02/2026 des BSI‑Magazins veröffentlicht. Die Titelrubrik \"Im Blickpunkt\" beleuchtet die gesamtstaatliche Aufgabe der Cybersicherheit für Bund und Länder. Weitere Themen sind die zivile Luftfahrt, die Übung Cyber Europe 2026 sowie Schutzmaßnahmen im digitalen Alltag.",
-    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/BSI-Magazin_Bund_Laender_261210.html",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.110Z",
-    "deliveredAt": "2026-12-10T18:59:18.110Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b8c6975cff47ba058001b308",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Digitaler Euro: HDE befürwortet europäische Einigung, warnt aber vor geplantem Gebührenmodell",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15469-digitaler-euro-hde-befuerwortet-europaeische-einigung-warnt-aber-vor-geplantem-gebuehrenmodell",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.109Z",
-    "deliveredAt": "2026-12-10T18:59:18.109Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "050f20a7c60923ae245ad56e",
-    "source": "Handelsverband",
-    "sourceKey": "src-2703ad59aff2f833",
-    "sourceLabel": "Handelsverband",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Sicherheit"
-    ],
-    "priority": 2,
-    "title": "Product Act: Regeln für Produkte aus Drittstaaten nachschärfen - Händlerpflichten begrenzen",
-    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15470-product-act-regeln-fuer-produkte-aus-drittstaaten-nachschaerfen-haendlerpflichten-begrenzen",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.109Z",
-    "deliveredAt": "2026-12-10T18:59:18.109Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "e02a00d491c5c3bebb57960c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "BGH-Urteil trifft Onlinehändler hart",
-    "link": "https://wortfilter.de/verpackung-sachmangel-bgh/",
-    "pageDate": "Thu, 10 Dec 2026 06:00:00 +0000",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f9529e4323b93741843f3538",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "3% Marktplatzsteuer: Das wissen wir bis jetzt",
-    "link": "https://wortfilter.de/marktplatzsteuer-eu/",
-    "pageDate": "Thu, 10 Dec 2026 07:25:20 +0000",
-    "publishedAt": "2026-12-10T07:25:20.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "eae848b4fe3aab62dbdb4aed",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Digitalsteuer: Ja! Aber das Geld muss bei Bedürftigen landen",
-    "link": "https://wortfilter.de/digitalsteuer-kommentar/",
-    "pageDate": "Thu, 10 Dec 2026 08:45:27 +0000",
-    "publishedAt": "2026-12-10T08:45:27.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6353abd16a8961570c58d3b9",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Inflation November 2026: Computer +13,6 %, Spielzeug −5,3 %",
-    "link": "https://wortfilter.de/inflation-november-2026-computer-spielzeug/",
-    "pageDate": "Thu, 10 Dec 2026 09:43:59 +0000",
-    "publishedAt": "2026-12-10T09:43:59.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a26d475ca1dbf3b69b224eda",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "FBA USt-IdNr: Seit 2021 Pflicht – Kleinunternehmer überrascht",
-    "link": "https://wortfilter.de/fba-ust-idnr-kleinunternehmer/",
-    "pageDate": "Thu, 10 Dec 2026 10:16:53 +0000",
-    "publishedAt": "2026-12-10T10:16:53.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "2cc2a57caa927669c3e9532c",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "E-Commerce: Das ist diese Woche KW50 in der Politik passiert",
-    "link": "https://wortfilter.de/e-commerce-politik-kw-50-2026/",
-    "pageDate": "Thu, 10 Dec 2026 11:04:16 +0000",
-    "publishedAt": "2026-12-10T11:04:16.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "70469060d1c84f5319221ed4",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Amazon Kartellverfahren: FTC sieht rund 11 Mrd. $ Preiseffekt",
-    "link": "https://wortfilter.de/amazon-kartellverfahren-ftc/",
-    "pageDate": "Thu, 10 Dec 2026 12:50:10 +0000",
-    "publishedAt": "2026-12-10T12:50:10.000Z",
-    "detectedAt": "2026-12-10T18:59:18.108Z",
-    "deliveredAt": "2026-12-10T18:59:18.108Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
