@@ -1,5 +1,28 @@
 [
   {
+    "guid": "aeb54a8b04d29c3d52057e8e",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Amazon Indien Gebühren: 14 Kategorien billiger, 9 teurer",
+    "link": "https://wortfilter.de/amazon-indien-gebuehren/",
+    "pageDate": "Tue, 29 Dec 2026 22:07:38 +0000",
+    "publishedAt": "2026-12-29T22:07:38.000Z",
+    "detectedAt": "2026-12-29T22:44:38.163Z",
+    "deliveredAt": "2026-12-29T22:44:38.163Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "4b4c965c3f017721cbc7c354",
     "source": "TPG QZ",
     "sourceKey": "src-29d9014e1b396d31",
@@ -1750,26 +1773,6 @@
     "publishedAt": "2026-12-23T19:51:05.000Z",
     "detectedAt": "2026-12-23T20:57:07.604Z",
     "deliveredAt": "2026-12-23T20:57:07.604Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "1a50ca71c92d5d7e36b510c5",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-influencer-platform/d3a0ea6a-48a2-4825-8913-e1b9933bd109?disposition=inline",
-    "pageDate": "Dec 23, 2026",
-    "publishedAt": "2026-12-23T00:00:00.000Z",
-    "detectedAt": "2026-12-23T15:48:30.115Z",
-    "deliveredAt": "2026-12-23T15:48:30.115Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
