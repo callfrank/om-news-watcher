@@ -1,5 +1,116 @@
 [
   {
+    "guid": "4b4c965c3f017721cbc7c354",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/the-platform-group-expands-portfolio-of-companies-and-strengthens-management-team/4dc6dc33-9681-49cc-b299-9976509f3364?disposition=inline",
+    "pageDate": "Dec 29, 2026",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "detectedAt": "2026-12-29T16:49:02.594Z",
+    "deliveredAt": "2026-12-29T16:49:02.594Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "564e17a12607b20b37e1bed4",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Temu Klage: Auf wessen Seite steht der Verband CBCommerce?",
+    "link": "https://wortfilter.de/temu-klage-cbcommerce/",
+    "pageDate": "Tue, 29 Dec 2026 10:03:11 +0000",
+    "publishedAt": "2026-12-29T10:03:11.000Z",
+    "detectedAt": "2026-12-29T16:49:02.536Z",
+    "deliveredAt": "2026-12-29T16:49:02.536Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "019e828453e1960b9f231450",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Malwarebytes Out There: Tool zeigt Betrug mit deinen Daten",
+    "link": "https://wortfilter.de/malwarebytes-out-there/",
+    "pageDate": "Tue, 29 Dec 2026 10:45:57 +0000",
+    "publishedAt": "2026-12-29T10:45:57.000Z",
+    "detectedAt": "2026-12-29T16:49:02.536Z",
+    "deliveredAt": "2026-12-29T16:49:02.536Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c35cbcd0b0defca533702bbd",
+    "source": "Wortfilter",
+    "sourceKey": "src-4ac1e5fd69b71704",
+    "sourceLabel": "Wortfilter",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Logistik",
+      "E-Commerce"
+    ],
+    "priority": 2,
+    "title": "Meta Muse Abmahnung: Streit um rückwirkende Gebühren",
+    "link": "https://wortfilter.de/meta-muse-abmahnung/",
+    "pageDate": "Tue, 29 Dec 2026 10:54:01 +0000",
+    "publishedAt": "2026-12-29T10:54:01.000Z",
+    "detectedAt": "2026-12-29T16:49:02.536Z",
+    "deliveredAt": "2026-12-29T16:49:02.536Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "81dced0cdcc6feaf0d8d4657",
+    "source": "DHL",
+    "sourceKey": "src-e5330506f57b7169",
+    "sourceLabel": "DHL",
+    "groups": [
+      "Logistik"
+    ],
+    "tags": [
+      "Quartalszahlen"
+    ],
+    "priority": 2,
+    "title": "Weihnachtspostfilialen der Deutschen Post 2026: Über eine halbe Million Briefe an Christkind, Weihnachtsmann und Nikolaus",
+    "link": "https://group.dhl.com/de/presse/pressemitteilungen/2026/2026-ueber-eine-halbe-million-briefe-an-christkind-weihnachtsmann-und-nikolaus.html",
+    "pageDate": "29.12.2026, 11:00 MEZ POST & PAKET DEUTSCHLAND",
+    "publishedAt": null,
+    "detectedAt": "2026-12-29T16:49:02.534Z",
+    "deliveredAt": "2026-12-29T16:49:02.534Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "df8e2899fcfff7b713cabff7",
     "source": "Handelsverband",
     "sourceKey": "src-2703ad59aff2f833",
@@ -11231,117 +11342,5 @@
     "recovered": true,
     "historicalBackfill": false,
     "recoveryReason": "seen-but-never-delivered-within-48h"
-  },
-  {
-    "guid": "05f05443361a94b581033482",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Watch the teaser trailer for ‘Spaceballs: The New One,' coming to theaters April 23, 2027, from Amazon MGM Studios",
-    "link": "https://www.aboutamazon.com/news/entertainment/spaceballs-2-sequel-amazon-mgm-studios",
-    "pageDate": "Dec. 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.143Z",
-    "deliveredAt": "2026-12-10T18:59:18.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b541f8b7d1c200eb67b6d134",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
-    "link": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
-    "pageDate": "Dec. 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.143Z",
-    "deliveredAt": "2026-12-10T18:59:18.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "9aff9f48f18d2f9a2ae4798b",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
-    "link": "https://www.aboutamazon.com/news/books-and-authors/amazon-2027-book-trends",
-    "pageDate": "Dec. 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.143Z",
-    "deliveredAt": "2026-12-10T18:59:18.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5c9baad3b737058c34a547d1",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "How Amazon uses predictive meteorology to help employees and partners stay safe this winter",
-    "link": "https://www.aboutamazon.com/news/workplace/amazon-employee-driver-safety-winter",
-    "pageDate": "Dec. 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.143Z",
-    "deliveredAt": "2026-12-10T18:59:18.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "99ba681c5088c76380480e23",
-    "source": "Zew",
-    "sourceKey": "src-f3985f12770a41ec",
-    "sourceLabel": "Zew",
-    "groups": [
-      "Institute"
-    ],
-    "tags": [
-      "Studien & Marktdaten",
-      "Recht & Regulierung",
-      "Events"
-    ],
-    "priority": 3,
-    "title": "Gelder umbuchen erhöht die Summe nicht // Zukunftsquote: ZEW und WWF analysieren die Zukunftsausgaben des Bundes",
-    "link": "https://www.zew.de/presse/pressearchiv/gelder-umbuchen-erhoeht-die-summe-nicht",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.142Z",
-    "deliveredAt": "2026-12-10T18:59:18.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
   }
 ]
