@@ -1,5 +1,147 @@
 [
   {
+    "guid": "a2778eb27e52b1b33e16c3f1",
+    "source": "Handelsverband",
+    "sourceKey": "src-2703ad59aff2f833",
+    "sourceLabel": "Handelsverband",
+    "groups": [
+      "Verbände"
+    ],
+    "tags": [
+      "Recht & Regulierung",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Alt genug? HDE und euro-V zeigen die Altersprüfung mit der EUDI-Wallet",
+    "link": "https://einzelhandel.de/presse/aktuellemeldungen/15490-alt-genug-hde-und-euro-v-zeigen-die-alterspruefung-mit-der-eudi-wallet-2",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-30T10:44:36.742Z",
+    "deliveredAt": "2026-12-30T10:44:36.742Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "e6286c52e3984d3720664ccb",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "UnionPay bei Joybuy: Neue Zahlungsoption in sechs europäischen Ländern",
+    "link": "https://onlinemarktplatz.de/298609/unionpay-bei-joybuy/",
+    "pageDate": "Wed, 30 Dec 2026 06:21:18 +0000",
+    "publishedAt": "2026-12-30T06:21:18.000Z",
+    "detectedAt": "2026-12-30T10:44:36.741Z",
+    "deliveredAt": "2026-12-30T10:44:36.741Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "0d95dfd66bd39e3711c4365a",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "KI-Shopping 2026: Was in Deutschland wirklich nutzbar war",
+    "link": "https://onlinemarktplatz.de/296779/ki-shopping-2026-google-shopify-galaxus/",
+    "pageDate": "Wed, 30 Dec 2026 07:03:36 +0000",
+    "publishedAt": "2026-12-30T07:03:36.000Z",
+    "detectedAt": "2026-12-30T10:44:36.741Z",
+    "deliveredAt": "2026-12-30T10:44:36.741Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "540030bebf921767b41b23e3",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "E-Commerce-Trends 2027: Was den deutschen Onlinehandel prägt",
+    "link": "https://onlinemarktplatz.de/298152/e-commerce-trends-2027/",
+    "pageDate": "Wed, 30 Dec 2026 07:31:02 +0000",
+    "publishedAt": "2026-12-30T07:31:02.000Z",
+    "detectedAt": "2026-12-30T10:44:36.741Z",
+    "deliveredAt": "2026-12-30T10:44:36.741Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "d937648d71e5d773930ff6b3",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Digital-Euro-Gebühren für Händler: EU plant Obergrenze",
+    "link": "https://onlinemarktplatz.de/298593/digital-euro-gebuehren-fuer-haendler/",
+    "pageDate": "Wed, 30 Dec 2026 08:04:19 +0000",
+    "publishedAt": "2026-12-30T08:04:19.000Z",
+    "detectedAt": "2026-12-30T10:44:36.741Z",
+    "deliveredAt": "2026-12-30T10:44:36.741Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "7e0c7a99317d229bb46ff197",
+    "source": "LKA Prävention",
+    "sourceKey": "src-02d707caf7513f21",
+    "sourceLabel": "LKA Prävention",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Events",
+      "Sicherheit"
+    ],
+    "priority": 2,
+    "title": "Heizöl-Fakeshops – Täter nutzen hohe Preise",
+    "link": "https://www.polizei-praevention.de/aktuelles/heizoel-fakeshops-taeter-nutzen-hohe-preise.html",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2026-12-30T10:44:36.721Z",
+    "deliveredAt": "2026-12-30T10:44:36.721Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "6eb47edd78171b20b3d52943",
     "source": "Wortfilter",
     "sourceKey": "src-4ac1e5fd69b71704",
@@ -11211,140 +11353,5 @@
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
-  },
-  {
-    "guid": "2242e2024261ce9b29f3c171",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Alle großen Onlinehändler aus Sachsen-Anhalt lehnen die AfD ab",
-    "link": "https://wortfilter.de/onlinehaendler-sachsen-anhalt-afd-regierung/",
-    "pageDate": "Thu, 10 Dec 2026 21:40:22 +0000",
-    "publishedAt": "2026-12-10T21:40:22.000Z",
-    "detectedAt": "2026-12-11T04:23:42.025Z",
-    "deliveredAt": "2026-12-11T04:23:42.025Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "a80de9d3a121749cc465b73d",
-    "source": "Verbraucherzentrale BW Presse",
-    "sourceKey": "src-1b0ed24ce78ff6f3",
-    "sourceLabel": "Verbraucherzentrale BW",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Recht & Regulierung",
-      "Nachhaltigkeit"
-    ],
-    "priority": 2,
-    "title": "Neuerungen beim Energieausweis 2027",
-    "link": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/neuerungen-beim-energieausweis-2027-127906",
-    "pageDate": "10.12.2026",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "detectedAt": "2026-12-11T04:23:42.020Z",
-    "deliveredAt": "2026-12-11T04:23:42.020Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h",
-    "duplicateSources": [
-      "Verbraucherzentrale Hamburg Presse"
-    ]
-  },
-  {
-    "guid": "3615ea6ff56741d74c1b0466",
-    "source": "Baidu QZ",
-    "sourceKey": "0b16875f-ed8a-4824-948a-653a40b8121b",
-    "sourceLabel": "Baidu QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Baidu Announces Inaugural Cash Dividend",
-    "link": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-inaugural-cash-dividend",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.170Z",
-    "deliveredAt": "2026-12-10T18:59:18.170Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "5d5cb416d2c66e3e9047b917",
-    "source": "WERO News",
-    "sourceKey": "src-2a68fce167742775",
-    "sourceLabel": "WERO News",
-    "groups": [
-      "Finanzen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Österreich wird Wero-Land",
-    "link": "https://demoshops.de/oesterreich-wero-bezahlen/",
-    "pageDate": "Thu, 10 Dec 2026 12:05:00 +0000",
-    "publishedAt": "2026-12-10T12:05:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.159Z",
-    "deliveredAt": "2026-12-10T18:59:18.159Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fd4b83994c32a017fd6d9998",
-    "source": "Walmart",
-    "sourceKey": "src-58bea26b3e8930f9",
-    "sourceLabel": "Walmart",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "Quartalszahlen",
-      "Events",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Walmart and the Walmart Foundation Commit $500,000 for Weekend Storm Response",
-    "link": "https://corporate.walmart.com/news/2026/12/walmart-and-the-walmart-foundation-commit-500000-for-weekend-storm-response",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-10T18:59:18.151Z",
-    "deliveredAt": "2026-12-10T18:59:18.151Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3585d9e60ff61aab5d7e9434",
-    "source": "Aboutamazon",
-    "sourceKey": "src-5de41fa90c58714d",
-    "sourceLabel": "Aboutamazon",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "A first look at ‘Off Campus’ Season 2, coming to Prime Video April 28, 2027",
-    "link": "https://www.aboutamazon.com/news/entertainment/off-campus-hockey-series-prime-video",
-    "pageDate": "Dec. 10, 2026",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "detectedAt": "2026-12-10T18:59:18.143Z",
-    "deliveredAt": "2026-12-10T18:59:18.143Z",
-    "recovered": true,
-    "historicalBackfill": false,
-    "recoveryReason": "seen-but-never-delivered-within-48h"
   }
 ]
