@@ -1,5 +1,71 @@
 [
   {
+    "guid": "295bf5fc8483dfc50284de0b",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "5 ways Amazon is investing in North Dakota",
+    "link": "https://www.aboutamazon.com/news/community/amazon-investment-north-dakota-jobs-infrastructure-small-business",
+    "pageDate": "Dec. 30, 2026",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "detectedAt": "2026-12-30T23:39:37.965Z",
+    "deliveredAt": "2026-12-30T23:39:37.965Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "005ffd1f8a60e892d9c52ef7",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "5 Ways Amazon is investing in Indiana",
+    "link": "https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business",
+    "pageDate": "Dec. 30, 2026",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "detectedAt": "2026-12-30T23:39:37.965Z",
+    "deliveredAt": "2026-12-30T23:39:37.965Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "c20a24efb96dc59e6ad2b246",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "5 ways Amazon is investing in Wyoming",
+    "link": "https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business",
+    "pageDate": "Dec. 30, 2026",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "detectedAt": "2026-12-30T23:39:37.964Z",
+    "deliveredAt": "2026-12-30T23:39:37.964Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "f34c49d6468f835ecf4ebb1b",
     "source": "Bundeskartellamt",
     "sourceKey": "src-65453440d7dc3b0e",
@@ -11280,74 +11346,6 @@
     "publishedAt": "2026-12-11T08:03:04.000Z",
     "detectedAt": "2026-12-11T09:45:26.142Z",
     "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f06b7ba996d6c302c310e523",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Shopify-Bestseller fehlen bei fast jedem dritten untersuchten Shop",
-    "link": "https://onlinemarktplatz.de/297572/shopify-bestseller/",
-    "pageDate": "Fri, 11 Dec 2026 08:33:43 +0000",
-    "publishedAt": "2026-12-11T08:33:43.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "fb496a9eafc4f085920b75e2",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "EU plant Marktüberwachungsgebühr für Importe je Zollposition",
-    "link": "https://onlinemarktplatz.de/297602/marktueberwachungsgebuehr-fuer-importe/",
-    "pageDate": "Fri, 11 Dec 2026 09:21:41 +0000",
-    "publishedAt": "2026-12-11T09:21:41.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "6851f577ad3c73c2d4170783",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Erstes Smartphone: Mehrheit spricht nicht regelmäßig mit Kindern über Risiken im Netz",
-    "link": "https://www.eco.de/presse/erstes-smartphone-zu-weihnachten-mehrheit-der-eltern-spricht-mit-kindern-nicht-regelmaessig-ueber-risiken-im-netz/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-11T09:45:26.092Z",
-    "deliveredAt": "2026-12-11T09:45:26.092Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
