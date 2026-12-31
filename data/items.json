@@ -1,5 +1,149 @@
 [
   {
+    "guid": "3b239af958af38dacd936c1c",
+    "source": "Kaufland",
+    "sourceKey": "src-824d896356b1a926",
+    "sourceLabel": "Kaufland",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "E-Commerce",
+      "Unternehmensstrategie"
+    ],
+    "priority": 2,
+    "title": "Kaufland gibt Stromsteuersenkung direkt an E-Ladekunden weiter",
+    "link": "https://unternehmen.kaufland.de/presse/newsroom/2026/dezember/kaufland-gibt-stromsteuersenkung-direkt-an-e-ladekunden-weiter",
+    "pageDate": "01.01.2027",
+    "publishedAt": "2027-01-01T12:00:00.000Z",
+    "detectedAt": "2026-12-31T12:19:31.889Z",
+    "deliveredAt": "2026-12-31T12:19:31.889Z",
+    "recovered": true,
+    "historicalBackfill": false,
+    "recoveryReason": "seen-but-never-delivered-within-48h",
+    "duplicateSources": [
+      "Kaufland Newsroom"
+    ]
+  },
+  {
+    "guid": "5ed8fc2d46a4a8656c68d83e",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "What’s new on Prime Video in January 2027, including romantic comedy ‘You Deserve Each Other’ and Viking drama ‘Bloodaxe’",
+    "link": "https://www.aboutamazon.com/news/entertainment/new-prime-video-january-films-shows-sports-2027",
+    "pageDate": "Dec. 31, 2026",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "detectedAt": "2026-12-31T12:19:31.887Z",
+    "deliveredAt": "2026-12-31T12:19:31.887Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "9a39eee5035eb3284bffac7f",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Kauflands MCP-Schnittstelle und neue Markenwelten für 2027",
+    "link": "https://onlinemarktplatz.de/298660/kauflands-mcp-schnittstelle/",
+    "pageDate": "Thu, 31 Dec 2026 06:38:39 +0000",
+    "publishedAt": "2026-12-31T06:38:39.000Z",
+    "detectedAt": "2026-12-31T12:19:31.859Z",
+    "deliveredAt": "2026-12-31T12:19:31.859Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "fc7485fb6d76da35e1d20e97",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Raclette für acht: Kaufen, abholen oder leihen?",
+    "link": "https://onlinemarktplatz.de/296780/raclette-fuer-acht-kaufen-leihen/",
+    "pageDate": "Thu, 31 Dec 2026 07:01:05 +0000",
+    "publishedAt": "2026-12-31T07:01:05.000Z",
+    "detectedAt": "2026-12-31T12:19:31.859Z",
+    "deliveredAt": "2026-12-31T12:19:31.859Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "63b9684e05e79feabc58ec6f",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Börsenwerte 2026: Was die Macht der US-Techkonzerne für den Onlinehandel bedeutet",
+    "link": "https://onlinemarktplatz.de/298601/boersenwerte-2026-onlinehandel/",
+    "pageDate": "Thu, 31 Dec 2026 07:32:00 +0000",
+    "publishedAt": "2026-12-31T07:32:00.000Z",
+    "detectedAt": "2026-12-31T12:19:31.859Z",
+    "deliveredAt": "2026-12-31T12:19:31.859Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3494180a71e8ce66a11279c9",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Mindestlohn 2027: Warum die Personalkosten für Onlinehändler steigen",
+    "link": "https://onlinemarktplatz.de/298612/mindestlohn-2027-onlinehandel/",
+    "pageDate": "Thu, 31 Dec 2026 08:02:02 +0000",
+    "publishedAt": "2026-12-31T08:02:02.000Z",
+    "detectedAt": "2026-12-31T12:19:31.859Z",
+    "deliveredAt": "2026-12-31T12:19:31.859Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "295bf5fc8483dfc50284de0b",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -5356,29 +5500,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-18T09:32:35.635Z",
     "deliveredAt": "2026-12-18T09:32:35.635Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "3b239af958af38dacd936c1c",
-    "source": "Kaufland Newsroom",
-    "sourceKey": "src-3706ec107132ce03",
-    "sourceLabel": "Kaufland",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "E-Commerce",
-      "Unternehmensstrategie"
-    ],
-    "priority": 2,
-    "title": "Kaufland gibt Stromsteuersenkung direkt an E-Ladekunden weiter",
-    "link": "https://unternehmen.kaufland.de/presse/newsroom/2026/dezember/kaufland-gibt-stromsteuersenkung-direkt-an-e-ladekunden-weiter",
-    "pageDate": "18.12.2026",
-    "publishedAt": "2026-12-18T12:00:00.000Z",
-    "detectedAt": "2026-12-18T09:32:35.603Z",
-    "deliveredAt": "2026-12-18T09:32:35.603Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
@@ -11224,126 +11345,6 @@
     "link": "https://onlinemarktplatz.de/297556/datenleck-bei-dhl-geschaeftskunden/",
     "pageDate": "Fri, 11 Dec 2026 04:36:28 +0000",
     "publishedAt": "2026-12-11T04:36:28.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "811216e45c63802db1b5dd44",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Geschäftsrechnungen ab 4. Januar 2027 nur noch über Amazon Business",
-    "link": "https://onlinemarktplatz.de/297570/amazon-business-geschaeftsrechnungen/",
-    "pageDate": "Fri, 11 Dec 2026 05:34:05 +0000",
-    "publishedAt": "2026-12-11T05:34:05.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "43d869a01ea7f9787cdd9f82",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Feneberg-Übernahme: REWE ändert den Plan nach Kartellamtsbedenken",
-    "link": "https://onlinemarktplatz.de/297573/feneberg-uebernahme-rewe/",
-    "pageDate": "Fri, 11 Dec 2026 06:15:53 +0000",
-    "publishedAt": "2026-12-11T06:15:53.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "248230e6da0aa331a973404e",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Wirtschaftsausblick 2027: Deutschlands Erholung bleibt schwach",
-    "link": "https://onlinemarktplatz.de/297402/wirtschaftsausblick-2027-deutschland/",
-    "pageDate": "Fri, 11 Dec 2026 07:01:32 +0000",
-    "publishedAt": "2026-12-11T07:01:32.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "69a88c584e96f87c5652b88f",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Onlinewarenhandel 2026: bevh senkt Prognose auf 3,4 Prozent",
-    "link": "https://onlinemarktplatz.de/297537/onlinewarenhandel-2026-bevh/",
-    "pageDate": "Fri, 11 Dec 2026 07:32:43 +0000",
-    "publishedAt": "2026-12-11T07:32:43.000Z",
-    "detectedAt": "2026-12-11T09:45:26.142Z",
-    "deliveredAt": "2026-12-11T09:45:26.142Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b43913e8884114b60472b568",
-    "source": "Onlinemarktplatz",
-    "sourceKey": "src-907af1387802cea1",
-    "sourceLabel": "OLMP",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Payment",
-      "E-Commerce",
-      "Recht & Regulierung"
-    ],
-    "priority": 2,
-    "title": "Wero-Ausbau im Dezember: Samsung, Consorsbank und Österreich",
-    "link": "https://onlinemarktplatz.de/297557/wero-ausbau-im-dezember/",
-    "pageDate": "Fri, 11 Dec 2026 08:03:04 +0000",
-    "publishedAt": "2026-12-11T08:03:04.000Z",
     "detectedAt": "2026-12-11T09:45:26.142Z",
     "deliveredAt": "2026-12-11T09:45:26.142Z",
     "recovered": false,
