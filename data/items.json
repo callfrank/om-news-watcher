@@ -1,5 +1,77 @@
 [
   {
+    "guid": "52fc305953a8524a019dda4b",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Nachfüllpackung im Preisvergleich: Drei Seifenbeutel vor Gericht",
+    "link": "https://onlinemarktplatz.de/296800/nachfuellpackung-im-preisvergleich/",
+    "pageDate": "01.01.2027",
+    "publishedAt": "2027-01-01T12:00:00.000Z",
+    "detectedAt": "2027-01-01T08:56:16.958Z",
+    "deliveredAt": "2027-01-01T08:56:16.958Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "bce585d04ff511b9395ccafc",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Protein-Eiskaffee auf TikTok führt die Videoliste von TokConnect an",
+    "link": "https://onlinemarktplatz.de/298621/protein-eiskaffee-auf-tiktok/",
+    "pageDate": "01.01.2027",
+    "publishedAt": "2027-01-01T12:00:00.000Z",
+    "detectedAt": "2027-01-01T08:56:16.958Z",
+    "deliveredAt": "2027-01-01T08:56:16.958Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "3a9e7b5b0972b57ddd803c07",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "LEGO Super Mario bekommt zum Jahresstart klassische Minifiguren",
+    "link": "https://onlinemarktplatz.de/298617/lego-super-mario/",
+    "pageDate": "01.01.2027",
+    "publishedAt": "2027-01-01T12:00:00.000Z",
+    "detectedAt": "2027-01-01T08:56:16.958Z",
+    "deliveredAt": "2027-01-01T08:56:16.958Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "9e4942913e2ebccf06d47fe9",
     "source": "TPG QZ",
     "sourceKey": "src-29d9014e1b396d31",
@@ -478,26 +550,6 @@
     "publishedAt": "2026-12-29T22:07:38.000Z",
     "detectedAt": "2026-12-29T22:44:38.163Z",
     "deliveredAt": "2026-12-29T22:44:38.163Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4b4c965c3f017721cbc7c354",
-    "source": "TPG QZ",
-    "sourceKey": "src-29d9014e1b396d31",
-    "sourceLabel": "TPG QZ",
-    "groups": [
-      "Quartalszahlen"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Open news detail page",
-    "link": "https://corporate.the-platform-group.com/news/the-platform-group-expands-portfolio-of-companies-and-strengthens-management-team/4dc6dc33-9681-49cc-b299-9976509f3364?disposition=inline",
-    "pageDate": "Dec 29, 2026",
-    "publishedAt": "2026-12-29T00:00:00.000Z",
-    "detectedAt": "2026-12-29T16:49:02.594Z",
-    "deliveredAt": "2026-12-29T16:49:02.594Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
@@ -11293,52 +11345,6 @@
     "link": "https://wortfilter.de/china-news-shein-umsatz-europa/",
     "pageDate": "Fri, 11 Dec 2026 06:14:31 +0000",
     "publishedAt": "2026-12-11T06:14:31.000Z",
-    "detectedAt": "2026-12-11T09:45:26.143Z",
-    "deliveredAt": "2026-12-11T09:45:26.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "446bdb385326a78299c2eb67",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Papierkram im Test – was Onlinehändler anbinden können",
-    "link": "https://wortfilter.de/papierkram-test-onlinehandel/",
-    "pageDate": "Fri, 11 Dec 2026 06:52:17 +0000",
-    "publishedAt": "2026-12-11T06:52:17.000Z",
-    "detectedAt": "2026-12-11T09:45:26.143Z",
-    "deliveredAt": "2026-12-11T09:45:26.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "7c2fc37370da9258ad17f7fc",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Praktiker-CEO Dirk Oschmann: Wer an info@ schreibt, ist „zum scheißen zu blöde“",
-    "link": "https://wortfilter.de/praktiker-dirk-oschmann-info-mail/",
-    "pageDate": "Fri, 11 Dec 2026 08:05:49 +0000",
-    "publishedAt": "2026-12-11T08:05:49.000Z",
     "detectedAt": "2026-12-11T09:45:26.143Z",
     "deliveredAt": "2026-12-11T09:45:26.143Z",
     "recovered": false,
