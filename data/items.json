@@ -1,5 +1,25 @@
 [
   {
+    "guid": "9e4942913e2ebccf06d47fe9",
+    "source": "TPG QZ",
+    "sourceKey": "src-29d9014e1b396d31",
+    "sourceLabel": "TPG QZ",
+    "groups": [
+      "Quartalszahlen"
+    ],
+    "tags": [],
+    "priority": 2,
+    "title": "Open news detail page",
+    "link": "https://corporate.the-platform-group.com/news/the-platform-group-se-and-co-kgaa-statement-on-shareholder-requests-regarding-strategic-options/4c579f50-0955-479d-840f-330f0bf57f7d?disposition=inline",
+    "pageDate": "Dec 31, 2026",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "detectedAt": "2027-01-01T01:26:58.647Z",
+    "deliveredAt": "2027-01-01T01:26:58.647Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "4abf8a164c09290bcc43d26c",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11319,29 +11339,6 @@
     "link": "https://wortfilter.de/praktiker-dirk-oschmann-info-mail/",
     "pageDate": "Fri, 11 Dec 2026 08:05:49 +0000",
     "publishedAt": "2026-12-11T08:05:49.000Z",
-    "detectedAt": "2026-12-11T09:45:26.143Z",
-    "deliveredAt": "2026-12-11T09:45:26.143Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "f930a7fb2e00efccab13fc16",
-    "source": "Wortfilter",
-    "sourceKey": "src-4ac1e5fd69b71704",
-    "sourceLabel": "Wortfilter",
-    "groups": [
-      "Sonstiges"
-    ],
-    "tags": [
-      "Logistik",
-      "E-Commerce"
-    ],
-    "priority": 2,
-    "title": "Safety Gate KW49: Ätzende Haarkur und DEHP-Figur bei eBay",
-    "link": "https://wortfilter.de/safety-gate-kw-49-2026/",
-    "pageDate": "Fri, 11 Dec 2026 09:17:52 +0000",
-    "publishedAt": "2026-12-11T09:17:52.000Z",
     "detectedAt": "2026-12-11T09:45:26.143Z",
     "deliveredAt": "2026-12-11T09:45:26.143Z",
     "recovered": false,
