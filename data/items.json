@@ -1,5 +1,27 @@
 [
   {
+    "guid": "b5547c373d2d0dde5d0c0b3a",
+    "source": "Telekom Medieninformationen",
+    "sourceKey": "src-6f65565f4749a295",
+    "sourceLabel": "Telekom",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "Silvester im Telekom-Netz",
+    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2027/01/silvester-im-telekom-netz-mehr-daten-millionen-telefonate-und-ein-sms-comeback",
+    "pageDate": null,
+    "publishedAt": null,
+    "detectedAt": "2027-01-02T17:26:09.038Z",
+    "deliveredAt": "2027-01-02T17:26:09.038Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "33ff6356536cb13445ffd5a9",
     "source": "Onlinemarktplatz",
     "sourceKey": "src-907af1387802cea1",
@@ -11330,28 +11352,6 @@
     "publishedAt": "2026-12-11T20:54:00.000Z",
     "detectedAt": "2026-12-12T02:53:43.356Z",
     "deliveredAt": "2026-12-12T02:53:43.356Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "d753227d7e662d9ddde4f9ba",
-    "source": "Telekom Medieninformationen",
-    "sourceKey": "src-6f65565f4749a295",
-    "sourceLabel": "Telekom",
-    "groups": [
-      "Firmen"
-    ],
-    "tags": [
-      "KI"
-    ],
-    "priority": 2,
-    "title": "Glasfaserausbau im Rems-Murr-Kreis",
-    "link": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/rems-murr-kreis-fast-drei-viertel-aller-glasfaseranschluesse-entstanden-mit-der-telekom",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-12T02:53:43.343Z",
-    "deliveredAt": "2026-12-12T02:53:43.343Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
