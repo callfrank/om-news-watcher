@@ -1,5 +1,27 @@
 [
   {
+    "guid": "d4394dc55744fd6c15cdccad",
+    "source": "Aboutamazon",
+    "sourceKey": "src-5de41fa90c58714d",
+    "sourceLabel": "Aboutamazon",
+    "groups": [
+      "Firmen"
+    ],
+    "tags": [
+      "KI"
+    ],
+    "priority": 2,
+    "title": "5 ways Amazon is investing in Montana",
+    "link": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business",
+    "pageDate": "Jan. 1, 2027",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "detectedAt": "2027-01-02T03:30:12.425Z",
+    "deliveredAt": "2027-01-02T03:30:12.425Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "85cb3c30ca73b64916f1e897",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11318,28 +11340,6 @@
     "priority": 2,
     "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
     "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
-    "pageDate": "Fri, 11 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-11T07:00:00.000Z",
-    "detectedAt": "2026-12-11T09:45:26.166Z",
-    "deliveredAt": "2026-12-11T09:45:26.166Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4c4668b9e5c80d913282e761",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
     "pageDate": "Fri, 11 Dec 2026 08:00:00 +0100",
     "publishedAt": "2026-12-11T07:00:00.000Z",
     "detectedAt": "2026-12-11T09:45:26.166Z",
