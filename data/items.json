@@ -1,5 +1,77 @@
 [
   {
+    "guid": "33ff6356536cb13445ffd5a9",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "d-you App für iPhone und Android verfügbar: Das kann die digitale Brieftasche",
+    "link": "https://onlinemarktplatz.de/298618/d-you-app-start-funktionen-sicherheit/",
+    "pageDate": "02.01.2027",
+    "publishedAt": "2027-01-02T12:00:00.000Z",
+    "detectedAt": "2027-01-02T10:52:16.129Z",
+    "deliveredAt": "2027-01-02T10:52:16.129Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "4fcb957f650c966ef8a2fbbf",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Walkingpad unters Sofa? Der gute Vorsatz hat 13 Zentimeter Platz",
+    "link": "https://onlinemarktplatz.de/296799/walkingpad-unters-sofa/",
+    "pageDate": "02.01.2027",
+    "publishedAt": "2027-01-02T12:00:00.000Z",
+    "detectedAt": "2027-01-02T10:52:16.129Z",
+    "deliveredAt": "2027-01-02T10:52:16.129Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
+    "guid": "56dda9cf1d68b67e0b7d20e0",
+    "source": "Onlinemarktplatz",
+    "sourceKey": "src-907af1387802cea1",
+    "sourceLabel": "OLMP",
+    "groups": [
+      "Sonstiges"
+    ],
+    "tags": [
+      "Payment",
+      "E-Commerce",
+      "Recht & Regulierung"
+    ],
+    "priority": 2,
+    "title": "Persil auf Zoll-Auktion: Polizei versteigert 440 Waschmittel-Discs",
+    "link": "https://onlinemarktplatz.de/298676/persil-auf-zoll-auktion/",
+    "pageDate": "02.01.2027",
+    "publishedAt": "2027-01-02T12:00:00.000Z",
+    "detectedAt": "2027-01-02T10:52:16.129Z",
+    "deliveredAt": "2027-01-02T10:52:16.129Z",
+    "recovered": false,
+    "historicalBackfill": false,
+    "recoveryReason": null
+  },
+  {
     "guid": "d4394dc55744fd6c15cdccad",
     "source": "Aboutamazon",
     "sourceKey": "src-5de41fa90c58714d",
@@ -11280,70 +11352,6 @@
     "publishedAt": null,
     "detectedAt": "2026-12-12T02:53:43.343Z",
     "deliveredAt": "2026-12-12T02:53:43.343Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "4bece995c963e12503d70b84",
-    "source": "eco Presse",
-    "sourceKey": "src-b784bc4111de43c5",
-    "sourceLabel": "eco",
-    "groups": [
-      "Verbände"
-    ],
-    "tags": [],
-    "priority": 2,
-    "title": "Nach angekündigter DNS-Abschaltung in Belgien: eco warnt vor Folgen nationaler Netzsperren",
-    "link": "https://www.eco.de/presse/nach-angekuendigter-dns-abschaltung-in-belgien-eco-warnt-vor-folgen-nationaler-netzsperren/",
-    "pageDate": null,
-    "publishedAt": null,
-    "detectedAt": "2026-12-12T02:53:43.290Z",
-    "deliveredAt": "2026-12-12T02:53:43.290Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "0cbc639b50f32834a7e52dfc",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Tourismus in Deutschland im Oktober 2026: 0,1 % mehr Übernachtungen als im Vorjahresmonat",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_434_45412.html",
-    "pageDate": "Fri, 11 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-11T07:00:00.000Z",
-    "detectedAt": "2026-12-11T09:45:26.166Z",
-    "deliveredAt": "2026-12-11T09:45:26.166Z",
-    "recovered": false,
-    "historicalBackfill": false,
-    "recoveryReason": null
-  },
-  {
-    "guid": "b097884d5844c84c8d62f52b",
-    "source": "DeStatis",
-    "sourceKey": "src-7523dc532642ad9d",
-    "sourceLabel": "DeStatis",
-    "groups": [
-      "Research"
-    ],
-    "tags": [
-      "Quartalszahlen"
-    ],
-    "priority": 2,
-    "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
-    "link": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
-    "pageDate": "Fri, 11 Dec 2026 08:00:00 +0100",
-    "publishedAt": "2026-12-11T07:00:00.000Z",
-    "detectedAt": "2026-12-11T09:45:26.166Z",
-    "deliveredAt": "2026-12-11T09:45:26.166Z",
     "recovered": false,
     "historicalBackfill": false,
     "recoveryReason": null
